@@ -1,0 +1,1223 @@
+# Lists shown on the site, entered once for all four languages.
+#
+# A plain value is shared by every language. A translatable value is given per language:
+#     text.en = '...'
+#     text.ca = '...'      (a missing language falls back to English; build.py lists it)
+# Values are HTML written as TOML literal strings ('...'), so write apostrophes as ’.
+# Dates ("when") are written in English (Sep 2026, 2023–present, since 2007) and translated
+# automatically. Fields: title, url (makes the title a link), when, where, bullets, dcc (a LIGO
+# document number). Items with "where" or "bullets" are shown as blocks, the others as a dated list.
+
+[person]  # schema.org description for search engines, embedded in the home page
+"@context" = 'https://schema.org'
+"@type" = 'Person'
+name = 'Joan-René Mérou'
+jobTitle = 'PhD Candidate in Physics'
+url = 'https://joanrenemerou.github.io/'
+email = 'mailto:joan-rene.merou@uib.es'
+affiliation = { "@type" = 'Organization', name = 'University of the Balearic Islands' }
+sameAs = ['https://orcid.org/0000-0002-5776-6643', 'https://inspirehep.net/authors/2776599',
+          'https://github.com/joanrenemerou', 'https://www.linkedin.com/in/joan-ren%C3%A9-m%C3%A9rou-217578298/']
+
+# ─── News (home page), newest first ─────────────────────────────────────────────────────────
+
+[[news]]
+when = 'Nov 2026'
+text.en = 'Talk at the LISA Spain Meeting 2026 (IAC3, Palma) on time-frequency representations for detecting extreme mass-ratio inspirals.'
+text.ca = 'Ponència a la LISA Spain Meeting 2026 (IAC3, Palma) sobre representacions temps-freqüència per detectar espirals de raó de masses extrema.'
+text.es = 'Ponencia en la LISA Spain Meeting 2026 (IAC3, Palma) sobre representaciones tiempo-frecuencia para detectar espirales de razón de masas extrema.'
+text.fr = 'Exposé au LISA Spain Meeting 2026 (IAC3, Palma) sur les représentations temps-fréquence pour la détection des spirales à rapport de masse extrême.'
+
+[[news]]
+when = 'Nov 2026'
+text.en = 'Submitted to <i>Phys. Rev. D</i>: a FastTracks-based search method for continuous waves from neutron stars in highly eccentric wide orbits (<a href="https://arxiv.org/abs/2611.14197">arXiv:2611.14197</a>).'
+text.ca = 'Enviat a <i>Phys. Rev. D</i>: un mètode de cerca basat en FastTracks per a ones contínues d’estrelles de neutrons en òrbites amples i molt excèntriques (<a href="https://arxiv.org/abs/2611.14197">arXiv:2611.14197</a>).'
+text.es = 'Enviado a <i>Phys. Rev. D</i>: un método de búsqueda basado en FastTracks para ondas continuas de estrellas de neutrones en órbitas amplias y muy excéntricas (<a href="https://arxiv.org/abs/2611.14197">arXiv:2611.14197</a>).'
+text.fr = 'Soumis à <i>Phys. Rev. D</i>&nbsp;: une méthode de recherche fondée sur FastTracks pour les ondes continues d’étoiles à neutrons sur des orbites larges et très excentriques (<a href="https://arxiv.org/abs/2611.14197">arXiv:2611.14197</a>).'
+
+[[news]]
+when = 'Oct 2026'
+text.en = 'Recognised by the <a href="https://laac.docs.ligo.org/recognition/2026/10/06/joan-rene-merou">LSC Recognition Program</a> for detector commissioning, paper writing, software, rapid response and science communication.'
+text.ca = 'Reconeixement del <a href="https://laac.docs.ligo.org/recognition/2026/10/06/joan-rene-merou">LSC Recognition Program</a> per la posada a punt de detectors, la redacció d’articles, el programari, la resposta ràpida i la divulgació científica.'
+text.es = 'Reconocimiento del <a href="https://laac.docs.ligo.org/recognition/2026/10/06/joan-rene-merou">LSC Recognition Program</a> por la puesta a punto de detectores, la redacción de artículos, el software, la respuesta rápida y la divulgación científica.'
+text.fr = 'Distinction du <a href="https://laac.docs.ligo.org/recognition/2026/10/06/joan-rene-merou">LSC Recognition Program</a> pour la mise en service des détecteurs, la rédaction d’articles, le logiciel, la réponse rapide et la vulgarisation scientifique.'
+
+[[news]]
+when = 'Sep 2026'
+text.en = 'Talks at the continuous-waves workshop at IUCAA and at the LVK Meeting, both in Pune, India.'
+text.ca = 'Ponències al taller d’ones contínues de l’IUCAA i a la reunió de la LVK, totes dues a Pune (Índia).'
+text.es = 'Ponencias en el taller de ondas continuas del IUCAA y en la reunión de la LVK, ambos en Pune (India).'
+text.fr = 'Exposés à l’atelier sur les ondes continues de l’IUCAA et à la réunion de la LVK, tous deux à Pune (Inde).'
+
+[[news]]
+when = 'Sep 2026'
+text.en = '<a href="https://ligo.org/wp-content/uploads/2026/09/LIGO-magazine-issue29.pdf"><i>From Mallorca to LIGO Hanford</i></a>, on our fellowship at LIGO Hanford, published in <i>LIGO Magazine</i> #29.'
+text.ca = 'Publicat <a href="https://ligo.org/wp-content/uploads/2026/09/LIGO-magazine-issue29.pdf"><i>From Mallorca to LIGO Hanford</i></a>, sobre la nostra estada a LIGO Hanford, a la <i>LIGO Magazine</i> núm. 29.'
+text.es = 'Publicado <a href="https://ligo.org/wp-content/uploads/2026/09/LIGO-magazine-issue29.pdf"><i>From Mallorca to LIGO Hanford</i></a>, sobre nuestra estancia en LIGO Hanford, en la <i>LIGO Magazine</i> n.º 29.'
+text.fr = 'Parution de <a href="https://ligo.org/wp-content/uploads/2026/09/LIGO-magazine-issue29.pdf"><i>From Mallorca to LIGO Hanford</i></a>, sur notre séjour à LIGO Hanford, dans le <i>LIGO Magazine</i> n<sup>o</sup>&nbsp;29.'
+
+[[news]]
+when = 'Mar 2026'
+text.en = 'Began a three-month research stay at the AEI in Potsdam, hosted by Jonathan Gair, on EMRI searches for LISA.'
+text.ca = 'Inici d’una estada de recerca de tres mesos a l’AEI de Potsdam, amb Jonathan Gair, sobre cerques d’EMRI per a LISA.'
+text.es = 'Inicio de una estancia de investigación de tres meses en el AEI de Potsdam, con Jonathan Gair, sobre búsquedas de EMRI para LISA.'
+text.fr = 'Début d’un séjour de recherche de trois mois à l’AEI de Potsdam, auprès de Jonathan Gair, sur la recherche d’EMRI pour LISA.'
+
+[[news]]
+when = 'Dec 2025'
+text.en = 'Started a 5-million-core-hour MareNostrum&nbsp;5 allocation, as PI, for the O4 all-sky search for isolated neutron stars.'
+text.ca = 'Inici d’una assignació de 5 milions d’hores de càlcul a MareNostrum&nbsp;5, com a investigador principal, per a la cerca de tot el cel d’estrelles de neutrons aïllades amb dades d’O4.'
+text.es = 'Inicio de una asignación de 5 millones de horas de cálculo en MareNostrum&nbsp;5, como investigador principal, para la búsqueda en todo el cielo de estrellas de neutrones aisladas con datos de O4.'
+text.fr = 'Début d’une allocation de 5 millions d’heures de calcul sur MareNostrum&nbsp;5, en tant que responsable scientifique, pour la recherche sur tout le ciel d’étoiles à neutrons isolées dans les données d’O4.'
+
+[[news]]
+when = 'Nov 2025'
+text.en = 'The LVK O4a all-sky search for continuous waves from neutron stars in binary systems, which I led, is out on <a href="https://arxiv.org/abs/2511.16863">arXiv:2511.16863</a>.'
+text.ca = 'Publicada a <a href="https://arxiv.org/abs/2511.16863">arXiv:2511.16863</a> la cerca de tot el cel de la LVK d’ones contínues d’estrelles de neutrons en sistemes binaris amb dades d’O4a, que he dirigit.'
+text.es = 'Publicada en <a href="https://arxiv.org/abs/2511.16863">arXiv:2511.16863</a> la búsqueda en todo el cielo de la LVK de ondas continuas de estrellas de neutrones en sistemas binarios con datos de O4a, que he dirigido.'
+text.fr = 'La recherche sur tout le ciel de la LVK d’ondes continues d’étoiles à neutrons dans des systèmes binaires dans les données d’O4a, que j’ai dirigée, est disponible sur <a href="https://arxiv.org/abs/2511.16863">arXiv:2511.16863</a>.'
+
+[[news]]
+when = 'Sep 2025'
+text.en = 'Began a three-month LSC Fellowship at LIGO Hanford.'
+text.ca = 'Inici d’una estada de tres mesos com a LSC Fellow a LIGO Hanford.'
+text.es = 'Inicio de una estancia de tres meses como LSC Fellow en LIGO Hanford.'
+text.fr = 'Début d’un séjour de trois mois comme LSC Fellow à LIGO Hanford.'
+
+# ─── Publications ───────────────────────────────────────────────────────────────────────────
+# title (English, shared), authors (J.R. Mérou is set in bold automatically), venue, note, and
+# links: label = url (labels such as "repository" are translated in src/lang/*.toml [ui.links]).
+# id and short (authors for the short form) are used by {{cites ...}} on the research page.
+
+[[pubs.peer]]
+id = 'one-stop'
+title = 'One-stop strategy to search for long-duration gravitational-wave signals'
+authors = 'R. Tenorio, J.R. Mérou, A. M. Sintes'
+venue = '<i>Phys. Rev. D</i> <b>111</b>, 104002 (2025)'
+links = { doi = 'https://doi.org/10.1103/PhysRevD.111.104002', arXiv = 'https://arxiv.org/abs/2411.18370', code = 'https://github.com/Rodrigo-Tenorio/fasttracks' }
+note.en = 'Co-developed the FastTracks pipeline: its parameter-space partitioning and its JAX implementation for massively parallel CW searches.'
+note.ca = 'Codesenvolupament del pipeline FastTracks: la partició de l’espai de paràmetres i la implementació en JAX per a cerques d’ones contínues massivament paral·leles.'
+note.es = 'Codesarrollo del pipeline FastTracks: la partición del espacio de parámetros y la implementación en JAX para búsquedas de ondas continuas masivamente paralelas.'
+note.fr = 'Co-développement du pipeline FastTracks&nbsp;: le partitionnement de l’espace des paramètres et l’implémentation en JAX pour des recherches d’ondes continues massivement parallèles.'
+
+[[pubs.peer]]
+title = 'Automatic detection technique for solar filament oscillations in GONG data'
+authors = 'M. Luna, J.R. Mérou, F. Auchère'
+venue = '<i>Astron. Astrophys.</i> <b>666</b>, A196 (2022)'
+links = { doi = 'https://doi.org/10.1051/0004-6361/202244181', arXiv = 'https://arxiv.org/abs/2209.05087' }
+note.en = 'Developed the Python pipeline for automatic detection and tracking of solar prominences.'
+note.ca = 'Desenvolupament del pipeline en Python per a la detecció i el seguiment automàtics de protuberàncies solars.'
+note.es = 'Desarrollo del pipeline en Python para la detección y el seguimiento automáticos de protuberancias solares.'
+note.fr = 'Développement du pipeline Python pour la détection et le suivi automatiques des protubérances solaires.'
+
+[[pubs.led]]
+id = 'o4a-binary'
+short = 'LVK'
+title = 'All-sky search for continuous gravitational waves from unknown neutron stars in binary systems in the first part of the fourth LIGO-Virgo-KAGRA observing run'
+authors.en = 'LIGO Scientific, Virgo and KAGRA Collaborations. Analysis team: J.R. Mérou, A. M. Sintes, R. Tenorio, R. Jaume'
+authors.ca = 'Col·laboracions LIGO Scientific, Virgo i KAGRA. Equip d’anàlisi: J.R. Mérou, A. M. Sintes, R. Tenorio, R. Jaume'
+authors.es = 'Colaboraciones LIGO Scientific, Virgo y KAGRA. Equipo de análisis: J.R. Mérou, A. M. Sintes, R. Tenorio, R. Jaume'
+authors.fr = 'Collaborations LIGO Scientific, Virgo et KAGRA. Équipe d’analyse&nbsp;: J.R. Mérou, A. M. Sintes, R. Tenorio, R. Jaume'
+venue.en = '<i>Phys. Rev. D</i> (in review)'
+venue.ca = '<i>Phys. Rev. D</i> (en revisió)'
+venue.es = '<i>Phys. Rev. D</i> (en revisión)'
+venue.fr = '<i>Phys. Rev. D</i> (en cours d’évaluation)'
+links = { arXiv = 'https://arxiv.org/abs/2511.16863' }
+note.en = 'Led the search: strategy, analysis coordination, large-scale computation on MareNostrum&nbsp;5, candidate follow-up and the writing of the paper.'
+note.ca = 'Direcció de la cerca: estratègia, coordinació de l’anàlisi, càlcul a gran escala a MareNostrum&nbsp;5, seguiment de candidats i redacció de l’article.'
+note.es = 'Dirección de la búsqueda: estrategia, coordinación del análisis, cálculo a gran escala en MareNostrum&nbsp;5, seguimiento de candidatos y redacción del artículo.'
+note.fr = 'Direction de la recherche&nbsp;: stratégie, coordination de l’analyse, calcul à grande échelle sur MareNostrum&nbsp;5, suivi des candidats et rédaction de l’article.'
+
+[[pubs.submitted]]
+id = 'eccentric'
+short = 'M. Ball <i>et al.</i>'
+title = 'Search method for continuous gravitational waves from rotating neutron stars in highly eccentric wide orbits'
+authors = 'M. Ball, S. Bussières, L. Mirasola, J.R. Mérou, A. K. Sharma, N. Singh, D. Keitel, A. M. Sintes'
+venue.en = 'Submitted to <i>Phys. Rev. D</i> (2026)'
+venue.ca = 'Enviat a <i>Phys. Rev. D</i> (2026)'
+venue.es = 'Enviado a <i>Phys. Rev. D</i> (2026)'
+venue.fr = 'Soumis à <i>Phys. Rev. D</i> (2026)'
+links = { arXiv = 'https://arxiv.org/abs/2611.14197' }
+note.en = 'Co-developed the search method, built on FastTracks, for neutron stars in highly eccentric wide binaries such as the Gaia DR3 candidates.'
+note.ca = 'Codesenvolupament del mètode de cerca, basat en FastTracks, per a estrelles de neutrons en binàries amples i molt excèntriques, com les candidates de Gaia DR3.'
+note.es = 'Codesarrollo del método de búsqueda, basado en FastTracks, para estrellas de neutrones en binarias amplias y muy excéntricas, como las candidatas de Gaia DR3.'
+note.fr = 'Co-développement de la méthode de recherche, fondée sur FastTracks, pour les étoiles à neutrons dans des binaires larges et très excentriques, comme les candidates de Gaia DR3.'
+
+[[pubs.prep]]
+title = 'Time-frequency representations for the detection of extreme mass-ratio inspirals'
+authors = 'J.R. Mérou, F. Fantoccoli, J. Gair, A. M. Sintes, L. Speri'
+venue.en = 'To be submitted, December 2026'
+venue.ca = 'Enviament previst: desembre de 2026'
+venue.es = 'Envío previsto: diciembre de 2026'
+venue.fr = 'Soumission prévue en décembre 2026'
+note.en = 'Lead author: developed the methods, carried out the analyses and wrote the manuscript.'
+note.ca = 'Autor principal: desenvolupament dels mètodes, realització de les anàlisis i redacció del manuscrit.'
+note.es = 'Autor principal: desarrollo de los métodos, realización de los análisis y redacción del manuscrito.'
+note.fr = 'Premier auteur&nbsp;: développement des méthodes, réalisation des analyses et rédaction du manuscrit.'
+
+[[pubs.prep]]
+title = 'All-sky searches for continuous gravitational waves from isolated neutron stars in the fourth LIGO-Virgo-KAGRA observing run'
+authors.en = 'LIGO Scientific, Virgo and KAGRA Collaborations'
+authors.ca = 'Col·laboracions LIGO Scientific, Virgo i KAGRA'
+authors.es = 'Colaboraciones LIGO Scientific, Virgo y KAGRA'
+authors.fr = 'Collaborations LIGO Scientific, Virgo et KAGRA'
+note.en = 'Lead of the FastTracks component: ran the search on MareNostrum&nbsp;5 and the PyFstat follow-up of high-significance candidates, with S. Bussières and A. M. Sintes.'
+note.ca = 'Responsable del component FastTracks: execució de la cerca a MareNostrum&nbsp;5 i seguiment amb PyFstat dels candidats més significatius, amb S. Bussières i A. M. Sintes.'
+note.es = 'Responsable del componente FastTracks: ejecución de la búsqueda en MareNostrum&nbsp;5 y seguimiento con PyFstat de los candidatos más significativos, con S. Bussières y A. M. Sintes.'
+note.fr = 'Responsable de la composante FastTracks&nbsp;: exécution de la recherche sur MareNostrum&nbsp;5 et suivi avec PyFstat des candidats les plus significatifs, avec S. Bussières et A. M. Sintes.'
+
+[[pubs.prep]]
+title = 'Optimizing time-frequency segment selection for long-duration gravitational-wave searches'
+authors = 'S. Bussières, J.R. Mérou, A. M. Sintes'
+note.en = 'Led by S. Bussières, whose PhD I co-supervise.'
+note.ca = 'Dirigit per S. Bussières, de qui codirigesc la tesi doctoral.'
+note.es = 'Dirigido por S. Bussières, cuya tesis doctoral codirijo.'
+note.fr = 'Mené par S. Bussières, dont je codirige la thèse.'
+
+[[pubs.prep]]
+title = 'Searching for continuous gravitational-wave emission from Gaia DR3 neutron-star candidates'
+authors = 'L. Mirasola, M. Ball, S. Bussières Lopez, J.R. Mérou, A. K. Sharma, N. Singh, D. Keitel, A. M. Sintes'
+note.en = 'Author list provisional. Directed search of 21 Gaia DR3 neutron-star candidates in eccentric binaries; co-developed the underlying method.'
+note.ca = 'Llista d’autors provisional. Cerca dirigida de 21 candidates a estrella de neutrons de Gaia DR3 en binàries excèntriques; codesenvolupament del mètode subjacent.'
+note.es = 'Lista de autores provisional. Búsqueda dirigida de 21 candidatas a estrella de neutrones de Gaia DR3 en binarias excéntricas; codesarrollo del método subyacente.'
+note.fr = 'Liste d’auteurs provisoire. Recherche ciblée de 21 candidates étoiles à neutrons de Gaia DR3 dans des binaires excentriques&nbsp;; co-développement de la méthode sous-jacente.'
+
+[[pubs.detchar]]
+title = 'Narrow spectral artifact investigation and mitigation in LIGO data from the fourth LIGO-Virgo-KAGRA observing run'
+authors = 'E. Goetz <i>et al.</i> (LIGO)'
+venue = '2026'
+links = { arXiv = 'https://arxiv.org/abs/2606.05959' }
+note.en = 'Spectral-line, comb and lock-loss investigations from my stays at LIGO Livingston and Hanford.'
+note.ca = 'Investigacions de línies espectrals, pintes i pèrdues de bloqueig de les meves estades a LIGO Livingston i Hanford.'
+note.es = 'Investigaciones de líneas espectrales, peines y pérdidas de bloqueo de mis estancias en LIGO Livingston y Hanford.'
+note.fr = 'Études de raies spectrales, de peignes et de pertes de verrouillage issues de mes séjours à LIGO Livingston et Hanford.'
+
+[[pubs.detchar]]
+title = 'LIGO detector characterization in the second and third parts of the fourth observing run'
+authors = 'J. Glanzer <i>et al.</i> (LIGO)'
+venue = '2026'
+links = { arXiv = 'https://arxiv.org/abs/2608.12193' }
+note.en = 'Detector-characterisation investigations from the same stays.'
+note.ca = 'Investigacions de caracterització de detectors de les mateixes estades.'
+note.es = 'Investigaciones de caracterización de detectores de las mismas estancias.'
+note.fr = 'Travaux de caractérisation des détecteurs issus des mêmes séjours.'
+
+[[pubs.proceedings]]
+title = 'All-sky search for continuous gravitational-wave signals from unknown neutron stars in binary systems using O4a data'
+authors.en = 'J.R. Mérou, for the LIGO-Virgo-KAGRA Collaboration'
+authors.ca = 'J.R. Mérou, en nom de la Col·laboració LIGO-Virgo-KAGRA'
+authors.es = 'J.R. Mérou, en nombre de la Colaboración LIGO-Virgo-KAGRA'
+authors.fr = 'J.R. Mérou, au nom de la collaboration LIGO-Virgo-KAGRA'
+venue = '<i>J. Phys. Conf. Ser.</i> <b>3177</b>, 012070 (2026), GR24–Amaldi16, Glasgow'
+links = { doi = 'https://doi.org/10.1088/1742-6596/3177/1/012070' }
+
+[[pubs.proceedings]]
+title = 'GPU-accelerated searches for long-transient gravitational waves from newborn neutron stars'
+authors = 'J.R. Mérou, R. Tenorio, R. Jaume, A. M. Sintes'
+venue = '<i>Highlights of Spanish Astrophysics XII</i>, p.&nbsp;188 (2025)'
+links = { arXiv = 'https://arxiv.org/abs/2507.07816', pdf = 'https://www.sea-astronomia.es/sites/default/files/archivos/proceedings16/ORALES/Via_Lactea/VL_Merou_JR.pdf' }
+
+[[pubs.techdocs]]
+title = 'O4 lines and combs found in self-gated C00 cleaned data'
+venue = '2026'
+links = { LIGO-T2600154 = 'https://dcc.ligo.org/LIGO-T2600154' }
+
+[[pubs.techdocs]]
+title = 'O4abc.1 lines and combs found in self-gated C00 cleaned data'
+venue = '2026'
+links = { LIGO-T2600045 = 'https://dcc.ligo.org/LIGO-T2600045' }
+
+[[pubs.techdocs]]
+title = 'O4ab lines and combs found in self-gated C00 cleaned data'
+venue = '2025'
+links = { LIGO-T2500212 = 'https://dcc.ligo.org/LIGO-T2500212' }
+
+[[pubs.theses]]
+title = 'GPU-accelerated searches for long-duration transient gravitational waves from newborn neutron stars'
+venue.en = 'MSc thesis, University of the Balearic Islands (2023). Supervisors: A. M. Sintes, R. Tenorio'
+venue.ca = 'Treball de fi de màster, Universitat de les Illes Balears (2023). Direcció: A. M. Sintes, R. Tenorio'
+venue.es = 'Trabajo de fin de máster, Universidad de las Islas Baleares (2023). Dirección: A. M. Sintes, R. Tenorio'
+venue.fr = 'Mémoire de master, Université des îles Baléares (2023). Direction&nbsp;: A. M. Sintes, R. Tenorio'
+links = { repository = 'https://dspace.uib.es/xmlui/handle/11201/166272', LIGO-P2300239 = 'https://dcc.ligo.org/LIGO-P2300239' }
+note.en = 'Accésit, VIII Premis TalenTIC.'
+note.ca = 'Accèssit als VIII Premis TalenTIC.'
+note.es = 'Accésit en los VIII Premis TalenTIC.'
+note.fr = 'Accessit aux VIII<sup>es</sup> Premis TalenTIC.'
+
+[[pubs.theses]]
+title = 'Characterization of the Adaptive Transient Hough method for searching gravitational waves coming from neutron star coalescence remnants'
+venue.en = 'BSc thesis, University of the Balearic Islands (2022). Supervisors: A. M. Sintes, R. Tenorio'
+venue.ca = 'Treball de fi de grau, Universitat de les Illes Balears (2022). Direcció: A. M. Sintes, R. Tenorio'
+venue.es = 'Trabajo de fin de grado, Universidad de las Islas Baleares (2022). Dirección: A. M. Sintes, R. Tenorio'
+venue.fr = 'Mémoire de licence, Université des îles Baléares (2022). Direction&nbsp;: A. M. Sintes, R. Tenorio'
+links = { repository = 'https://dspace.uib.es/xmlui/handle/11201/159953', LIGO-P2200303 = 'https://dcc.ligo.org/LIGO-P2200303' }
+note.en = 'Prize for the Best Final Degree Thesis, Faculty of Sciences.'
+note.ca = 'Premi al millor treball de fi de grau de la Facultat de Ciències.'
+note.es = 'Premio al mejor trabajo de fin de grado de la Facultad de Ciencias.'
+note.fr = 'Prix du meilleur mémoire de licence de la Faculté des sciences.'
+
+# ─── Talks ──────────────────────────────────────────────────────────────────────────────────
+
+[[talks.invited]]
+title = 'Detector characterisation and line investigations at LIGO Hanford'
+when = '19 Feb 2026'
+where.en = 'University of the Balearic Islands, Palma'
+where.ca = 'Universitat de les Illes Balears, Palma'
+where.es = 'Universidad de las Islas Baleares, Palma'
+where.fr = 'Université des îles Baléares, Palma'
+dcc = 'G2600347'
+
+[[talks.invited]]
+title = 'All-sky search for continuous waves from unknown neutron stars in binary systems in the O4a observing run'
+when = '11 Dec 2025'
+where = 'LIGO Hanford Observatory, Richland, WA'
+dcc = 'G2502617'
+
+[[talks.invited]]
+title = 'Detector characterisation and line investigations at LIGO Livingston'
+when = '10 Jan 2025'
+where.en = 'University of the Balearic Islands, Palma'
+where.ca = 'Universitat de les Illes Balears, Palma'
+where.es = 'Universidad de las Islas Baleares, Palma'
+where.fr = 'Université des îles Baléares, Palma'
+dcc = 'G2500002'
+
+[[talks.invited]]
+title = 'Autumn 2024 LIGO Livingston Fellowship'
+when = '18 Dec 2024'
+where = 'LIGO Livingston Observatory, Livingston, LA'
+dcc = 'G2402557'
+
+[[talks.invited]]
+title = 'All-sky search for continuous-wave signals from unknown neutron stars in binary systems in O4a data'
+when = '14 Jun 2024'
+where.en = 'University of the Balearic Islands, Palma'
+where.ca = 'Universitat de les Illes Balears, Palma'
+where.es = 'Universidad de las Islas Baleares, Palma'
+where.fr = 'Université des îles Baléares, Palma'
+dcc = 'G2401264'
+
+# Conferences, newest first; they are grouped by the year in "when". Each contribution has a
+# kind (talk, poster, coauthor, coposter, coeposter), a title, and either "with" (co-authors of
+# my own talk), "by" (first author of a talk I co-authored) or lvk = true; dcc is optional.
+
+[[talks.conference]]
+title = '<b>LISA Spain Meeting 2026</b>'
+when = 'Nov 2026'
+where = 'IAC3, Palma'
+[[talks.conference.items]]
+kind = 'talk'
+title = 'Time-frequency representations for the detection of extreme mass-ratio inspirals'
+
+[[talks.conference]]
+title = '<b>LVK Meeting</b>'
+url = 'https://web.iucaa.in/ws/~lvk2026pune/'
+when = '21–25 Sep 2026'
+where.en = 'LIGO-Virgo-KAGRA Collaboration, Pune, India'
+where.ca = 'Col·laboració LIGO-Virgo-KAGRA, Pune, Índia'
+where.es = 'Colaboración LIGO-Virgo-KAGRA, Pune, India'
+where.fr = 'Collaboration LIGO-Virgo-KAGRA, Pune, Inde'
+[[talks.conference.items]]
+kind = 'talk'
+title = 'FastTracks pipeline all-sky search for continuous gravitational-wave signals from unknown isolated neutron stars in the fourth LIGO-Virgo-KAGRA observing run'
+with = ['S. Bussières', 'A. M. Sintes']
+dcc = 'G2601840'
+[[talks.conference.items]]
+kind = 'coauthor'
+title = 'Efficient method for searching for continuous gravitational waves from rotating neutron stars in highly eccentric binary systems'
+by = 'M. Ball'
+dcc = 'G2601952'
+[[talks.conference.items]]
+kind = 'coauthor'
+title = 'Optimizing time-frequency segment duration criteria for searches of continuous gravitational waves'
+by = 'S. Bussières'
+dcc = 'G2601999'
+
+[[talks.conference]]
+title = '<b>Continuous Waves Workshop</b>'
+url = 'https://jaspermartins.github.io/cw-satellite-workshop-2026-iucaa/'
+when = '14–18 Sep 2026'
+where.en = 'IUCAA, Pune, India'
+where.ca = 'IUCAA, Pune, Índia'
+where.es = 'IUCAA, Pune, India'
+where.fr = 'IUCAA, Pune, Inde'
+[[talks.conference.items]]
+kind = 'talk'
+title = 'All-sky search for continuous gravitational-wave signals from unknown neutron stars in binary systems in the first part of the fourth LIGO-Virgo-KAGRA observing run'
+lvk = true
+dcc = 'G2601839'
+
+[[talks.conference]]
+title.en = '<b>XVII Scientific Meeting of the Spanish Astronomical Society</b>'
+title.ca = '<b>XVII Reunió Científica de la Societat Espanyola d’Astronomia</b>'
+title.es = '<b>XVII Reunión Científica de la Sociedad Española de Astronomía</b>'
+title.fr = '<b>XVII<sup>e</sup> réunion scientifique de la Société espagnole d’astronomie</b>'
+url = 'https://sea2026.ice.csic.es/'
+when = '13–17 Jul 2026'
+[[talks.conference.items]]
+kind = 'talk'
+title = 'All-sky search for continuous gravitational-wave signals from unknown neutron stars in binary systems in the first part of the fourth LIGO-Virgo-KAGRA observing run'
+lvk = true
+dcc = 'G2600359'
+
+[[talks.conference]]
+title = '<b>GR24–Amaldi16</b>'
+url = 'https://iop.eventsair.com/gr24-amaldi16/'
+when = '14–18 Jul 2025'
+where.en = 'Institute of Physics, Scottish Exhibition Centre, Glasgow, UK'
+where.ca = 'Institute of Physics, Scottish Exhibition Centre, Glasgow, Regne Unit'
+where.es = 'Institute of Physics, Scottish Exhibition Centre, Glasgow, Reino Unido'
+where.fr = 'Institute of Physics, Scottish Exhibition Centre, Glasgow, Royaume-Uni'
+[[talks.conference.items]]
+kind = 'talk'
+title = 'All-sky search for continuous gravitational-wave signals from unknown neutron stars in binary systems using O4a data'
+lvk = true
+dcc = 'G2500480'
+
+[[talks.conference]]
+title = '<b>LVK Meeting</b>'
+url = 'https://www.lvk2025melbourne.org/'
+when = '24–27 Mar 2025'
+where.en = 'LIGO-Virgo-KAGRA Collaboration, Melbourne, Australia'
+where.ca = 'Col·laboració LIGO-Virgo-KAGRA, Melbourne, Austràlia'
+where.es = 'Colaboración LIGO-Virgo-KAGRA, Melbourne, Australia'
+where.fr = 'Collaboration LIGO-Virgo-KAGRA, Melbourne, Australie'
+[[talks.conference.items]]
+kind = 'talk'
+title = 'O4a all-sky binary search update'
+with = ['R. Tenorio', 'A. M. Sintes', 'R. Jaume']
+dcc = 'G2500471'
+[[talks.conference.items]]
+kind = 'coauthor'
+title = 'O4 CW data quality update'
+by = 'E. Goetz'
+dcc = 'G2500609'
+
+[[talks.conference]]
+title = '<b>LVK Meeting</b>'
+url = 'https://lvkmeeting2024.ifae.es/'
+when = '23–26 Sep 2024'
+where.en = 'LIGO-Virgo-KAGRA Collaboration, Barcelona, Spain'
+where.ca = 'Col·laboració LIGO-Virgo-KAGRA, Barcelona'
+where.es = 'Colaboración LIGO-Virgo-KAGRA, Barcelona'
+where.fr = 'Collaboration LIGO-Virgo-KAGRA, Barcelone, Espagne'
+[[talks.conference.items]]
+kind = 'talk'
+title = 'O4a all-sky binary search update'
+with = ['R. Tenorio', 'A. M. Sintes', 'R. Jaume']
+dcc = 'G2401756'
+
+[[talks.conference]]
+title.en = '<b>XVI Scientific Meeting of the Spanish Astronomical Society</b>'
+title.ca = '<b>XVI Reunió Científica de la Societat Espanyola d’Astronomia</b>'
+title.es = '<b>XVI Reunión Científica de la Sociedad Española de Astronomía</b>'
+title.fr = '<b>XVI<sup>e</sup> réunion scientifique de la Société espagnole d’astronomie</b>'
+url = 'https://www.sea-astronomia.es/reunion-cientifica-2024'
+when = '15–19 Jul 2024'
+where.en = 'Granada, Spain'
+where.ca = 'Granada'
+where.es = 'Granada'
+where.fr = 'Grenade, Espagne'
+[[talks.conference.items]]
+kind = 'talk'
+title = 'GPU-accelerated searches for long-transient gravitational waves from newborn neutron stars'
+with = ['R. Tenorio', 'R. Jaume', 'A. M. Sintes']
+dcc = 'G2401387'
+
+[[talks.conference]]
+title.en = '<b>LVK Meeting</b> (remote)'
+title.ca = '<b>LVK Meeting</b> (en línia)'
+title.es = '<b>LVK Meeting</b> (en línea)'
+title.fr = '<b>LVK Meeting</b> (à distance)'
+url = 'https://www.resceu.s.u-tokyo.ac.jp/symposium/LVK2023toyama/index.php'
+when = '11–15 Sep 2023'
+where.en = 'University of Tokyo and Toyama University, Toyama, Japan'
+where.ca = 'Universitat de Tòquio i Universitat de Toyama, Toyama, Japó'
+where.es = 'Universidad de Tokio y Universidad de Toyama, Toyama, Japón'
+where.fr = 'Université de Tokyo et université de Toyama, Toyama, Japon'
+[[talks.conference.items]]
+kind = 'poster'
+title = 'GPU-accelerated searches for long-duration transient gravitational waves from newborn neutron stars'
+with = ['R. Tenorio', 'D. Keitel', 'A. M. Sintes']
+dcc = 'G2301590'
+[[talks.conference.items]]
+kind = 'coauthor'
+title = 'Not-so-blind searches for young, isolated, nearby gravitars'
+by = 'R. Tenorio'
+dcc = 'G2301811'
+
+[[talks.conference]]
+title.en = '<b>Amaldi15 Conference on Gravitational Waves</b> (remote)'
+title.ca = '<b>Amaldi15 Conference on Gravitational Waves</b> (en línia)'
+title.es = '<b>Amaldi15 Conference on Gravitational Waves</b> (en línea)'
+title.fr = '<b>Amaldi15 Conference on Gravitational Waves</b> (à distance)'
+url = 'https://amaldi15.org/'
+when = '17–21 Jul 2023'
+[[talks.conference.items]]
+kind = 'talk'
+title = 'GPU-accelerated searches for long-duration gravitational-wave transients from new-born neutron stars'
+with = ['R. Tenorio', 'R. Jaume', 'D. Keitel', 'A. M. Sintes']
+dcc = 'G2301085'
+[[talks.conference.items]]
+kind = 'coauthor'
+title = 'Not-so-blind searches for young, isolated, nearby gravitars'
+by = 'R. Tenorio'
+dcc = 'G2301358'
+
+[[talks.conference]]
+title.en = '<b>LVK Meeting</b> (remote)'
+title.ca = '<b>LVK Meeting</b> (en línia)'
+title.es = '<b>LVK Meeting</b> (en línea)'
+title.fr = '<b>LVK Meeting</b> (à distance)'
+url = 'https://sites.northwestern.edu/lvk2023ciera/'
+when = '13–17 Mar 2023'
+where = 'CIERA, Northwestern University, Evanston, IL'
+[[talks.conference.items]]
+kind = 'poster'
+title = 'Analysing long GW transients from newborn neutron stars using JAX'
+with = ['R. Tenorio', 'D. Keitel', 'A. M. Sintes']
+dcc = 'G2300320'
+
+[[talks.conference]]
+title = '<b>LVK Meeting</b>'
+url = 'https://tessabaker.space/blog/2022/09/11/lvk-meeting-cardiff/'
+when = '12–16 Sep 2022'
+where.en = 'Cardiff University, Cardiff, UK'
+where.ca = 'Universitat de Cardiff, Cardiff, Regne Unit'
+where.es = 'Universidad de Cardiff, Cardiff, Reino Unido'
+where.fr = 'Université de Cardiff, Cardiff, Royaume-Uni'
+[[talks.conference.items]]
+kind = 'coposter'
+title = 'Long-duration transient gravitational waves from newborn neutron stars: binary merger remnants and beyond'
+by = 'D. Keitel'
+dcc = 'G2201269'
+
+[[talks.conference]]
+title = '<b>Pharos 2022 Conference</b>'
+url = 'https://indico.ice.csic.es/event/29/overview'
+when = '16–19 May 2022'
+where.en = 'La Sapienza University of Rome, Italy'
+where.ca = 'Universitat La Sapienza de Roma, Itàlia'
+where.es = 'Universidad La Sapienza de Roma, Italia'
+where.fr = 'Université La Sapienza de Rome, Italie'
+[[talks.conference.items]]
+kind = 'coeposter'
+title = 'Searching for long-duration transient gravitational waves from newborn neutron stars: binary merger remnants and beyond'
+by = 'D. Keitel'
+dcc = 'G2200215'
+
+# ─── CV ─────────────────────────────────────────────────────────────────────────────────────
+
+[[cv.education]]
+title.en = '<b>PhD in Physics</b>'
+title.ca = '<b>Doctorat en Física</b>'
+title.es = '<b>Doctorado en Física</b>'
+title.fr = '<b>Doctorat en physique</b>'
+when = '2023–present'
+where.en = 'University of the Balearic Islands, Institute of Applied Computing &amp; Community Code (IAC3), Palma'
+where.ca = 'Universitat de les Illes Balears, Institut d’Aplicacions Computacionals de Codi Comunitari (IAC3), Palma'
+where.es = 'Universidad de las Islas Baleares, Instituto de Aplicaciones Computacionales de Código Comunitario (IAC3), Palma'
+where.fr = 'Université des îles Baléares, Institute of Applied Computing &amp; Community Code (IAC3), Palma'
+bullets.en = [
+  'Thesis (preliminary title): <i>Novel Search Techniques for Long-Duration Gravitational Wave Signals</i>. Supervisor: <a href="https://www.uib.eu/personal/ABTEzMzg0/">Alicia M. Sintes</a>; tutor: Jaume Carot. <a href="https://www.uib.eu/Learn/estudis-de-doctorat/doctorat/TFIS/">Doctoral programme in Physics</a>.',
+  'Expected defence: July 2027. Funded by an FPU predoctoral fellowship.']
+bullets.ca = [
+  'Tesi (títol provisional): <i>Novel Search Techniques for Long-Duration Gravitational Wave Signals</i>. Directora: <a href="https://www.uib.eu/personal/ABTEzMzg0/">Alicia M. Sintes</a>; tutor: Jaume Carot. <a href="https://www.uib.eu/Learn/estudis-de-doctorat/doctorat/TFIS/">Programa de doctorat en Física</a>.',
+  'Defensa prevista: juliol de 2027. Amb finançament d’un contracte predoctoral FPU.']
+bullets.es = [
+  'Tesis (título provisional): <i>Novel Search Techniques for Long-Duration Gravitational Wave Signals</i>. Directora: <a href="https://www.uib.eu/personal/ABTEzMzg0/">Alicia M. Sintes</a>; tutor: Jaume Carot. <a href="https://www.uib.eu/Learn/estudis-de-doctorat/doctorat/TFIS/">Programa de doctorado en Física</a>.',
+  'Defensa prevista: julio de 2027. Con financiación de un contrato predoctoral FPU.']
+bullets.fr = [
+  'Thèse (titre provisoire)&nbsp;: <i>Novel Search Techniques for Long-Duration Gravitational Wave Signals</i>. Directrice&nbsp;: <a href="https://www.uib.eu/personal/ABTEzMzg0/">Alicia M. Sintes</a>&nbsp;; tuteur&nbsp;: Jaume Carot. <a href="https://www.uib.eu/Learn/estudis-de-doctorat/doctorat/TFIS/">Programme doctoral en physique</a>.',
+  'Soutenance prévue en juillet 2027. Financement par un contrat doctoral FPU.']
+
+[[cv.education]]
+title.en = '<b>MSc in Advanced Physics and Applied Mathematics</b>'
+title.ca = '<b>Màster en Física Avançada i Matemàtica Aplicada</b>'
+title.es = '<b>Máster en Física Avanzada y Matemática Aplicada</b>'
+title.fr = '<b>Master en physique avancée et mathématiques appliquées</b>'
+when = '2022–2023'
+where.en = 'University of the Balearic Islands (IAC3-UIB), Palma · 60 ECTS · <a href="https://www.uib.eu/Learn/estudis-de-master/master/MFMA/">programme</a>'
+where.ca = 'Universitat de les Illes Balears (IAC3-UIB), Palma · 60 ECTS · <a href="https://www.uib.eu/Learn/estudis-de-master/master/MFMA/">programa</a>'
+where.es = 'Universidad de las Islas Baleares (IAC3-UIB), Palma · 60 ECTS · <a href="https://www.uib.eu/Learn/estudis-de-master/master/MFMA/">programa</a>'
+where.fr = 'Université des îles Baléares (IAC3-UIB), Palma · 60 ECTS · <a href="https://www.uib.eu/Learn/estudis-de-master/master/MFMA/">programme</a>'
+bullets.en = [
+  'Average grade 9.60/10.',
+  'Thesis (9.9/10): <i>GPU-Accelerated Searches for Long-Duration Transient Gravitational Waves from Newborn Neutron Stars</i>, supervised by Alicia M. Sintes and Rodrigo Tenorio. <a href="https://fueib.org/ca/noticias/fueib/599/la-uib-i-inetum-lliuren-els-viii-premis-talentic">Accésit, VIII Premis TalenTIC</a>.']
+bullets.ca = [
+  'Nota mitjana: 9,60/10.',
+  'Treball de fi de màster (9,9/10): <i>GPU-Accelerated Searches for Long-Duration Transient Gravitational Waves from Newborn Neutron Stars</i>, dirigit per Alicia M. Sintes i Rodrigo Tenorio. <a href="https://fueib.org/ca/noticias/fueib/599/la-uib-i-inetum-lliuren-els-viii-premis-talentic">Accèssit als VIII Premis TalenTIC</a>.']
+bullets.es = [
+  'Nota media: 9,60/10.',
+  'Trabajo de fin de máster (9,9/10): <i>GPU-Accelerated Searches for Long-Duration Transient Gravitational Waves from Newborn Neutron Stars</i>, dirigido por Alicia M. Sintes y Rodrigo Tenorio. <a href="https://fueib.org/ca/noticias/fueib/599/la-uib-i-inetum-lliuren-els-viii-premis-talentic">Accésit en los VIII Premis TalenTIC</a>.']
+bullets.fr = [
+  'Moyenne&nbsp;: 9,60/10.',
+  'Mémoire de master (9,9/10)&nbsp;: <i>GPU-Accelerated Searches for Long-Duration Transient Gravitational Waves from Newborn Neutron Stars</i>, sous la direction d’Alicia M. Sintes et de Rodrigo Tenorio. <a href="https://fueib.org/ca/noticias/fueib/599/la-uib-i-inetum-lliuren-els-viii-premis-talentic">Accessit aux VIII<sup>es</sup> Premis TalenTIC</a>.']
+
+[[cv.education]]
+title.en = '<b>BSc in Physics</b>'
+title.ca = '<b>Grau en Física</b>'
+title.es = '<b>Grado en Física</b>'
+title.fr = '<b>Licence de physique</b>'
+when = '2018–2022'
+where.en = 'University of the Balearic Islands, Faculty of Science, Palma · 243 ECTS'
+where.ca = 'Universitat de les Illes Balears, Facultat de Ciències, Palma · 243 ECTS'
+where.es = 'Universidad de las Islas Baleares, Facultad de Ciencias, Palma · 243 ECTS'
+where.fr = 'Université des îles Baléares, Faculté des sciences, Palma · 243 ECTS'
+bullets.en = [
+  'Average grade 8.96/10, with 14 honour distinctions (<i>Matrícula d’Honor</i>), including Relativity and Cosmology, Astrophysics, Computer-Assisted Physics and Analytical Mechanics.',
+  'Thesis (9.9/10): <i>Characterization of the Adaptive Transient Hough method for searching gravitational waves coming from neutron star coalescence remnants</i>, supervised by Alicia M. Sintes and Rodrigo Tenorio. <a href="https://consellsocial.uib.cat/digitalAssets/704/704042_Resultat_PremisTFG_ConsellSocial_2021-22_20230125.pdf">Prize for the Best Final Degree Thesis</a> of the Faculty of Sciences.']
+bullets.ca = [
+  'Nota mitjana: 8,96/10, amb 14 matrícules d’honor, entre les quals Relativitat i Cosmologia, Astrofísica, Física Assistida per Ordinador i Mecànica Analítica.',
+  'Treball de fi de grau (9,9/10): <i>Characterization of the Adaptive Transient Hough method for searching gravitational waves coming from neutron star coalescence remnants</i>, dirigit per Alicia M. Sintes i Rodrigo Tenorio. <a href="https://consellsocial.uib.cat/digitalAssets/704/704042_Resultat_PremisTFG_ConsellSocial_2021-22_20230125.pdf">Premi al millor treball de fi de grau</a> de la Facultat de Ciències.']
+bullets.es = [
+  'Nota media: 8,96/10, con 14 matrículas de honor, entre ellas Relatividad y Cosmología, Astrofísica, Física Asistida por Ordenador y Mecánica Analítica.',
+  'Trabajo de fin de grado (9,9/10): <i>Characterization of the Adaptive Transient Hough method for searching gravitational waves coming from neutron star coalescence remnants</i>, dirigido por Alicia M. Sintes y Rodrigo Tenorio. <a href="https://consellsocial.uib.cat/digitalAssets/704/704042_Resultat_PremisTFG_ConsellSocial_2021-22_20230125.pdf">Premio al mejor trabajo de fin de grado</a> de la Facultad de Ciencias.']
+bullets.fr = [
+  'Moyenne&nbsp;: 8,96/10, avec 14 mentions d’excellence (<i>Matrícula d’Honor</i>), notamment en relativité et cosmologie, astrophysique, physique assistée par ordinateur et mécanique analytique.',
+  'Mémoire de licence (9,9/10)&nbsp;: <i>Characterization of the Adaptive Transient Hough method for searching gravitational waves coming from neutron star coalescence remnants</i>, sous la direction d’Alicia M. Sintes et de Rodrigo Tenorio. <a href="https://consellsocial.uib.cat/digitalAssets/704/704042_Resultat_PremisTFG_ConsellSocial_2021-22_20230125.pdf">Prix du meilleur mémoire de licence</a> de la Faculté des sciences.']
+
+[[cv.stays]]
+title.en = '<b>Max Planck Institute for Gravitational Physics (Albert Einstein Institute)</b>'
+title.ca = '<b>Institut Max Planck de Física Gravitacional (Institut Albert Einstein)</b>'
+title.es = '<b>Instituto Max Planck de Física Gravitacional (Instituto Albert Einstein)</b>'
+title.fr = '<b>Institut Max Planck de physique gravitationnelle (Institut Albert Einstein)</b>'
+when = 'Mar–May 2026'
+where.en = 'Astrophysical and Cosmological Relativity department, LISA DDPC; host: Jonathan Gair · Potsdam-Golm, Germany'
+where.ca = 'Departament de Relativitat Astrofísica i Cosmològica, DDPC de LISA; amfitrió: Jonathan Gair · Potsdam-Golm, Alemanya'
+where.es = 'Departamento de Relatividad Astrofísica y Cosmológica, DDPC de LISA; anfitrión: Jonathan Gair · Potsdam-Golm, Alemania'
+where.fr = 'Département de relativité astrophysique et cosmologique, DDPC de LISA&nbsp;; accueil&nbsp;: Jonathan Gair · Potsdam-Golm, Allemagne'
+bullets.en = ['Time-frequency search methods for extreme mass-ratio inspirals in LISA data, adapting techniques from long-duration ground-based searches; led to a lead-author paper.']
+bullets.ca = ['Mètodes de cerca temps-freqüència per a espirals de raó de masses extrema en dades de LISA, adaptant tècniques de les cerques terrestres de llarga durada; n’ha sorgit un article com a autor principal.']
+bullets.es = ['Métodos de búsqueda tiempo-frecuencia para espirales de razón de masas extrema en datos de LISA, adaptando técnicas de las búsquedas terrestres de larga duración; ha dado lugar a un artículo como autor principal.']
+bullets.fr = ['Méthodes de recherche temps-fréquence pour les spirales à rapport de masse extrême dans les données de LISA, en adaptant des techniques des recherches terrestres de longue durée&nbsp;; a donné lieu à un article en premier auteur.']
+
+[[cv.stays]]
+title.en = '<b>LIGO Hanford Observatory, LSC Fellow</b>'
+title.ca = '<b>Observatori LIGO Hanford, LSC Fellow</b>'
+title.es = '<b>Observatorio LIGO Hanford, LSC Fellow</b>'
+title.fr = '<b>Observatoire LIGO Hanford, LSC Fellow</b>'
+when = 'Sep–Dec 2025'
+where.en = 'Detector characterisation, with Sheila Dwyer and Robert Schofield · Richland, WA, USA'
+where.ca = 'Caracterització de detectors, amb Sheila Dwyer i Robert Schofield · Richland, WA, EUA'
+where.es = 'Caracterización de detectores, con Sheila Dwyer y Robert Schofield · Richland, WA, EE. UU.'
+where.fr = 'Caractérisation des détecteurs, avec Sheila Dwyer et Robert Schofield · Richland, WA, États-Unis'
+bullets.en = ['Traced the 29.97&nbsp;Hz comb to the pre-stabilised-laser video cameras; fast-shutter lock-loss study; violin-mode intermodulation and non-linearity; Rapid Response Team shifts. <a href="https://www.ultimahora.es/noticias/local/2026/02/03/2562003/dos-mallorquines-observatorio-ondas-gravitacionales-hanford.html">In the news</a>.']
+bullets.ca = ['Identificació de l’origen de la pinta de 29,97&nbsp;Hz a les càmeres de vídeo del làser preestabilitzat; estudi de pèrdues de bloqueig de l’obturador ràpid; intermodulació dels modes de violí i no linealitat; torns del Rapid Response Team. <a href="https://www.ultimahora.es/noticias/local/2026/02/03/2562003/dos-mallorquines-observatorio-ondas-gravitacionales-hanford.html">A la premsa</a>.']
+bullets.es = ['Identificación del origen del peine de 29,97&nbsp;Hz en las cámaras de vídeo del láser preestabilizado; estudio de pérdidas de bloqueo del obturador rápido; intermodulación de los modos de violín y no linealidad; turnos del Rapid Response Team. <a href="https://www.ultimahora.es/noticias/local/2026/02/03/2562003/dos-mallorquines-observatorio-ondas-gravitacionales-hanford.html">En la prensa</a>.']
+bullets.fr = ['Origine du peigne à 29,97&nbsp;Hz identifiée dans les caméras vidéo du laser préstabilisé&nbsp;; étude des pertes de verrouillage liées à l’obturateur rapide&nbsp;; intermodulation des modes de violon et non-linéarité&nbsp;; astreintes du Rapid Response Team. <a href="https://www.ultimahora.es/noticias/local/2026/02/03/2562003/dos-mallorquines-observatorio-ondas-gravitacionales-hanford.html">Dans la presse</a>.']
+
+[[cv.stays]]
+title.en = '<b>LIGO Livingston Observatory, LSC Fellow</b>'
+title.ca = '<b>Observatori LIGO Livingston, LSC Fellow</b>'
+title.es = '<b>Observatorio LIGO Livingston, LSC Fellow</b>'
+title.fr = '<b>Observatoire LIGO Livingston, LSC Fellow</b>'
+when = 'Sep–Dec 2024'
+where.en = 'Detector characterisation, with Anamaria Effler · Livingston, LA, USA'
+where.ca = 'Caracterització de detectors, amb Anamaria Effler · Livingston, LA, EUA'
+where.es = 'Caracterización de detectores, con Anamaria Effler · Livingston, LA, EE. UU.'
+where.fr = 'Caractérisation des détecteurs, avec Anamaria Effler · Livingston, LA, États-Unis'
+bullets.en = ['Cause of the 60&nbsp;Hz shoulder broadening; traced the 11.1111&nbsp;Hz comb to the corner-station vacuum rack; automated lock-loss power logging; fast-shutter repair; Rapid Response Team shifts. <a href="https://diari.uib.cat/Hemeroteca/Investigadors-de-lIAC3-contribueixen-a-millorar.cid797910">In the news</a>.']
+bullets.ca = ['Causa de l’eixamplament de les espatlles de 60&nbsp;Hz; identificació de l’origen de la pinta d’11,1111&nbsp;Hz al bastidor de buit de l’estació central; registre automàtic de la potència en les pèrdues de bloqueig; reparació de l’obturador ràpid; torns del Rapid Response Team. <a href="https://diari.uib.cat/Hemeroteca/Investigadors-de-lIAC3-contribueixen-a-millorar.cid797910">A la premsa</a>.']
+bullets.es = ['Causa del ensanchamiento de los hombros de 60&nbsp;Hz; identificación del origen del peine de 11,1111&nbsp;Hz en el bastidor de vacío de la estación central; registro automático de la potencia en las pérdidas de bloqueo; reparación del obturador rápido; turnos del Rapid Response Team. <a href="https://diari.uib.cat/Hemeroteca/Investigadors-de-lIAC3-contribueixen-a-millorar.cid797910">En la prensa</a>.']
+bullets.fr = ['Cause de l’élargissement des épaulements à 60&nbsp;Hz&nbsp;; origine du peigne à 11,1111&nbsp;Hz identifiée dans la baie à vide de la station centrale&nbsp;; enregistrement automatique de la puissance lors des pertes de verrouillage&nbsp;; réparation de l’obturateur rapide&nbsp;; astreintes du Rapid Response Team. <a href="https://diari.uib.cat/Hemeroteca/Investigadors-de-lIAC3-contribueixen-a-millorar.cid797910">Dans la presse</a>.']
+
+[[cv.positions]]
+title.en = '<b>Support scientist</b>'
+title.ca = '<b>Personal de suport a la recerca</b>'
+title.es = '<b>Personal de apoyo a la investigación</b>'
+title.fr = '<b>Personnel scientifique d’appui</b>'
+when = 'Sep 2023 – Jan 2024'
+where.en = 'IAC3, University of the Balearic Islands, GRAVITY group'
+where.ca = 'IAC3, Universitat de les Illes Balears, grup GRAVITY'
+where.es = 'IAC3, Universidad de las Islas Baleares, grupo GRAVITY'
+where.fr = 'IAC3, Université des îles Baléares, groupe GRAVITY'
+bullets.en = ['Development of new technologies for gravitational-wave data analysis (PI: A. M. Sintes).']
+bullets.ca = ['Desenvolupament de noves tecnologies per a l’anàlisi de dades d’ones gravitacionals (IP: A. M. Sintes).']
+bullets.es = ['Desarrollo de nuevas tecnologías para el análisis de datos de ondas gravitacionales (IP: A. M. Sintes).']
+bullets.fr = ['Développement de nouvelles technologies pour l’analyse des données d’ondes gravitationnelles (responsable&nbsp;: A. M. Sintes).']
+
+[[cv.positions]]
+title.en = '<b>SOIB INVESTIGO researcher</b>'
+title.ca = '<b>Contracte de recerca SOIB INVESTIGO</b>'
+title.es = '<b>Contrato de investigación SOIB INVESTIGO</b>'
+title.fr = '<b>Contrat de recherche SOIB INVESTIGO</b>'
+when = 'Sep 2022 – Sep 2023'
+where.en = 'IAC3, University of the Balearic Islands, GRAVITY group'
+where.ca = 'IAC3, Universitat de les Illes Balears, grup GRAVITY'
+where.es = 'IAC3, Universidad de las Islas Baleares, grupo GRAVITY'
+where.fr = 'IAC3, Université des îles Baléares, groupe GRAVITY'
+bullets.en = ['Computational challenges in the observation of gravitational waves (project RI-01.41/22, within PDR2020/11; PI: A. M. Sintes).']
+bullets.ca = ['Reptes computacionals en l’observació d’ones gravitacionals (projecte RI-01.41/22, dins de PDR2020/11; IP: A. M. Sintes).']
+bullets.es = ['Retos computacionales en la observación de ondas gravitacionales (proyecto RI-01.41/22, dentro de PDR2020/11; IP: A. M. Sintes).']
+bullets.fr = ['Défis numériques de l’observation des ondes gravitationnelles (projet RI-01.41/22, dans le cadre de PDR2020/11&nbsp;; responsable&nbsp;: A. M. Sintes).']
+
+[[cv.leadership]]
+title.en = '<b>Analysis and paper lead</b>, LVK O4a all-sky search for CWs from neutron stars in binary systems'
+title.ca = '<b>Direcció de l’anàlisi i de l’article</b>, cerca de tot el cel de la LVK d’ones contínues d’estrelles de neutrons en sistemes binaris amb dades d’O4a'
+title.es = '<b>Dirección del análisis y del artículo</b>, búsqueda en todo el cielo de la LVK de ondas continuas de estrellas de neutrones en sistemas binarios con datos de O4a'
+title.fr = '<b>Direction de l’analyse et de l’article</b>, recherche sur tout le ciel de la LVK d’ondes continues d’étoiles à neutrons dans des systèmes binaires (données d’O4a)'
+when = '2024–2026'
+
+[[cv.leadership]]
+title.en = '<b>Lead of the FastTracks team</b>, multi-pipeline LVK O4 all-sky search for isolated neutron stars'
+title.ca = '<b>Responsable de l’equip FastTracks</b>, cerca multipipeline de tot el cel de la LVK d’estrelles de neutrons aïllades amb dades d’O4'
+title.es = '<b>Responsable del equipo FastTracks</b>, búsqueda multipipeline en todo el cielo de la LVK de estrellas de neutrones aisladas con datos de O4'
+title.fr = '<b>Responsable de l’équipe FastTracks</b>, recherche multipipeline sur tout le ciel de la LVK d’étoiles à neutrons isolées (données d’O4)'
+when = '2025–present'
+
+[[cv.leadership]]
+title.en = '<b>Principal investigator</b>, MareNostrum&nbsp;5 allocation of 5,000,000 core-hours'
+title.ca = '<b>Investigador principal</b>, assignació de 5.000.000 d’hores de càlcul a MareNostrum&nbsp;5'
+title.es = '<b>Investigador principal</b>, asignación de 5.000.000 de horas de cálculo en MareNostrum&nbsp;5'
+title.fr = '<b>Responsable scientifique</b>, allocation de 5&#8239;000&#8239;000 heures de calcul sur MareNostrum&nbsp;5'
+when = '2025–2026'
+
+[[cv.leadership]]
+title.en = '<b>Search-method co-development</b>, FastTracks-based search for CWs from neutron stars in highly eccentric wide orbits'
+title.ca = '<b>Codesenvolupament d’un mètode de cerca</b> basat en FastTracks per a ones contínues d’estrelles de neutrons en òrbites amples i molt excèntriques'
+title.es = '<b>Codesarrollo de un método de búsqueda</b> basado en FastTracks para ondas continuas de estrellas de neutrones en órbitas amplias y muy excéntricas'
+title.fr = '<b>Co-développement d’une méthode de recherche</b> fondée sur FastTracks pour les ondes continues d’étoiles à neutrons sur des orbites larges et très excentriques'
+when = '2026'
+
+[[cv.leadership]]
+title.en = '<b>LIGO Rapid Response Team</b>, level-0 detection shifts during O4'
+title.ca = '<b>LIGO Rapid Response Team</b>, torns de detecció de nivell 0 durant O4'
+title.es = '<b>LIGO Rapid Response Team</b>, turnos de detección de nivel 0 durante O4'
+title.fr = '<b>LIGO Rapid Response Team</b>, astreintes de détection de niveau 0 pendant O4'
+when = '2024, 2025'
+
+[[cv.leadership]]
+title.en = '<b>LVK Lines Investigations WG</b>, co-author of the O4 line and comb lists for CW searches'
+title.ca = '<b>Grup de treball Lines Investigations de la LVK</b>, coautor de les llistes de línies i pintes d’O4 per a les cerques d’ones contínues'
+title.es = '<b>Grupo de trabajo Lines Investigations de la LVK</b>, coautor de las listas de líneas y peines de O4 para las búsquedas de ondas continuas'
+title.fr = '<b>Groupe de travail Lines Investigations de la LVK</b>, coauteur des listes de raies et de peignes d’O4 pour les recherches d’ondes continues'
+when = '2025–present'
+
+[[cv.leadership]]
+title.en = '<b>Official translator</b> of LIGO science summaries into Catalan and Spanish'
+title.ca = '<b>Traductor oficial</b> dels resums científics de LIGO al català i al castellà'
+title.es = '<b>Traductor oficial</b> de los resúmenes científicos de LIGO al catalán y al castellano'
+title.fr = '<b>Traducteur officiel</b> des résumés scientifiques de LIGO en catalan et en espagnol'
+when = '2021–present'
+
+[[cv.teaching]]
+title.en = '<b>Co-supervision</b>: Sofía Bussières (PhD, sensitivity optimisation of CW searches) and Salvador Gámez (MSc)'
+title.ca = '<b>Codirecció</b>: Sofía Bussières (doctorat, optimització de la sensibilitat de les cerques d’ones contínues) i Salvador Gámez (màster)'
+title.es = '<b>Codirección</b>: Sofía Bussières (doctorado, optimización de la sensibilidad de las búsquedas de ondas continuas) y Salvador Gámez (máster)'
+title.fr = '<b>Co-encadrement</b>&nbsp;: Sofía Bussières (doctorat, optimisation de la sensibilité des recherches d’ondes continues) et Salvador Gámez (master)'
+when = '2025–present'
+
+[[cv.teaching]]
+title.en = '<b>Mentor</b>, MENTORiment programme: introducing research to pre-university students, with A. M. Sintes and S. Husa'
+title.ca = '<b>Mentor</b>, programa MENTORiment: iniciació a la recerca d’estudiants preuniversitaris, amb A. M. Sintes i S. Husa'
+title.es = '<b>Mentor</b>, programa MENTORiment: iniciación a la investigación de estudiantes preuniversitarios, con A. M. Sintes y S. Husa'
+title.fr = '<b>Mentor</b>, programme MENTORiment&nbsp;: initiation à la recherche d’élèves pré-universitaires, avec A. M. Sintes et S. Husa'
+when = '2024–2025'
+
+[[cv.teaching]]
+title.en = '<b>Assistant professor</b>, Relativity and Cosmology (BSc Physics), 30&nbsp;h'
+title.ca = '<b>Docència</b>, Relativitat i Cosmologia (Grau en Física), 30&nbsp;h'
+title.es = '<b>Docencia</b>, Relatividad y Cosmología (Grado en Física), 30&nbsp;h'
+title.fr = '<b>Enseignement</b>, Relativité et cosmologie (licence de physique), 30&nbsp;h'
+when = '2024–2025'
+
+[[cv.teaching]]
+title.en = '<b>Assistant professor</b>, Fundamentals of Facilities (BSc Building Engineering), 20&nbsp;h per year'
+title.ca = '<b>Docència</b>, Fonaments d’Instal·lacions (Grau en Edificació), 20&nbsp;h per curs'
+title.es = '<b>Docencia</b>, Fundamentos de Instalaciones (Grado en Edificación), 20&nbsp;h por curso'
+title.fr = '<b>Enseignement</b>, Fondements des installations (licence de génie du bâtiment), 20&nbsp;h par an'
+when = '2024–2027'
+
+[[cv.teaching]]
+title.en = '<b>Assistant professor</b>, Differential Equations (BSc Physics), 27&nbsp;h per year'
+title.ca = '<b>Docència</b>, Equacions Diferencials (Grau en Física), 27&nbsp;h per curs'
+title.es = '<b>Docencia</b>, Ecuaciones Diferenciales (Grado en Física), 27&nbsp;h por curso'
+title.fr = '<b>Enseignement</b>, Équations différentielles (licence de physique), 27&nbsp;h par an'
+when = '2025–2027'
+
+[[cv.teaching]]
+title.en = '<b>Assistant professor</b>, Tensor Calculus and Groups (BSc Physics), 10&nbsp;h per year'
+title.ca = '<b>Docència</b>, Càlcul Tensorial i Grups (Grau en Física), 10&nbsp;h per curs'
+title.es = '<b>Docencia</b>, Cálculo Tensorial y Grupos (Grado en Física), 10&nbsp;h por curso'
+title.fr = '<b>Enseignement</b>, Calcul tensoriel et groupes (licence de physique), 10&nbsp;h par an'
+when = '2025–2026'
+
+[[cv.grants]]
+title.en = '<b>FPU predoctoral fellowship</b>'
+title.ca = '<b>Contracte predoctoral FPU</b>'
+title.es = '<b>Contrato predoctoral FPU</b>'
+title.fr = '<b>Contrat doctoral FPU</b>'
+url = 'https://www.ciencia.gob.es/Convocatorias/2022/FPU2022.html'
+when = '2022'
+where.en = 'Ministerio de Universidades, Spain · ref. FPU22/01187 · competitive national call'
+where.ca = 'Ministeri d’Universitats · ref. FPU22/01187 · convocatòria competitiva estatal'
+where.es = 'Ministerio de Universidades · ref. FPU22/01187 · convocatoria competitiva estatal'
+where.fr = 'Ministère espagnol des Universités · réf. FPU22/01187 · appel national compétitif'
+bullets.en = ['Four-year predoctoral contract: <i>Search for continuous and long-duration transient gravitational waves</i>.']
+bullets.ca = ['Contracte predoctoral de quatre anys: <i>Search for continuous and long-duration transient gravitational waves</i>.']
+bullets.es = ['Contrato predoctoral de cuatro años: <i>Search for continuous and long-duration transient gravitational waves</i>.']
+bullets.fr = ['Contrat doctoral de quatre ans&nbsp;: <i>Search for continuous and long-duration transient gravitational waves</i>.']
+
+[[cv.grants]]
+title.en = '<b>MareNostrum&nbsp;5 allocations</b>'
+title.ca = '<b>Assignacions a MareNostrum&nbsp;5</b>'
+title.es = '<b>Asignaciones en MareNostrum&nbsp;5</b>'
+title.fr = '<b>Allocations sur MareNostrum&nbsp;5</b>'
+when = '2024–2026'
+where = 'Red Española de Supercomputación, Barcelona Supercomputing Center'
+bullets.en = [
+  'PI: <i>All-sky search for continuous gravitational-wave signals from unknown isolated sources in the fourth LIGO-Virgo-KAGRA observing run</i>. FI-2025-3-0010; 5,000,000 core-hours; 12/2025–05/2026.',
+  'Team member (PI: R. Tenorio): <i>Continuous gravitational-wave search for unknown binary sources in Advanced LIGO O4 data</i>. FI-2025-1-0022; 3,000,000 core-hours; 03/2025–06/2025.',
+  'Team member (PI: R. Tenorio): <i>Searching for continuous gravitational-wave signals from unknown sources in Advanced LIGO O4 data</i>. FI-2024-3-0013; 650,000 core-hours; 11/2024–02/2025.']
+bullets.ca = [
+  'IP: <i>All-sky search for continuous gravitational-wave signals from unknown isolated sources in the fourth LIGO-Virgo-KAGRA observing run</i>. FI-2025-3-0010; 5.000.000 d’hores de càlcul; 12/2025–05/2026.',
+  'Membre de l’equip (IP: R. Tenorio): <i>Continuous gravitational-wave search for unknown binary sources in Advanced LIGO O4 data</i>. FI-2025-1-0022; 3.000.000 d’hores de càlcul; 03/2025–06/2025.',
+  'Membre de l’equip (IP: R. Tenorio): <i>Searching for continuous gravitational-wave signals from unknown sources in Advanced LIGO O4 data</i>. FI-2024-3-0013; 650.000 hores de càlcul; 11/2024–02/2025.']
+bullets.es = [
+  'IP: <i>All-sky search for continuous gravitational-wave signals from unknown isolated sources in the fourth LIGO-Virgo-KAGRA observing run</i>. FI-2025-3-0010; 5.000.000 de horas de cálculo; 12/2025–05/2026.',
+  'Miembro del equipo (IP: R. Tenorio): <i>Continuous gravitational-wave search for unknown binary sources in Advanced LIGO O4 data</i>. FI-2025-1-0022; 3.000.000 de horas de cálculo; 03/2025–06/2025.',
+  'Miembro del equipo (IP: R. Tenorio): <i>Searching for continuous gravitational-wave signals from unknown sources in Advanced LIGO O4 data</i>. FI-2024-3-0013; 650.000 horas de cálculo; 11/2024–02/2025.']
+bullets.fr = [
+  'Responsable&nbsp;: <i>All-sky search for continuous gravitational-wave signals from unknown isolated sources in the fourth LIGO-Virgo-KAGRA observing run</i>. FI-2025-3-0010&nbsp;; 5&#8239;000&#8239;000 heures de calcul&nbsp;; 12/2025–05/2026.',
+  'Membre de l’équipe (responsable&nbsp;: R. Tenorio)&nbsp;: <i>Continuous gravitational-wave search for unknown binary sources in Advanced LIGO O4 data</i>. FI-2025-1-0022&nbsp;; 3&#8239;000&#8239;000 heures de calcul&nbsp;; 03/2025–06/2025.',
+  'Membre de l’équipe (responsable&nbsp;: R. Tenorio)&nbsp;: <i>Searching for continuous gravitational-wave signals from unknown sources in Advanced LIGO O4 data</i>. FI-2024-3-0013&nbsp;; 650&#8239;000 heures de calcul&nbsp;; 11/2024–02/2025.']
+
+[[cv.grants]]
+title.en = '<b>ARTEMISA GPU allocations</b>'
+title.ca = '<b>Assignacions de GPU a ARTEMISA</b>'
+title.es = '<b>Asignaciones de GPU en ARTEMISA</b>'
+title.fr = '<b>Allocations GPU sur ARTEMISA</b>'
+url = 'https://artemisa.ific.uv.es/web/'
+when = '2022–present'
+where.en = 'Instituto de Física Corpuscular (IFIC, UV-CSIC), Valencia'
+where.ca = 'Instituto de Física Corpuscular (IFIC, UV-CSIC), València'
+where.es = 'Instituto de Física Corpuscular (IFIC, UV-CSIC), Valencia'
+where.fr = 'Instituto de Física Corpuscular (IFIC, UV-CSIC), Valence'
+bullets.en = ['Team member in eight calls (2022–2025; PIs: D. Keitel, R. Tenorio, A. M. Sintes) on GPU- and neural-network-based searches for continuous and long-duration transient gravitational waves; member of call 2026.2.']
+bullets.ca = ['Membre de l’equip en vuit convocatòries (2022–2025; IP: D. Keitel, R. Tenorio, A. M. Sintes) sobre cerques d’ones gravitacionals contínues i transitòries de llarga durada basades en GPU i xarxes neuronals; membre de la convocatòria 2026.2.']
+bullets.es = ['Miembro del equipo en ocho convocatorias (2022–2025; IP: D. Keitel, R. Tenorio, A. M. Sintes) sobre búsquedas de ondas gravitacionales continuas y transitorias de larga duración basadas en GPU y redes neuronales; miembro de la convocatoria 2026.2.']
+bullets.fr = ['Membre de l’équipe dans huit appels (2022–2025&nbsp;; responsables&nbsp;: D. Keitel, R. Tenorio, A. M. Sintes) portant sur des recherches d’ondes gravitationnelles continues et transitoires de longue durée fondées sur les GPU et les réseaux de neurones&nbsp;; membre de l’appel 2026.2.']
+
+[[cv.grants]]
+title.en = '<b>Collaboration grant</b>, Spanish Ministry of Education, Physics Department, UIB (400&nbsp;h)'
+title.ca = '<b>Beca de col·laboració</b>, Ministeri d’Educació, Departament de Física, UIB (400&nbsp;h)'
+title.es = '<b>Beca de colaboración</b>, Ministerio de Educación, Departamento de Física, UIB (400&nbsp;h)'
+title.fr = '<b>Bourse de collaboration</b>, ministère espagnol de l’Éducation, Département de physique, UIB (400&nbsp;h)'
+when = '2021–2022'
+
+[[cv.grants]]
+title.en = '<b><a href="https://cep.uib.cat/Noticia/Ajuts-CEP-Santander-per-als-estudis-oficials-de.cid704827#RESOLUCIO">CEP-Santander grant</a></b> for official master’s studies'
+title.ca = '<b><a href="https://cep.uib.cat/Noticia/Ajuts-CEP-Santander-per-als-estudis-oficials-de.cid704827#RESOLUCIO">Ajut CEP-Santander</a></b> per a estudis oficials de màster'
+title.es = '<b><a href="https://cep.uib.cat/Noticia/Ajuts-CEP-Santander-per-als-estudis-oficials-de.cid704827#RESOLUCIO">Ayuda CEP-Santander</a></b> para estudios oficiales de máster'
+title.fr = '<b><a href="https://cep.uib.cat/Noticia/Ajuts-CEP-Santander-per-als-estudis-oficials-de.cid704827#RESOLUCIO">Bourse CEP-Santander</a></b> pour des études officielles de master'
+when = '2022–2023'
+
+[[cv.awards]]
+title = '<b>LSC Recognition Program</b>'
+url = 'https://laac.docs.ligo.org/recognition/2026/10/06/joan-rene-merou'
+when = '2026'
+where.en = 'LIGO Scientific Collaboration, recognised for:'
+where.ca = 'LIGO Scientific Collaboration, en reconeixement de:'
+where.es = 'LIGO Scientific Collaboration, en reconocimiento de:'
+where.fr = 'LIGO Scientific Collaboration, en reconnaissance de&nbsp;:'
+bullets.en = [
+  'Detector commissioning at LIGO Livingston and LIGO Hanford.',
+  'Leading the writing team of the O4a all-sky binary CW paper; member of the writing team of the O4 all-sky isolated neutron star paper.',
+  'Development and maintenance of the BinarySkyHough and FastTracks CW pipelines.',
+  'Rapid response and parameter estimation for four candidate events.',
+  'Science communication: science summaries, translations and a <i>LIGO Magazine</i> article.']
+bullets.ca = [
+  'La posada a punt dels detectors a LIGO Livingston i LIGO Hanford.',
+  'La direcció de l’equip de redacció de l’article de la cerca binària de tot el cel d’O4a, i la participació en el de la cerca d’estrelles de neutrons aïllades d’O4.',
+  'El desenvolupament i el manteniment dels pipelines BinarySkyHough i FastTracks.',
+  'La resposta ràpida i l’estimació de paràmetres de quatre esdeveniments candidats.',
+  'La divulgació científica: resums científics, traduccions i un article a la <i>LIGO Magazine</i>.']
+bullets.es = [
+  'La puesta a punto de los detectores en LIGO Livingston y LIGO Hanford.',
+  'La dirección del equipo de redacción del artículo de la búsqueda binaria en todo el cielo de O4a, y la participación en el de la búsqueda de estrellas de neutrones aisladas de O4.',
+  'El desarrollo y el mantenimiento de los pipelines BinarySkyHough y FastTracks.',
+  'La respuesta rápida y la estimación de parámetros de cuatro eventos candidatos.',
+  'La divulgación científica: resúmenes científicos, traducciones y un artículo en la <i>LIGO Magazine</i>.']
+bullets.fr = [
+  'La mise en service des détecteurs à LIGO Livingston et LIGO Hanford.',
+  'La direction de l’équipe de rédaction de l’article de la recherche binaire sur tout le ciel d’O4a, et la participation à celle de la recherche d’étoiles à neutrons isolées d’O4.',
+  'Le développement et la maintenance des pipelines BinarySkyHough et FastTracks.',
+  'La réponse rapide et l’estimation des paramètres de quatre événements candidats.',
+  'La vulgarisation scientifique&nbsp;: résumés scientifiques, traductions et un article dans le <i>LIGO Magazine</i>.']
+
+[[cv.awards]]
+title.en = '<b>Winner</b>, <a href="https://diari.uib.es/w/el-vi-concurs-de-divulgacio-cientifica-de-la-uib-ja-te-guanyadors">VI UIB Scientific Outreach Contest</a> (general modality), for <i>De Mallorca a LIGO: descifrando el lenguaje del universo</i>'
+title.ca = '<b>Primer premi</b>, <a href="https://diari.uib.es/w/el-vi-concurs-de-divulgacio-cientifica-de-la-uib-ja-te-guanyadors">VI Concurs de Divulgació Científica de la UIB</a> (modalitat general), amb <i>De Mallorca a LIGO: descifrando el lenguaje del universo</i>'
+title.es = '<b>Primer premio</b>, <a href="https://diari.uib.es/w/el-vi-concurs-de-divulgacio-cientifica-de-la-uib-ja-te-guanyadors">VI Concurso de Divulgación Científica de la UIB</a> (modalidad general), con <i>De Mallorca a LIGO: descifrando el lenguaje del universo</i>'
+title.fr = '<b>Premier prix</b>, <a href="https://diari.uib.es/w/el-vi-concurs-de-divulgacio-cientifica-de-la-uib-ja-te-guanyadors">VI<sup>e</sup> concours de vulgarisation scientifique de l’UIB</a> (catégorie générale), pour <i>De Mallorca a LIGO: descifrando el lenguaje del universo</i>'
+when = '2025'
+
+[[cv.awards]]
+title.en = '<b>Accésit</b>, VIII Premis TalenTIC (UIB and Inetum), for the MSc thesis'
+title.ca = '<b>Accèssit</b>, VIII Premis TalenTIC (UIB i Inetum), pel treball de fi de màster'
+title.es = '<b>Accésit</b>, VIII Premis TalenTIC (UIB e Inetum), por el trabajo de fin de máster'
+title.fr = '<b>Accessit</b>, VIII<sup>es</sup> Premis TalenTIC (UIB et Inetum), pour le mémoire de master'
+when = '2024'
+
+[[cv.awards]]
+title.en = '<b>Prize for the Best Final Degree Thesis</b>, Faculty of Sciences, Social Council of the UIB'
+title.ca = '<b>Premi al millor treball de fi de grau</b>, Facultat de Ciències, Consell Social de la UIB'
+title.es = '<b>Premio al mejor trabajo de fin de grado</b>, Facultad de Ciencias, Consejo Social de la UIB'
+title.fr = '<b>Prix du meilleur mémoire de licence</b>, Faculté des sciences, Conseil social de l’UIB'
+when = '2022'
+
+# Project titles stay in English; only the role labels change.
+[[cv.projects]]
+title.en = '<i>New discoveries in GW astronomy with advanced detectors</i> (PID2024-157460NA-I00; PIs: P. Covas, A. Ramos-Buades)'
+title.ca = '<i>New discoveries in GW astronomy with advanced detectors</i> (PID2024-157460NA-I00; IP: P. Covas, A. Ramos-Buades)'
+title.es = '<i>New discoveries in GW astronomy with advanced detectors</i> (PID2024-157460NA-I00; IP: P. Covas, A. Ramos-Buades)'
+title.fr = '<i>New discoveries in GW astronomy with advanced detectors</i> (PID2024-157460NA-I00&nbsp;; resp.&nbsp;: P. Covas, A. Ramos-Buades)'
+when = '2025–2028'
+
+[[cv.projects]]
+title = '<i>SCALES: Superfluid Condensates in Astrophysics and Laboratory Experiments</i> (<a href="https://www.cost.eu/actions/CA24139/">COST Action CA24139</a>)'
+when = '2025–2029'
+
+[[cv.projects]]
+title.en = '<i>New frontiers in GW physics: observations at design sensitivity and beyond</i> (PID2022-138626NB-I00; PIs: A. M. Sintes, S. Husa)'
+title.ca = '<i>New frontiers in GW physics: observations at design sensitivity and beyond</i> (PID2022-138626NB-I00; IP: A. M. Sintes, S. Husa)'
+title.es = '<i>New frontiers in GW physics: observations at design sensitivity and beyond</i> (PID2022-138626NB-I00; IP: A. M. Sintes, S. Husa)'
+title.fr = '<i>New frontiers in GW physics: observations at design sensitivity and beyond</i> (PID2022-138626NB-I00&nbsp;; resp.&nbsp;: A. M. Sintes, S. Husa)'
+when = '2023–2027'
+
+[[cv.projects]]
+title.en = '<i>Advanced technologies for the exploration of the Universe and its components</i> (SINCO2022/6719, NextGenerationEU; PI: A. M. Sintes)'
+title.ca = '<i>Advanced technologies for the exploration of the Universe and its components</i> (SINCO2022/6719, NextGenerationEU; IP: A. M. Sintes)'
+title.es = '<i>Advanced technologies for the exploration of the Universe and its components</i> (SINCO2022/6719, NextGenerationEU; IP: A. M. Sintes)'
+title.fr = '<i>Advanced technologies for the exploration of the Universe and its components</i> (SINCO2022/6719, NextGenerationEU&nbsp;; resp.&nbsp;: A. M. Sintes)'
+when = '2022–2025'
+
+[[cv.projects]]
+title.en = '<i>Challenges in GW observation with the international ground-detector network in O4</i> (PDR2020/11; PI: A. M. Sintes)'
+title.ca = '<i>Challenges in GW observation with the international ground-detector network in O4</i> (PDR2020/11; IP: A. M. Sintes)'
+title.es = '<i>Challenges in GW observation with the international ground-detector network in O4</i> (PDR2020/11; IP: A. M. Sintes)'
+title.fr = '<i>Challenges in GW observation with the international ground-detector network in O4</i> (PDR2020/11&nbsp;; resp.&nbsp;: A. M. Sintes)'
+when = '2021–2024'
+
+[[cv.projects]]
+title.en = '<i>Exploiting the scientific potential of advanced GW detectors at design sensitivity</i> (PID2019-106416GB-I00; PIs: A. M. Sintes, S. Husa)'
+title.ca = '<i>Exploiting the scientific potential of advanced GW detectors at design sensitivity</i> (PID2019-106416GB-I00; IP: A. M. Sintes, S. Husa)'
+title.es = '<i>Exploiting the scientific potential of advanced GW detectors at design sensitivity</i> (PID2019-106416GB-I00; IP: A. M. Sintes, S. Husa)'
+title.fr = '<i>Exploiting the scientific potential of advanced GW detectors at design sensitivity</i> (PID2019-106416GB-I00&nbsp;; resp.&nbsp;: A. M. Sintes, S. Husa)'
+when = '2020–2023'
+
+[[cv.projects]]
+title = '<i>G2Net: a network for Gravitational Waves, Geophysics and Machine Learning</i> (COST Action CA17137)'
+when = '2023'
+
+# The first four memberships also appear on the research page.
+[[cv.memberships]]
+title.en = '<a href="https://www.et-gw.eu/">Einstein Telescope Collaboration</a>, core member'
+title.ca = '<a href="https://www.et-gw.eu/">Col·laboració Einstein Telescope</a>, membre de ple dret'
+title.es = '<a href="https://www.et-gw.eu/">Colaboración Einstein Telescope</a>, miembro de pleno derecho'
+title.fr = '<a href="https://www.et-gw.eu/">Collaboration Einstein Telescope</a>, membre à part entière'
+when = '2026–present'
+
+[[cv.memberships]]
+title.en = '<a href="https://www.lisamission.org/">LISA Consortium</a>, core member; DDPC L2D group'
+title.ca = '<a href="https://www.lisamission.org/">Consorci LISA</a>, membre de ple dret; grup L2D del DDPC'
+title.es = '<a href="https://www.lisamission.org/">Consorcio LISA</a>, miembro de pleno derecho; grupo L2D del DDPC'
+title.fr = '<a href="https://www.lisamission.org/">Consortium LISA</a>, membre à part entière&nbsp;; groupe L2D du DDPC'
+when = '2025–present'
+
+[[cv.memberships]]
+title.en = '<a href="https://www.ligo.org/">LIGO Scientific Collaboration</a>, Continuous Waves and Detector Characterization groups'
+title.ca = '<a href="https://www.ligo.org/">LIGO Scientific Collaboration</a>, grups d’ones contínues i de caracterització de detectors'
+title.es = '<a href="https://www.ligo.org/">LIGO Scientific Collaboration</a>, grupos de ondas continuas y de caracterización de detectores'
+title.fr = '<a href="https://www.ligo.org/">LIGO Scientific Collaboration</a>, groupes ondes continues et caractérisation des détecteurs'
+when = '2021–present'
+
+[[cv.memberships]]
+title.en = '<a href="http://grg.uib.es/">Gravitational Physics group: Theory and Observation (GRAVITY)</a>, IAC3-UIB'
+title.ca = '<a href="http://grg.uib.es/">Grup de Física Gravitacional: Teoria i Observació (GRAVITY)</a>, IAC3-UIB'
+title.es = '<a href="http://grg.uib.es/">Grupo de Física Gravitacional: Teoría y Observación (GRAVITY)</a>, IAC3-UIB'
+title.fr = '<a href="http://grg.uib.es/">Groupe de physique gravitationnelle&nbsp;: théorie et observation (GRAVITY)</a>, IAC3-UIB'
+when = '2021–present'
+
+[[cv.memberships]]
+title.en = '<a href="http://solar.uib.es/">Solar Physics Group</a>, UIB, collaborating student'
+title.ca = '<a href="http://solar.uib.es/">Grup de Física Solar</a>, UIB, estudiant col·laborador'
+title.es = '<a href="http://solar.uib.es/">Grupo de Física Solar</a>, UIB, estudiante colaborador'
+title.fr = '<a href="http://solar.uib.es/">Groupe de physique solaire</a>, UIB, étudiant collaborateur'
+when = '2021–2022'
+
+[[cv.memberships]]
+title.en = '<a href="https://www.sea-astronomia.es/">Spanish Astronomical Society (SEA)</a>, junior member'
+title.ca = '<a href="https://www.sea-astronomia.es/">Societat Espanyola d’Astronomia (SEA)</a>, membre júnior'
+title.es = '<a href="https://www.sea-astronomia.es/">Sociedad Española de Astronomía (SEA)</a>, miembro júnior'
+title.fr = '<a href="https://www.sea-astronomia.es/">Société espagnole d’astronomie (SEA)</a>, membre junior'
+when = '2024–present'
+
+[[cv.memberships]]
+title.en = '<a href="https://eas.unige.ch/">European Astronomical Society (EAS)</a>, member'
+title.ca = '<a href="https://eas.unige.ch/">Societat Astronòmica Europea (EAS)</a>, membre'
+title.es = '<a href="https://eas.unige.ch/">Sociedad Astronómica Europea (EAS)</a>, miembro'
+title.fr = '<a href="https://eas.unige.ch/">Société européenne d’astronomie (EAS)</a>, membre'
+when = '2024–present'
+
+[[cv.schools]]
+title.en = '<a href="https://grg.uib.es/10thAnniversaryGW150914/">The 10th Anniversary of the Discovery of Gravitational Waves</a>, UIB, Palma'
+title.ca = '<a href="https://grg.uib.es/10thAnniversaryGW150914/">10è aniversari del descobriment de les ones gravitacionals</a>, UIB, Palma'
+title.es = '<a href="https://grg.uib.es/10thAnniversaryGW150914/">10.º aniversario del descubrimiento de las ondas gravitacionales</a>, UIB, Palma'
+title.fr = '<a href="https://grg.uib.es/10thAnniversaryGW150914/">10<sup>e</sup> anniversaire de la découverte des ondes gravitationnelles</a>, UIB, Palma'
+when = 'Sep 2025'
+
+[[cv.schools]]
+title.en = '<i>Detecting Continuous Waves in the Continuous Observing Era</i>, LVK CW workshop, University of Glasgow'
+title.ca = '<i>Detecting Continuous Waves in the Continuous Observing Era</i>, taller d’ones contínues de la LVK, Universitat de Glasgow'
+title.es = '<i>Detecting Continuous Waves in the Continuous Observing Era</i>, taller de ondas continuas de la LVK, Universidad de Glasgow'
+title.fr = '<i>Detecting Continuous Waves in the Continuous Observing Era</i>, atelier ondes continues de la LVK, Université de Glasgow'
+when = 'Jul 2025'
+
+[[cv.schools]]
+title.en = '<a href="https://agenda.infn.it/event/38520/">SIGRAV International School 2024: Measuring Gravity</a> (25&nbsp;h), Vietri sul Mare, Italy'
+title.ca = '<a href="https://agenda.infn.it/event/38520/">SIGRAV International School 2024: Measuring Gravity</a> (25&nbsp;h), Vietri sul Mare, Itàlia'
+title.es = '<a href="https://agenda.infn.it/event/38520/">SIGRAV International School 2024: Measuring Gravity</a> (25&nbsp;h), Vietri sul Mare, Italia'
+title.fr = '<a href="https://agenda.infn.it/event/38520/">SIGRAV International School 2024: Measuring Gravity</a> (25&nbsp;h), Vietri sul Mare, Italie'
+when = 'Feb 2024'
+
+[[cv.schools]]
+title.en = '<a href="https://indico.in2p3.fr/event/29050/">Second MaNiTou Summer School on Gravitational Waves</a> (27.5&nbsp;h), Nice, France'
+title.ca = '<a href="https://indico.in2p3.fr/event/29050/">Segona Escola d’Estiu MaNiTou sobre Ones Gravitacionals</a> (27,5&nbsp;h), Niça, França'
+title.es = '<a href="https://indico.in2p3.fr/event/29050/">Segunda Escuela de Verano MaNiTou sobre Ondas Gravitacionales</a> (27,5&nbsp;h), Niza, Francia'
+title.fr = '<a href="https://indico.in2p3.fr/event/29050/">Deuxième école d’été MaNiTou sur les ondes gravitationnelles</a> (27,5&nbsp;h), Nice'
+when = 'Jul 2023'
+
+[[cv.schools]]
+title.en = '<a href="https://www.hpc.cineca.it/news/cineca-gpu-hackathon-2023-registration-open">CINECA GPU Hackathon</a>, with CINECA and NVIDIA (ACWA team)'
+title.ca = '<a href="https://www.hpc.cineca.it/news/cineca-gpu-hackathon-2023-registration-open">CINECA GPU Hackathon</a>, amb CINECA i NVIDIA (equip ACWA)'
+title.es = '<a href="https://www.hpc.cineca.it/news/cineca-gpu-hackathon-2023-registration-open">CINECA GPU Hackathon</a>, con CINECA y NVIDIA (equipo ACWA)'
+title.fr = '<a href="https://www.hpc.cineca.it/news/cineca-gpu-hackathon-2023-registration-open">CINECA GPU Hackathon</a>, avec CINECA et NVIDIA (équipe ACWA)'
+when = 'Jun 2023'
+
+[[cv.schools]]
+title.en = '<a href="https://indico.physics.auth.gr/event/14/">4th G2Net Training School on Machine Learning for Gravitational Waves</a> (16.5&nbsp;h, remote), Thessaloniki'
+title.ca = '<a href="https://indico.physics.auth.gr/event/14/">4a Escola de Formació G2Net sobre aprenentatge automàtic per a ones gravitacionals</a> (16,5&nbsp;h, en línia), Tessalònica'
+title.es = '<a href="https://indico.physics.auth.gr/event/14/">4.ª Escuela de Formación G2Net sobre aprendizaje automático para ondas gravitacionales</a> (16,5&nbsp;h, en línea), Tesalónica'
+title.fr = '<a href="https://indico.physics.auth.gr/event/14/">4<sup>e</sup> école de formation G2Net sur l’apprentissage automatique pour les ondes gravitationnelles</a> (16,5&nbsp;h, à distance), Thessalonique'
+when = '2023'
+
+[[cv.schools]]
+title.en = '<a href="https://indico.ific.uv.es/event/6707/timetable/?view=standard">IFIC Summer Student Programme</a> (78&nbsp;h), Valencia: characterisation of dichroic filters for DUNE'
+title.ca = '<a href="https://indico.ific.uv.es/event/6707/timetable/?view=standard">Programa d’estudiants d’estiu de l’IFIC</a> (78&nbsp;h), València: caracterització de filtres dicroics per a DUNE'
+title.es = '<a href="https://indico.ific.uv.es/event/6707/timetable/?view=standard">Programa de estudiantes de verano del IFIC</a> (78&nbsp;h), Valencia: caracterización de filtros dicroicos para DUNE'
+title.fr = '<a href="https://indico.ific.uv.es/event/6707/timetable/?view=standard">Programme d’été pour étudiants de l’IFIC</a> (78&nbsp;h), Valence&nbsp;: caractérisation de filtres dichroïques pour DUNE'
+when = 'Jul 2022'
+
+[[cv.schools]]
+title.en = 'Introduction to quantum computation and Qiskit (12&nbsp;h), UIB and IFISC'
+title.ca = 'Introducció a la computació quàntica i Qiskit (12&nbsp;h), UIB i IFISC'
+title.es = 'Introducción a la computación cuántica y Qiskit (12&nbsp;h), UIB e IFISC'
+title.fr = 'Introduction au calcul quantique et à Qiskit (12&nbsp;h), UIB et IFISC'
+when = '2022'
+
+[[cv.languages]]
+title.en = '<b>Catalan</b>, <b>Spanish</b>'
+title.ca = '<b>Català</b>, <b>castellà</b>'
+title.es = '<b>Catalán</b>, <b>castellano</b>'
+title.fr = '<b>Catalan</b>, <b>espagnol</b>'
+when.en = 'native'
+when.ca = 'llengües maternes'
+when.es = 'lenguas maternas'
+when.fr = 'langues maternelles'
+
+[[cv.languages]]
+title.en = '<b>English</b>: Aptis General Test, British Council, 195/200'
+title.ca = '<b>Anglès</b>: Aptis General Test, British Council, 195/200'
+title.es = '<b>Inglés</b>: Aptis General Test, British Council, 195/200'
+title.fr = '<b>Anglais</b>&nbsp;: Aptis General Test, British Council, 195/200'
+when = 'C1'
+
+[[cv.languages]]
+title.en = '<b>French</b>: DELF, 92/100; course at the <a href="https://afpalma.es/">Alliance Française de Palma</a>'
+title.ca = '<b>Francès</b>: DELF, 92/100; curs a l’<a href="https://afpalma.es/">Alliance Française de Palma</a>'
+title.es = '<b>Francés</b>: DELF, 92/100; curso en la <a href="https://afpalma.es/">Alliance Française de Palma</a>'
+title.fr = '<b>Français</b>&nbsp;: DELF, 92/100&nbsp;; cours à l’<a href="https://afpalma.es/">Alliance française de Palma</a>'
+when = 'B2'
+
+[[cv.languages]]
+title.en = '<b>German</b>'
+title.ca = '<b>Alemany</b>'
+title.es = '<b>Alemán</b>'
+title.fr = '<b>Allemand</b>'
+when.en = 'basic'
+when.ca = 'bàsic'
+when.es = 'básico'
+when.fr = 'notions'
+
+# ─── Outreach ───────────────────────────────────────────────────────────────────────────────
+
+[[outreach.articles]]
+title = 'From Mallorca to LIGO Hanford: Three months as LIGO Fellows'
+url = 'https://ligo.org/wp-content/uploads/2026/09/LIGO-magazine-issue29.pdf'
+when = '2026'
+where.en = 'A. Calafat, J.R. Mérou · <i>LIGO Magazine</i> #29'
+where.ca = 'A. Calafat, J.R. Mérou · <i>LIGO Magazine</i> núm. 29'
+where.es = 'A. Calafat, J.R. Mérou · <i>LIGO Magazine</i> n.º 29'
+where.fr = 'A. Calafat, J.R. Mérou · <i>LIGO Magazine</i> n<sup>o</sup>&nbsp;29'
+
+[[outreach.articles]]
+title = 'De Mallorca a LIGO: descifrando el lenguaje del universo'
+url = 'https://theconversation.com/de-mallorca-a-ligo-descifrando-el-lenguaje-del-universo-269946'
+when = '2025'
+where.en = 'J.R. Mérou, A. Calafat · <i>The Conversation</i> · winner of the VI UIB Scientific Outreach Contest'
+where.ca = 'J.R. Mérou, A. Calafat · <i>The Conversation</i> · primer premi del VI Concurs de Divulgació Científica de la UIB'
+where.es = 'J.R. Mérou, A. Calafat · <i>The Conversation</i> · primer premio del VI Concurso de Divulgación Científica de la UIB'
+where.fr = 'J.R. Mérou, A. Calafat · <i>The Conversation</i> · premier prix du VI<sup>e</sup> concours de vulgarisation scientifique de l’UIB'
+
+[[outreach.articles]]
+title = 'El legado de una década de ondas gravitacionales'
+url = 'https://www.sea-astronomia.es/sites/default/files/sea_boletin_invierno2025.pdf'
+when = '2025'
+where.en = 'J.R. Mérou, M. Rosselló, J. Valencia, A. M. Sintes · <i>Boletín de la SEA</i>, winter 2025'
+where.ca = 'J.R. Mérou, M. Rosselló, J. Valencia, A. M. Sintes · <i>Boletín de la SEA</i>, hivern de 2025'
+where.es = 'J.R. Mérou, M. Rosselló, J. Valencia, A. M. Sintes · <i>Boletín de la SEA</i>, invierno de 2025'
+where.fr = 'J.R. Mérou, M. Rosselló, J. Valencia, A. M. Sintes · <i>Boletín de la SEA</i>, hiver 2025'
+
+[[outreach.talks]]
+title = '<i>De Mallorca a LIGO: el camí d’un estudiant de física cap a les ones gravitacionals</i>'
+when = '2026'
+where.en = 'World Space Week, University of the Balearic Islands'
+where.ca = 'Setmana Mundial de l’Espai, Universitat de les Illes Balears'
+where.es = 'Semana Mundial del Espacio, Universidad de las Islas Baleares'
+where.fr = 'Semaine mondiale de l’espace, Université des îles Baléares'
+
+[[outreach.talks]]
+title = '<i>Astrofísica: de les estrelles als forats negres. Una odissea per l’univers</i>'
+when = '10 Aug 2024'
+where.en = 'Jornada Astronòmica, Nuskijuegos and AstroSafor, Beniopa'
+where.ca = 'Jornada Astronòmica, Nuskijuegos i AstroSafor, Beniopa'
+where.es = 'Jornada Astronòmica, Nuskijuegos y AstroSafor, Beniopa'
+where.fr = 'Jornada Astronòmica, Nuskijuegos et AstroSafor, Beniopa'
+
+[[outreach.events]]
+title.en = '<b>Ciència per a tothom</b> (Science for Everyone), UIB Faculty of Science: as a student, then with the GRAVITY group'
+title.ca = '<b>Ciència per a tothom</b>, Facultat de Ciències de la UIB: primer com a estudiant i després amb el grup GRAVITY'
+title.es = '<b>Ciència per a tothom</b> (Ciencia para todos), Facultad de Ciencias de la UIB: primero como estudiante y después con el grupo GRAVITY'
+title.fr = '<b>Ciència per a tothom</b> (La science pour tous), Faculté des sciences de l’UIB&nbsp;: d’abord comme étudiant, puis avec le groupe GRAVITY'
+when = '2019, 2022–2025'
+
+[[outreach.events]]
+title.en = '<b><a href="https://seras.uib.cat/fires/inca/2023/">Fira de la Ciència</a></b>, Inca, with the GRAVITY group'
+title.ca = '<b><a href="https://seras.uib.cat/fires/inca/2023/">Fira de la Ciència</a></b>, Inca, amb el grup GRAVITY'
+title.es = '<b><a href="https://seras.uib.cat/fires/inca/2023/">Fira de la Ciència</a></b>, Inca, con el grupo GRAVITY'
+title.fr = '<b><a href="https://seras.uib.cat/fires/inca/2023/">Fira de la Ciència</a></b>, Inca, avec le groupe GRAVITY'
+when = 'Oct 2023'
+
+[[outreach.events]]
+title.en = '<b>European Researchers’ Night</b>, UIB: <a href="https://culturacientifica.uib.es/Projectes/2022/Nit-Europea-de-la-Recerca-2022/">volunteer</a> (2022) and GRAVITY outreach (2023)'
+title.ca = '<b>Nit Europea de la Recerca</b>, UIB: <a href="https://culturacientifica.uib.es/Projectes/2022/Nit-Europea-de-la-Recerca-2022/">voluntariat</a> (2022) i divulgació amb el grup GRAVITY (2023)'
+title.es = '<b>Noche Europea de los Investigadores</b>, UIB: <a href="https://culturacientifica.uib.es/Projectes/2022/Nit-Europea-de-la-Recerca-2022/">voluntariado</a> (2022) y divulgación con el grupo GRAVITY (2023)'
+title.fr = '<b>Nuit européenne des chercheurs</b>, UIB&nbsp;: <a href="https://culturacientifica.uib.es/Projectes/2022/Nit-Europea-de-la-Recerca-2022/">bénévolat</a> (2022) et vulgarisation avec le groupe GRAVITY (2023)'
+when = '2022, 2023'
+
+[[outreach.events]]
+title.en = '<b><a href="https://culturacientifica.uib.es/NAUKAS/">Naukas Palma</a></b>, Palma Congress Centre, volunteer'
+title.ca = '<b><a href="https://culturacientifica.uib.es/NAUKAS/">Naukas Palma</a></b>, Palau de Congressos de Palma, voluntariat'
+title.es = '<b><a href="https://culturacientifica.uib.es/NAUKAS/">Naukas Palma</a></b>, Palacio de Congresos de Palma, voluntariado'
+title.fr = '<b><a href="https://culturacientifica.uib.es/NAUKAS/">Naukas Palma</a></b>, Palais des congrès de Palma, bénévolat'
+when = 'Oct 2022'
+
+[[outreach.events]]
+title.en = '<b>MENTORiment</b>: introducing research to pre-university students'
+title.ca = '<b>MENTORiment</b>: iniciació a la recerca d’estudiants preuniversitaris'
+title.es = '<b>MENTORiment</b>: iniciación a la investigación de estudiantes preuniversitarios'
+title.fr = '<b>MENTORiment</b>&nbsp;: initiation à la recherche d’élèves pré-universitaires'
+when = '2024–2025'
+
+# LIGO science-summary translations: title, then text, then the LIGO document numbers.
+[[outreach.translations]]
+title = '<a href="https://ligo.org/science-summaries/O4a_allsky_binary_CW/"><i>Searching for dancing pulsars amid the Universe’s gravitational symphony</i></a>'
+text.en = ', on the O4a all-sky binary search I led; Spanish translation with P. García-Abia'
+text.ca = ', sobre la cerca binària de tot el cel d’O4a que vaig dirigir; traducció al castellà amb P. García-Abia'
+text.es = ', sobre la búsqueda binaria en todo el cielo de O4a que dirigí; traducción al castellano con P. García-Abia'
+text.fr = ', sur la recherche binaire sur tout le ciel d’O4a que j’ai dirigée&nbsp;; traduction en espagnol avec P. García-Abia'
+dcc = ['G2502347']
+
+[[outreach.translations]]
+title = '<a href="https://www.ligo.org/science/Publication-O3ScoX1HMM/"><i>Searching for a wandering continuous-wave signal from Scorpius X-1 in O3</i></a>'
+text.en = ': Catalan, with D. García'
+text.ca = ': al català, amb D. García'
+text.es = ': al catalán, con D. García'
+text.fr = '&nbsp;: en catalan, avec D. García'
+dcc = ['G2301121']
+
+[[outreach.translations]]
+title = '<a href="https://www.ligo.org/science/Publication-O3GCCW/"><i>Probing the neutron star and boson cloud population at the heart of our Galaxy</i></a>'
+text.en = ': Spanish and Catalan, with R. Jaume and A. Mackowiak'
+text.ca = ': al castellà i al català, amb R. Jaume i A. Mackowiak'
+text.es = ': al castellano y al catalán, con R. Jaume y A. Mackowiak'
+text.fr = '&nbsp;: en espagnol et en catalan, avec R. Jaume et A. Mackowiak'
+dcc = ['G2300619', 'G2300073']
+
+[[outreach.translations]]
+title = '<a href="https://www.ligo.org/science/Publication-O3AllSkyCW/"><i>Search for gravitational waves from rotating neutron stars in our Galaxy with LIGO and Virgo O3 data</i></a>'
+text.en = ': Catalan, with J. Moragues Roca'
+text.ca = ': al català, amb J. Moragues Roca'
+text.es = ': al catalán, con J. Moragues Roca'
+text.fr = '&nbsp;: en catalan, avec J. Moragues Roca'
+dcc = ['G2200019']
+
+[[outreach.press]]
+title = '<a href="https://www.ultimahora.es/noticias/local/2026/02/03/2562003/dos-mallorquines-observatorio-ondas-gravitacionales-hanford.html"><i>Dos mallorquines en el observatorio de ondas gravitacionales de Hanford</i></a>, Última Hora'
+when = 'Feb 2026'
+
+[[outreach.press]]
+title = '<a href="https://www.diariodemallorca.es/mallorca/2025/02/07/cientificos-baleares-mejoran-deteccion-ondas-114088475.html"><i>Dos científicos de Baleares mejoran la detección de ondas gravitacionales en Estados Unidos</i></a>, Diario de Mallorca'
+when = 'Feb 2025'
+
+[[outreach.press]]
+title = '<a href="https://www.arabalears.cat/societat/investigadors-uib-ajuden-millorar-deteccio-d-ones-gravitacionals-als-eua_1_5278301.html"><i>Investigadors de la UIB ajuden a millorar la detecció d’ones gravitacionals als EUA</i></a>, Ara Balears'
+
+[[outreach.press]]
+title = '<a href="https://diari.uib.cat/Hemeroteca/Investigadors-de-lIAC3-contribueixen-a-millorar.cid797910"><i>Investigadors de l’IAC3 contribueixen a millorar les capacitats de detecció d’ones gravitacionals dels observatoris de LIGO</i></a>, Diari UIB'
+
+# ─── Personal ───────────────────────────────────────────────────────────────────────────────
+
+[[personal.judo]]
+title.en = '<b>Judo</b>: black belt, second dan'
+title.ca = '<b>Judo</b>: cinturó negre, segon dan'
+title.es = '<b>Judo</b>: cinturón negro, segundo dan'
+title.fr = '<b>Judo</b>&nbsp;: ceinture noire, deuxième dan'
+when = 'since 2007'
+
+[[personal.judo]]
+title.en = 'Bronze medal, Spanish University Judo Championships'
+title.ca = 'Medalla de bronze, Campionat d’Espanya Universitari de Judo'
+title.es = 'Medalla de bronce, Campeonato de España Universitario de Judo'
+title.fr = 'Médaille de bronze, championnat d’Espagne universitaire de judo'
+when = '2024, 2025'
+
+[[personal.judo]]
+title.en = 'Winning team, XX Jeux des Îles'
+title.ca = 'Equip guanyador, XX Jeux des Îles'
+title.es = 'Equipo ganador, XX Jeux des Îles'
+title.fr = 'Équipe victorieuse, XX<sup>es</sup> Jeux des Îles'
+when = '2016'
+
+[[personal.judo]]
+title.en = '<b>Personal defence</b>: black belt, first dan'
+title.ca = '<b>Defensa personal</b>: cinturó negre, primer dan'
+title.es = '<b>Defensa personal</b>: cinturón negro, primer dan'
+title.fr = '<b>Self-défense</b>&nbsp;: ceinture noire, premier dan'
+when = 'since 2017'
+
+[[personal.writing]]
+title.en = 'Joint winner, <i>Jo i el meu dimoni</i> literary contest, I.E.S. Madina Mayurqa'
+title.ca = 'Premi compartit, concurs literari <i>Jo i el meu dimoni</i>, IES Madina Mayurqa'
+title.es = 'Premio compartido, concurso literario <i>Jo i el meu dimoni</i>, IES Madina Mayurqa'
+title.fr = 'Prix ex æquo, concours littéraire <i>Jo i el meu dimoni</i>, IES Madina Mayurqa'
+when = '2018'
+
+[[personal.writing]]
+title.en = 'Winner, VIII short-story contest, I.E.S. Guillem Sagrera'
+title.ca = 'Primer premi, VIII concurs de contes, IES Guillem Sagrera'
+title.es = 'Primer premio, VIII concurso de cuentos, IES Guillem Sagrera'
+title.fr = 'Premier prix, VIII<sup>e</sup> concours de nouvelles, IES Guillem Sagrera'
+when = '2013'

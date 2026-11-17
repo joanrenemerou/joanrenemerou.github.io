@@ -1,193 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Joan-René Mérou</title>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    body, html {
-      height: 100%;
-      font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-      color: white;
-      background: url('https://i.imgur.com/BDDn2AE.jpeg') no-repeat center center fixed;
-      background-size: cover;
-      position: relative;
-      font-size: 1.125rem;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
-      background-color: rgba(0, 0, 0, 0);
-      z-index: -1;
-      pointer-events: none;
-    }
-
-    header {
-      width: 100%;
-      padding: 30px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      position: absolute;
-      top: 0;
-      left: 0;
-    }
-
-    .branding {
-      display: flex;
-      flex-direction: column;
-      font-weight: 400;
-      font-size: 1.4rem;
-    }
-
-    .branding .name {
-      font-size: 2rem;
-      font-weight: 700;
-    }
-
-    .branding .socials {
-      margin-top: 0.3rem;
-      display: flex;
-      gap: 1rem;
-      font-size: 1.3rem;
-    }
-
-    nav {
-      display: flex;
-      gap: 2rem;
-      font-weight: 700;
-      font-size: 1.4rem;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      transition: color 0.3s ease;
-    }
-
-    nav a:hover {
-      color: #f39c12;
-    }
-
-    .center {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-      align-items: center;
-      padding-top: 160px;
-      padding-left: 2rem;
-      padding-right: 2rem;
-      text-align: center;
-    }
-
-    h1 {
-      font-size: 3.8rem;
-      margin-bottom: 2rem;
-    }
-
-    .about {
-      max-width: 1600px;
-      font-size: 1.5rem;
-      line-height: 1.5;
-    }
-
-    .socials {
-      position: static;
-      left: auto;
-      bottom: auto;
-      transform: none;
-      flex-wrap: wrap;
-      justify-content: flex-start;
-    }
-
-    .socials a {
-      color: white;
-      font-size: 2rem;
-      text-decoration: none;
-    }
-
-    .socials a:hover {
-      color: #f39c12;
-    }
-
-    @media (max-width: 768px) {
-      header {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 20px;
-      }
-
-      nav {
-        flex-direction: column;
-        gap: 1rem;
-        font-size: 1.1rem;
-        margin-top: 1rem;
-      }
-
-      .content {
-        margin: 140px 1rem 60px;
-        padding: 1rem;
-        font-size: 1.1rem;
-      }
-
-      h1 {
-        font-size: 2rem;
-        text-align: left;
-      }
-
-      .branding .name {
-        font-size: 1.6rem;
-      }
-
-      .branding .subtitle {
-        font-size: 1rem;
-      }
-
-      .branding .socials {
-          flex-wrap: wrap;
-          font-size: 1.2rem;
-        }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joan-René Mérou</title>
+<meta name="description" content="Joan-René Mérou, PhD candidate in Physics at the University of the Balearic Islands, working on gravitational-wave searches, detector characterisation and LISA data analysis.">
+<meta property="og:title" content="Joan-René Mérou">
+<meta property="og:description" content="Joan-René Mérou, PhD candidate in Physics at the University of the Balearic Islands, working on gravitational-wave searches, detector characterisation and LISA data analysis.">
+<meta property="og:url" content="https://joanrenemerou.github.io/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://joanrenemerou.github.io/">
+<link rel="alternate" hreflang="en" href="https://joanrenemerou.github.io/">
+<link rel="alternate" hreflang="ca" href="https://joanrenemerou.github.io/ca/">
+<link rel="alternate" hreflang="es" href="https://joanrenemerou.github.io/es/">
+<link rel="alternate" hreflang="fr" href="https://joanrenemerou.github.io/fr/">
+<link rel="alternate" hreflang="x-default" href="https://joanrenemerou.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Joan-René Mérou",
+ "jobTitle": "PhD Candidate in Physics",
+ "url": "https://joanrenemerou.github.io/",
+ "email": "mailto:joan-rene.merou@uib.es",
+ "affiliation": {
+  "@type": "Organization",
+  "name": "University of the Balearic Islands"
+ },
+ "sameAs": [
+  "https://orcid.org/0000-0002-5776-6643",
+  "https://inspirehep.net/authors/2776599",
+  "https://github.com/joanrenemerou",
+  "https://www.linkedin.com/in/joan-ren%C3%A9-m%C3%A9rou-217578298/"
+ ]
+}
+</script>
 </head>
 <body>
+<header class="wrap top">
+  <a class="name" href="index.html">Joan-René Mérou</a>
+  <nav class="langs" aria-label="Language"><a href="index.html" hreflang="en" lang="en" title="English" aria-current="page">EN</a> <a href="ca/index.html" hreflang="ca" lang="ca" title="Català">CA</a> <a href="es/index.html" hreflang="es" lang="es" title="Español">ES</a> <a href="fr/index.html" hreflang="fr" lang="fr" title="Français">FR</a></nav>
+  <nav class="menu">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="talks.html">Talks</a>
+    <a href="curriculum.html">CV</a>
+    <a href="outreach.html">Outreach</a>
+    <a href="personal.html">Personal</a>
+  </nav>
+</header>
 
-  <header>
-    <div class="branding">
-      <div class="name">Joan-René Mérou</div>
-      <div class="socials">
-        <a href="mailto:joanrenemerou@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-        <a href="https://orcid.org/0000-0002-5776-6643" title="ORCID"><i class="fab fa-orcid"></i></a>
-        <a href="https://www.instagram.com/joanrenemerou/" title="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://github.com/joanrenemerou" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/joan-ren%C3%A9-m%C3%A9rou-217578298/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-      </div>
-    </div>
-    <nav>
-      <a href="index.html" class="active">Home</a>
-      <a href="curriculum.html">Curriculum</a>
-      <a href="photography.html">Photography</a>
-    </nav>
-  </header>
+<main class="wrap">
+<section class="intro">
+  <h1>Joan-René Mérou</h1>
+  <p class="role">PhD Candidate in Physics · Gravitational-Wave Data Analysis</p>
+  <p class="aff">Institute of Applied Computing &amp; Community Code (IAC3), University of the Balearic Islands</p>
+  <ul class="links">
+    <li><a href="mailto:joan-rene.merou@uib.es">Email</a></li>
+    <li><a href="curriculum.html">CV</a></li>
+    <li><a href="https://orcid.org/0000-0002-5776-6643">ORCID</a></li>
+    <li><a href="https://inspirehep.net/authors/2776599">INSPIRE-HEP</a></li>
+    <li><a href="https://scholar.google.com/scholar?hl=en&amp;q=JR+M%C3%A9rou">Google Scholar</a></li>
+    <li><a href="https://github.com/joanrenemerou">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/joan-ren%C3%A9-m%C3%A9rou-217578298/">LinkedIn</a></li>
+  </ul>
+</section>
 
-  <div class="center">
-    <h1>Welcome to Joan-René Mérou's Personal Website</h1>
-    <div class="about">
-      <p>
-        I am a third-year PhD student in physics working on continuous gravitational waves and detector characterization. This website is a place to collect and share my work, hobbies, and interests. Feel free to connect via email or through the social links.
+<p>I am a PhD candidate in the <a href="http://grg.uib.es/">GRAVITY group</a> at the University of
+the Balearic Islands in Palma, supervised by <a href="https://www.uib.eu/personal/ABTEzMzg0/">Alicia M.
+Sintes</a>. I develop scalable data-analysis methods for long-lived gravitational-wave signals, and study
+the instrumental effects that limit their detection in real data.</p>
+<p>Within the LIGO-Virgo-KAGRA Collaboration I led the O4a all-sky search for continuous waves from
+unknown neutron stars in binary systems, and I now lead the FastTracks team in the O4 all-sky search for
+isolated neutron stars, running GPU-accelerated pipelines on the MareNostrum&nbsp;5 supercomputer. As a
+LIGO Scientific Collaboration Fellow at LIGO Livingston (2024) and LIGO Hanford (2025) I traced spectral
+combs to their instrumental sources and studied lock losses and detector non-linearity. Since a 2026
+research stay at the Max Planck Institute for Gravitational Physics (Albert Einstein Institute) in
+Potsdam, I also develop time-frequency methods for detecting extreme mass-ratio inspirals with LISA.</p>
+<p>I am a member of the LIGO Scientific Collaboration and a core member of the LISA Consortium and the
+Einstein Telescope Collaboration. I expect to defend my thesis in July 2027.</p>
 
-        Thanks for visiting my website! Feel free to send an email to joanrenemerou@gmail.com for anything you are interested in.
-      </p>
-    </div>
-  </div>
+<h2>Research interests</h2>
+<p>Continuous-wave and long-duration gravitational-wave searches · LISA data analysis and extreme
+mass-ratio inspirals · detector characterisation · next-generation and space-based detectors ·
+GPU and high-performance computing · machine learning for gravitational-wave data analysis.
+<a href="research.html">More on my research&nbsp;→</a></p>
 
+<h2>News</h2>
+<dl class="news">
+  <dt>Nov 2026</dt>
+  <dd>Talk at the LISA Spain Meeting 2026 (IAC3, Palma) on time-frequency representations for detecting extreme mass-ratio inspirals.</dd>
+  <dt>Nov 2026</dt>
+  <dd>Submitted to <i>Phys. Rev. D</i>: a FastTracks-based search method for continuous waves from neutron stars in highly eccentric wide orbits (<a href="https://arxiv.org/abs/2611.14197">arXiv:2611.14197</a>).</dd>
+  <dt>Oct 2026</dt>
+  <dd>Recognised by the <a href="https://laac.docs.ligo.org/recognition/2026/10/06/joan-rene-merou">LSC Recognition Program</a> for detector commissioning, paper writing, software, rapid response and science communication.</dd>
+  <dt>Sep 2026</dt>
+  <dd>Talks at the continuous-waves workshop at IUCAA and at the LVK Meeting, both in Pune, India.</dd>
+  <dt>Sep 2026</dt>
+  <dd><a href="https://ligo.org/wp-content/uploads/2026/09/LIGO-magazine-issue29.pdf"><i>From Mallorca to LIGO Hanford</i></a>, on our fellowship at LIGO Hanford, published in <i>LIGO Magazine</i> #29.</dd>
+  <dt>Mar 2026</dt>
+  <dd>Began a three-month research stay at the AEI in Potsdam, hosted by Jonathan Gair, on EMRI searches for LISA.</dd>
+  <dt>Dec 2025</dt>
+  <dd>Started a 5-million-core-hour MareNostrum&nbsp;5 allocation, as PI, for the O4 all-sky search for isolated neutron stars.</dd>
+  <dt>Nov 2025</dt>
+  <dd>The LVK O4a all-sky search for continuous waves from neutron stars in binary systems, which I led, is out on <a href="https://arxiv.org/abs/2511.16863">arXiv:2511.16863</a>.</dd>
+  <dt>Sep 2025</dt>
+  <dd>Began a three-month LSC Fellowship at LIGO Hanford.</dd>
+</dl>
+
+<h2>Contact</h2>
+<p>IAC3, Universitat de les Illes Balears<br>
+Edifici Complex Balear de Recerca (Blaise Pascal 7), PB-021<br>
+Parc Bit, Ctra. de Valldemossa km 7.5, 07121 Palma, Illes Balears, Spain</p>
+<p><a href="mailto:joan-rene.merou@uib.es">joan-rene.merou@uib.es</a> <span class="muted">(work)</span> ·
+<a href="mailto:joanrenemerou@gmail.com">joanrenemerou@gmail.com</a> <span class="muted">(personal)</span></p>
+</main>
+
+<footer class="wrap foot">
+  <span>© 2026 Joan-René Mérou</span>
+  <span>Last updated November 2026</span>
+</footer>
 </body>
 </html>

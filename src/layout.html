@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{description}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:url" content="{url}">
+<meta property="og:type" content="website">
+<link rel="canonical" href="{url}">
+{alternates}
+<link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{root}style.css">{head}
+</head>
+<body>
+<header class="wrap top">
+  <a class="name" href="index.html">Joan-René Mérou</a>
+  <nav class="langs" aria-label="{langs_label}">{langs}</nav>
+  <nav class="menu">
+    {nav}
+  </nav>
+</header>
+
+<main class="wrap">
+{main}
+</main>
+
+<footer class="wrap foot">
+  <span>© {year} Joan-René Mérou</span>
+  <span>{updated}</span>
+</footer>
+</body>
+</html>

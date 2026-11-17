@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · Joan-René Mérou</title>
+<meta name="description" content="Research of Joan-René Mérou: continuous-wave searches, LIGO detector characterisation and time-frequency searches for extreme mass-ratio inspirals with LISA.">
+<meta property="og:title" content="Research · Joan-René Mérou">
+<meta property="og:description" content="Research of Joan-René Mérou: continuous-wave searches, LIGO detector characterisation and time-frequency searches for extreme mass-ratio inspirals with LISA.">
+<meta property="og:url" content="https://joanrenemerou.github.io/research.html">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://joanrenemerou.github.io/research.html">
+<link rel="alternate" hreflang="en" href="https://joanrenemerou.github.io/research.html">
+<link rel="alternate" hreflang="ca" href="https://joanrenemerou.github.io/ca/research.html">
+<link rel="alternate" hreflang="es" href="https://joanrenemerou.github.io/es/research.html">
+<link rel="alternate" hreflang="fr" href="https://joanrenemerou.github.io/fr/research.html">
+<link rel="alternate" hreflang="x-default" href="https://joanrenemerou.github.io/research.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="name" href="index.html">Joan-René Mérou</a>
+  <nav class="langs" aria-label="Language"><a href="research.html" hreflang="en" lang="en" title="English" aria-current="page">EN</a> <a href="ca/research.html" hreflang="ca" lang="ca" title="Català">CA</a> <a href="es/research.html" hreflang="es" lang="es" title="Español">ES</a> <a href="fr/research.html" hreflang="fr" lang="fr" title="Français">FR</a></nav>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="research.html" aria-current="page">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="talks.html">Talks</a>
+    <a href="curriculum.html">CV</a>
+    <a href="outreach.html">Outreach</a>
+    <a href="personal.html">Personal</a>
+  </nav>
+</header>
+
+<main class="wrap">
+<h1>Research</h1>
+<p class="lede">Scalable searches for long-lived gravitational-wave signals, and the instrumental effects that limit them in real data.</p>
+<p>Continuous waves from rotating neutron stars, long-duration transients and the extreme mass-ratio
+inspirals that LISA will observe have something in common: they are weak, they last for months to years,
+and the parameter space to be searched is vast, so the searches are limited by computing cost rather than
+by the amount of data. My work combines GPU-accelerated search methods for these signals with hands-on
+detector characterisation, because a search is only as reliable as its understanding of the noise it
+runs on.</p>
+
+<h2>Continuous waves and long-duration signals</h2>
+<p>Continuous waves (CWs) from rapidly rotating, non-axisymmetric neutron stars are among the longest-lived
+gravitational-wave signals: they persist for a whole observing run, but are far weaker than compact-binary
+mergers, and an all-sky search must cover sky position, frequency evolution and, for neutron stars in
+binaries, the orbital parameters. My master’s thesis developed GPU-accelerated searches for long-duration
+transients from newborn neutron stars. Building on it, I co-developed
+<a href="https://github.com/Rodrigo-Tenorio/fasttracks">FastTracks</a>, a GPU-accelerated pipeline for
+long-duration signals written in JAX, designing its parameter-space partitioning and its massively
+parallel implementation.</p>
+<p>I then led the official LIGO-Virgo-KAGRA all-sky search for CWs from unknown neutron stars in binary
+systems in O4a data: I designed the search, ran it at scale on MareNostrum&nbsp;5, followed up the
+surviving outliers, took the analysis through collaboration review and led the writing of the paper. I
+now lead the FastTracks component of the multi-pipeline O4 all-sky search for isolated neutron stars, as
+principal investigator of a five-million-core-hour MareNostrum&nbsp;5 allocation. I have also co-developed
+a FastTracks-based method for neutron stars in highly eccentric wide orbits, motivated by the Gaia DR3
+neutron-star candidates, and I co-supervise PhD work on optimal time-frequency segment selection for
+these searches.</p>
+<ul>
+  <li>R. Tenorio, <span class="me">J.R. Mérou</span>, A. M. Sintes, <i>One-stop strategy to search for long-duration gravitational-wave signals</i>, <i>Phys. Rev. D</i> <b>111</b>, 104002 (2025) · <span class="x"><a href="https://doi.org/10.1103/PhysRevD.111.104002">doi</a> · <a href="https://arxiv.org/abs/2411.18370">arXiv</a> · <a href="https://github.com/Rodrigo-Tenorio/fasttracks">code</a></span></li>
+  <li>LVK, <i>All-sky search for continuous gravitational waves from unknown neutron stars in binary systems in the first part of the fourth LIGO-Virgo-KAGRA observing run</i>, <i>Phys. Rev. D</i> (in review) · <span class="x"><a href="https://arxiv.org/abs/2511.16863">arXiv</a></span></li>
+  <li>M. Ball <i>et al.</i>, <i>Search method for continuous gravitational waves from rotating neutron stars in highly eccentric wide orbits</i>, Submitted to <i>Phys. Rev. D</i> (2026) · <span class="x"><a href="https://arxiv.org/abs/2611.14197">arXiv</a></span></li>
+</ul>
+
+<h2>Detector characterisation at LIGO</h2>
+<p>Searches for long-lived signals are especially vulnerable to narrow spectral artefacts: a persistent
+line or comb can mimic a continuous wave, or blind a search in its band. As a LIGO Scientific
+Collaboration Fellow I spent two three-month stays at the observatories, tracking down such artefacts
+with the commissioning teams.</p>
+<h3>LIGO Livingston, autumn 2024, with Anamaria Effler</h3>
+<ul>
+  <li>Identified the cause of the broadening of the 60&nbsp;Hz power-line shoulders in L1
+  (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=73549">73549</a>).</li>
+  <li>Traced the 11.1111&nbsp;Hz comb to the corner-station vacuum rack
+  (aLOGs <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=74419">74419</a>,
+  <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=74530">74530</a>,
+  <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=74556">74556</a>).</li>
+  <li>Automated the logging of the lock-loss power system
+  (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=73525">73525</a>) and helped
+  repair the fast shutter (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=73595">73595</a>).</li>
+</ul>
+<h3>LIGO Hanford, autumn 2025, with Sheila Dwyer and Robert Schofield</h3>
+<ul>
+  <li>Led the investigation, with A. Calafat, that traced the near-30&nbsp;Hz (29.97&nbsp;Hz) comb family in
+  the gravitational-wave readout, inside the CW search band, to video cameras in the pre-stabilised-laser
+  area (aLOGs <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88433">88433</a>,
+  <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88595">88595</a>).</li>
+  <li>Studied lock losses associated with the fast shutter
+  (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88241">88241</a>).</li>
+  <li>Estimated violin-mode intermodulation lines and the detector’s non-linearity coefficient
+  (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=87923">87923</a>).</li>
+</ul>
+<p>At both sites I also contributed to physical and environmental monitoring investigations and took
+Rapid Response Team shifts during O4. This work fed into the LIGO O4 detector-characterisation papers
+(<a href="https://arxiv.org/abs/2606.05959">arXiv:2606.05959</a>,
+<a href="https://arxiv.org/abs/2608.12193">arXiv:2608.12193</a>), and I co-author the O4 line and comb
+lists used by CW searches (<a href="https://dcc.ligo.org/LIGO-T2500212">LIGO-T2500212</a>,
+<a href="https://dcc.ligo.org/LIGO-T2600045">T2600045</a>,
+<a href="https://dcc.ligo.org/LIGO-T2600154">T2600154</a>).</p>
+
+<h2>Extreme mass-ratio inspirals and LISA</h2>
+<p>Extreme mass-ratio inspirals (EMRIs), stellar-mass compact objects spiralling into massive black holes
+of 10<sup>5</sup>–10<sup>7</sup>&nbsp;M<sub>⊙</sub>, stay in the LISA band for years and complete some
+10<sup>5</sup> orbits. They will map the spacetime of the central black hole with high precision, test
+general relativity in the strong field and constrain massive-black-hole populations. They are also one of
+LISA’s hardest data-analysis problems: long, weak, harmonic-rich signals in a high-dimensional parameter
+space put fully coherent template searches out of computational reach, so realistic searches are
+hierarchical, with an inexpensive first stage that localises candidates for accurate waveforms and
+Bayesian inference.</p>
+<p>During a three-month stay at the Max Planck Institute for Gravitational Physics (Albert Einstein
+Institute) in Potsdam in 2026, hosted by Jonathan Gair, I began adapting the time-frequency methods of
+ground-based long-duration searches to EMRIs. This has become a lead-author paper with F. Fantoccoli,
+J. Gair, A. M. Sintes and L. Speri, which compares short Fourier transforms, wavelets, the Q-transform and
+chirplets within one semi-coherent framework on the LISA Consortium’s Mojito-light data, in terms of
+sensitivity, template-bank size and computing cost. Sharper representations prove markedly more sensitive
+but also more expensive, which makes them stages of a search rather than alternatives, and eccentric
+sources call for statistics that collect power from several harmonics. I am a core member of the LISA
+Consortium, working in its Distributed Data Processing Centre (DDPC, L2D group).</p>
+
+<h2>Current directions</h2>
+<ul>
+  <li><b>Multi-harmonic statistics</b> that recover the power single-track statistics leave behind in
+  eccentric EMRIs, at an affordable cost.</li>
+  <li><b>A staged, GPU-accelerated EMRI search</b>: an inexpensive short-Fourier-transform stage for the
+  blind search, sharper stages once a candidate is localised, and coherent follow-up with
+  FastEMRIWaveforms, carrying over the principles behind FastTracks.</li>
+  <li><b>Robustness on realistic LISA data</b>: overlapping sources, data gaps, non-stationary noise and
+  instrumental artefacts, with candidates that can seed the EMRI component of the LISA global fit.</li>
+  <li><b>Next-generation ground-based detectors</b>: in the Einstein Telescope and Cosmic Explorer,
+  compact-binary signals will last hours to days and overlap, and CW searches will cover larger parameter
+  spaces.</li>
+  <li><b>Machine learning</b> for faster first-stage searches and candidate follow-up.</li>
+</ul>
+
+<h2>Software and computing</h2>
+<ul>
+  <li><a href="https://github.com/Rodrigo-Tenorio/fasttracks">FastTracks</a>: GPU-accelerated (JAX)
+  pipeline for long-duration signals; co-developer and maintainer.</li>
+  <li>BinarySkyHough: all-sky CW pipeline for neutron stars in binary systems; development and
+  maintenance.</li>
+  <li>MareNostrum&nbsp;5: PI of a 5,000,000 core-hour allocation (2025–2026) and team member on two
+  earlier ones (3,650,000 core-hours, 2024–2025).</li>
+  <li>ARTEMISA GPU cluster (IFIC): team member in eight allocation calls since 2022.</li>
+</ul>
+<p class="note">Also experienced with the LIGO CIT cluster, OSG and IGWN resources, MARCONI100, HTCondor
+and Slurm.</p>
+
+<h2>Collaborations</h2>
+<ul class="dated">
+  <li><span><a href="https://www.et-gw.eu/">Einstein Telescope Collaboration</a>, core member</span><span class="when">2026–present</span></li>
+  <li><span><a href="https://www.lisamission.org/">LISA Consortium</a>, core member; DDPC L2D group</span><span class="when">2025–present</span></li>
+  <li><span><a href="https://www.ligo.org/">LIGO Scientific Collaboration</a>, Continuous Waves and Detector Characterization groups</span><span class="when">2021–present</span></li>
+  <li><span><a href="http://grg.uib.es/">Gravitational Physics group: Theory and Observation (GRAVITY)</a>, IAC3-UIB</span><span class="when">2021–present</span></li>
+</ul>
+</main>
+
+<footer class="wrap foot">
+  <span>© 2026 Joan-René Mérou</span>
+  <span>Last updated November 2026</span>
+</footer>
+</body>
+</html>

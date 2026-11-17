@@ -1,0 +1,36 @@
+<h1>{{publications.h1}}</h1>
+<p class="lede">{{publications.lede}}</p>
+
+<h2>{{publications.h_peer}}</h2>
+{{pubs peer}}
+
+<h2>{{publications.h_led}}</h2>
+{{pubs led}}
+
+<h2>{{publications.h_submitted}}</h2>
+{{pubs submitted}}
+
+<h2>{{publications.h_prep}}</h2>
+{{pubs prep}}
+
+<h2>{{publications.h_detchar}}</h2>
+{{pubs detchar}}
+
+<h2>{{publications.h_proceedings}}</h2>
+{{pubs proceedings}}
+
+<h2>{{publications.h_techdocs}}</h2>
+<p>{{publications.techdocs}}</p>
+{{pubs techdocs}}
+
+<h2>{{publications.h_theses}}</h2>
+{{pubs theses}}
+
+<h2>{{publications.h_collab}}</h2>
+<p>{{publications.collab}}</p>
+<details>
+  <summary>{{publications.show_all}}</summary>
+  <ol class="collab">
+{{include collab.html}}
+  </ol>
+</details>

@@ -1,169 +1,235 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Physics – Joan-René Mérou</title>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet" />
-
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    body, html {
-      height: 100%;
-      font-family: 'Times New Roman', Times, serif;
-      color: #f5f5f5;
-      background: url('https://i.imgur.com/SAjFPK1.jpeg') no-repeat center center fixed;
-      background-size: cover;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
-      background-color: rgba(0, 0, 0, 0);
-      z-index: -1;
-      pointer-events: none;
-    }
-
-    header {
-      width: 100%;
-      padding: 30px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      position: absolute;
-      top: 0;
-      left: 0;
-      z-index: 1;
-    }
-
-    .branding {
-      display: flex;
-      flex-direction: column;
-      font-weight: 400;
-      font-size: 1.3rem;
-    }
-
-    .branding .name {
-      font-size: 1.8rem;
-      font-weight: 700;
-    }
-
-    .branding .subtitle {
-      font-style: italic;
-      font-size: 1.2rem;
-    }
-
-    nav {
-      display: flex;
-      gap: 2rem;
-      font-weight: 700;
-      font-size: 1.3rem;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      transition: color 0.3s ease;
-    }
-
-    nav a.active {
-      color: #f39c12;
-      border-bottom: 2px solid #f39c12;
-      padding-bottom: 2px;
-    }
-
-    nav a:hover {
-      color: #f39c12;
-    }
-
-    .content {
-      max-width: 900px;
-      margin: 160px auto 80px;
-      padding: 2rem;
-      font-size: 1.3rem;
-      line-height: 1.8;
-    }
-
-    h1 {
-      font-size: 2.8rem;
-      margin-bottom: 1.5rem;
-      text-align: center;
-    }
-
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-    }
-
-    li {
-      margin-bottom: 1rem;
-    }
-
-    a.pub-link {
-      color: #f5f5f5;
-      text-decoration: underline;
-    }
-
-    a.pub-link:hover {
-      color: #f39c12;
-    }
-
-    .socials {
-      position: absolute;
-      bottom: 30px;
-      display: flex;
-      gap: 1.5rem;
-      left: 50%;
-      transform: translateX(-50%);
-    }
-
-    .socials a {
-      color: white;
-      font-size: 1.9rem;
-      text-decoration: none;
-    }
-
-    .socials a:hover {
-      color: #f39c12;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV · Joan-René Mérou</title>
+<meta name="description" content="Curriculum vitae of Joan-René Mérou: education, research stays, leadership, teaching, grants, awards and memberships.">
+<meta property="og:title" content="CV · Joan-René Mérou">
+<meta property="og:description" content="Curriculum vitae of Joan-René Mérou: education, research stays, leadership, teaching, grants, awards and memberships.">
+<meta property="og:url" content="https://joanrenemerou.github.io/curriculum.html">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://joanrenemerou.github.io/curriculum.html">
+<link rel="alternate" hreflang="en" href="https://joanrenemerou.github.io/curriculum.html">
+<link rel="alternate" hreflang="ca" href="https://joanrenemerou.github.io/ca/curriculum.html">
+<link rel="alternate" hreflang="es" href="https://joanrenemerou.github.io/es/curriculum.html">
+<link rel="alternate" hreflang="fr" href="https://joanrenemerou.github.io/fr/curriculum.html">
+<link rel="alternate" hreflang="x-default" href="https://joanrenemerou.github.io/curriculum.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="wrap top">
+  <a class="name" href="index.html">Joan-René Mérou</a>
+  <nav class="langs" aria-label="Language"><a href="curriculum.html" hreflang="en" lang="en" title="English" aria-current="page">EN</a> <a href="ca/curriculum.html" hreflang="ca" lang="ca" title="Català">CA</a> <a href="es/curriculum.html" hreflang="es" lang="es" title="Español">ES</a> <a href="fr/curriculum.html" hreflang="fr" lang="fr" title="Français">FR</a></nav>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="talks.html">Talks</a>
+    <a href="curriculum.html" aria-current="page">CV</a>
+    <a href="outreach.html">Outreach</a>
+    <a href="personal.html">Personal</a>
+  </nav>
+</header>
 
-  <header>
-    <div class="branding">
-      <div class="name">Joan-René Mérou</div>
-      <div class="subtitle">Personal Website</div>
-    </div>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="curriculum.html" class="active">Curriculum</a>
-      <a href="photography.html">Photography</a>
-    </nav>
-  </header>
+<main class="wrap">
+<h1>Curriculum Vitae</h1>
+<p class="lede">Publications, talks and outreach have pages of their own: <a href="publications.html">publications</a>, <a href="talks.html">talks</a>, <a href="outreach.html">outreach</a>.</p>
 
-  <div class="content">
-    <h1>Published works</h1>
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><span><b>PhD in Physics</b></span><span class="when">2023–present</span></div>
+  <div class="where">University of the Balearic Islands, Institute of Applied Computing &amp; Community Code (IAC3), Palma</div>
+  <ul>
+    <li>Thesis (preliminary title): <i>Novel Search Techniques for Long-Duration Gravitational Wave Signals</i>. Supervisor: <a href="https://www.uib.eu/personal/ABTEzMzg0/">Alicia M. Sintes</a>; tutor: Jaume Carot. <a href="https://www.uib.eu/Learn/estudis-de-doctorat/doctorat/TFIS/">Doctoral programme in Physics</a>.</li>
+    <li>Expected defence: July 2027. Funded by an FPU predoctoral fellowship.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><b>MSc in Advanced Physics and Applied Mathematics</b></span><span class="when">2022–2023</span></div>
+  <div class="where">University of the Balearic Islands (IAC3-UIB), Palma · 60 ECTS · <a href="https://www.uib.eu/Learn/estudis-de-master/master/MFMA/">programme</a></div>
+  <ul>
+    <li>Average grade 9.60/10.</li>
+    <li>Thesis (9.9/10): <i>GPU-Accelerated Searches for Long-Duration Transient Gravitational Waves from Newborn Neutron Stars</i>, supervised by Alicia M. Sintes and Rodrigo Tenorio. <a href="https://fueib.org/ca/noticias/fueib/599/la-uib-i-inetum-lliuren-els-viii-premis-talentic">Accésit, VIII Premis TalenTIC</a>.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><b>BSc in Physics</b></span><span class="when">2018–2022</span></div>
+  <div class="where">University of the Balearic Islands, Faculty of Science, Palma · 243 ECTS</div>
+  <ul>
+    <li>Average grade 8.96/10, with 14 honour distinctions (<i>Matrícula d’Honor</i>), including Relativity and Cosmology, Astrophysics, Computer-Assisted Physics and Analytical Mechanics.</li>
+    <li>Thesis (9.9/10): <i>Characterization of the Adaptive Transient Hough method for searching gravitational waves coming from neutron star coalescence remnants</i>, supervised by Alicia M. Sintes and Rodrigo Tenorio. <a href="https://consellsocial.uib.cat/digitalAssets/704/704042_Resultat_PremisTFG_ConsellSocial_2021-22_20230125.pdf">Prize for the Best Final Degree Thesis</a> of the Faculty of Sciences.</li>
+  </ul>
+</div>
 
-    <ul>
-      <li><a class="pub-link" href="https://arxiv.org/abs/2209.05087" target="_blank">Automatic detection technique for solar filament oscillations in GONG data</a></li>
-      <li><a class="pub-link" href="https://arxiv.org/abs/2411.18370" target="_blank">One-stop strategy to search for long-duration gravitational-wave signals</a></li>
-      <li><a class="pub-link" href="https://arxiv.org/abs/2507.07816" target="_blank">GPU-Accelerated Searches for Long-Transient Gravitational Waves from Newborn Neutron Stars</a></li>
-      <li><a class="pub-link" href="https://dspace.uib.es/xmlui/handle/11201/159953" target="_blank">Characterization of the Adaptive Transient Hough method for searches of long-transient gravitational waves from binary neutron star fusion remnants</a></li>
-      <li><a class="pub-link" href="https://dspace.uib.es/xmlui/handle/11201/166272" target="_blank">GPU-accelerated searches for long-duration transient gravitational waves from newborn neutron stars</a></li>
-    </ul>
-  </div>
+<h2>Research stays</h2>
+<div class="entry">
+  <div class="row"><span><b>Max Planck Institute for Gravitational Physics (Albert Einstein Institute)</b></span><span class="when">Mar–May 2026</span></div>
+  <div class="where">Astrophysical and Cosmological Relativity department, LISA DDPC; host: Jonathan Gair · Potsdam-Golm, Germany</div>
+  <ul>
+    <li>Time-frequency search methods for extreme mass-ratio inspirals in LISA data, adapting techniques from long-duration ground-based searches; led to a lead-author paper.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><b>LIGO Hanford Observatory, LSC Fellow</b></span><span class="when">Sep–Dec 2025</span></div>
+  <div class="where">Detector characterisation, with Sheila Dwyer and Robert Schofield · Richland, WA, USA</div>
+  <ul>
+    <li>Traced the 29.97&nbsp;Hz comb to the pre-stabilised-laser video cameras; fast-shutter lock-loss study; violin-mode intermodulation and non-linearity; Rapid Response Team shifts. <a href="https://www.ultimahora.es/noticias/local/2026/02/03/2562003/dos-mallorquines-observatorio-ondas-gravitacionales-hanford.html">In the news</a>.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><b>LIGO Livingston Observatory, LSC Fellow</b></span><span class="when">Sep–Dec 2024</span></div>
+  <div class="where">Detector characterisation, with Anamaria Effler · Livingston, LA, USA</div>
+  <ul>
+    <li>Cause of the 60&nbsp;Hz shoulder broadening; traced the 11.1111&nbsp;Hz comb to the corner-station vacuum rack; automated lock-loss power logging; fast-shutter repair; Rapid Response Team shifts. <a href="https://diari.uib.cat/Hemeroteca/Investigadors-de-lIAC3-contribueixen-a-millorar.cid797910">In the news</a>.</li>
+  </ul>
+</div>
+<p class="note">Details and aLOG references on the <a href="research.html">research page</a>.</p>
 
-  <div class="socials">
-    <a href="mailto:joanrenemerou@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-    <a href="https://orcid.org/0000-0002-5776-6643" title="ORCID"><i class="fab fa-orcid"></i></a>
-    <a href="https://www.instagram.com/joanrenemerou/" title="Instagram"><i class="fab fa-instagram"></i></a>
-    <a href="https://github.com/joanrenemerou"><i class="fab fa-github"></i></a>
-    <a href="https://www.linkedin.com/in/joan-ren%C3%A9-m%C3%A9rou-217578298/"><i class="fab fa-linkedin"></i></a>
-  </div>
+<h2>Research positions</h2>
+<div class="entry">
+  <div class="row"><span><b>Support scientist</b></span><span class="when">Sep 2023 – Jan 2024</span></div>
+  <div class="where">IAC3, University of the Balearic Islands, GRAVITY group</div>
+  <ul>
+    <li>Development of new technologies for gravitational-wave data analysis (PI: A. M. Sintes).</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><b>SOIB INVESTIGO researcher</b></span><span class="when">Sep 2022 – Sep 2023</span></div>
+  <div class="where">IAC3, University of the Balearic Islands, GRAVITY group</div>
+  <ul>
+    <li>Computational challenges in the observation of gravitational waves (project RI-01.41/22, within PDR2020/11; PI: A. M. Sintes).</li>
+  </ul>
+</div>
 
+<h2>Leadership and service</h2>
+<ul class="dated">
+  <li><span><b>Analysis and paper lead</b>, LVK O4a all-sky search for CWs from neutron stars in binary systems</span><span class="when">2024–2026</span></li>
+  <li><span><b>Lead of the FastTracks team</b>, multi-pipeline LVK O4 all-sky search for isolated neutron stars</span><span class="when">2025–present</span></li>
+  <li><span><b>Principal investigator</b>, MareNostrum&nbsp;5 allocation of 5,000,000 core-hours</span><span class="when">2025–2026</span></li>
+  <li><span><b>Search-method co-development</b>, FastTracks-based search for CWs from neutron stars in highly eccentric wide orbits</span><span class="when">2026</span></li>
+  <li><span><b>LIGO Rapid Response Team</b>, level-0 detection shifts during O4</span><span class="when">2024, 2025</span></li>
+  <li><span><b>LVK Lines Investigations WG</b>, co-author of the O4 line and comb lists for CW searches</span><span class="when">2025–present</span></li>
+  <li><span><b>Official translator</b> of LIGO science summaries into Catalan and Spanish</span><span class="when">2021–present</span></li>
+</ul>
+
+<h2>Teaching and mentoring</h2>
+<ul class="dated">
+  <li><span><b>Co-supervision</b>: Sofía Bussières (PhD, sensitivity optimisation of CW searches) and Salvador Gámez (MSc)</span><span class="when">2025–present</span></li>
+  <li><span><b>Mentor</b>, MENTORiment programme: introducing research to pre-university students, with A. M. Sintes and S. Husa</span><span class="when">2024–2025</span></li>
+  <li><span><b>Assistant professor</b>, Relativity and Cosmology (BSc Physics), 30&nbsp;h</span><span class="when">2024–2025</span></li>
+  <li><span><b>Assistant professor</b>, Fundamentals of Facilities (BSc Building Engineering), 20&nbsp;h per year</span><span class="when">2024–2027</span></li>
+  <li><span><b>Assistant professor</b>, Differential Equations (BSc Physics), 27&nbsp;h per year</span><span class="when">2025–2027</span></li>
+  <li><span><b>Assistant professor</b>, Tensor Calculus and Groups (BSc Physics), 10&nbsp;h per year</span><span class="when">2025–2026</span></li>
+</ul>
+
+<h2>Grants and computing allocations</h2>
+<div class="entry">
+  <div class="row"><span><a href="https://www.ciencia.gob.es/Convocatorias/2022/FPU2022.html"><b>FPU predoctoral fellowship</b></a></span><span class="when">2022</span></div>
+  <div class="where">Ministerio de Universidades, Spain · ref. FPU22/01187 · competitive national call</div>
+  <ul>
+    <li>Four-year predoctoral contract: <i>Search for continuous and long-duration transient gravitational waves</i>.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><b>MareNostrum&nbsp;5 allocations</b></span><span class="when">2024–2026</span></div>
+  <div class="where">Red Española de Supercomputación, Barcelona Supercomputing Center</div>
+  <ul>
+    <li>PI: <i>All-sky search for continuous gravitational-wave signals from unknown isolated sources in the fourth LIGO-Virgo-KAGRA observing run</i>. FI-2025-3-0010; 5,000,000 core-hours; 12/2025–05/2026.</li>
+    <li>Team member (PI: R. Tenorio): <i>Continuous gravitational-wave search for unknown binary sources in Advanced LIGO O4 data</i>. FI-2025-1-0022; 3,000,000 core-hours; 03/2025–06/2025.</li>
+    <li>Team member (PI: R. Tenorio): <i>Searching for continuous gravitational-wave signals from unknown sources in Advanced LIGO O4 data</i>. FI-2024-3-0013; 650,000 core-hours; 11/2024–02/2025.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><a href="https://artemisa.ific.uv.es/web/"><b>ARTEMISA GPU allocations</b></a></span><span class="when">2022–present</span></div>
+  <div class="where">Instituto de Física Corpuscular (IFIC, UV-CSIC), Valencia</div>
+  <ul>
+    <li>Team member in eight calls (2022–2025; PIs: D. Keitel, R. Tenorio, A. M. Sintes) on GPU- and neural-network-based searches for continuous and long-duration transient gravitational waves; member of call 2026.2.</li>
+  </ul>
+</div>
+<ul class="dated">
+  <li><span><b>Collaboration grant</b>, Spanish Ministry of Education, Physics Department, UIB (400&nbsp;h)</span><span class="when">2021–2022</span></li>
+  <li><span><b><a href="https://cep.uib.cat/Noticia/Ajuts-CEP-Santander-per-als-estudis-oficials-de.cid704827#RESOLUCIO">CEP-Santander grant</a></b> for official master’s studies</span><span class="when">2022–2023</span></li>
+</ul>
+
+<h2>Awards and recognition</h2>
+<div class="entry">
+  <div class="row"><span><a href="https://laac.docs.ligo.org/recognition/2026/10/06/joan-rene-merou"><b>LSC Recognition Program</b></a></span><span class="when">2026</span></div>
+  <div class="where">LIGO Scientific Collaboration, recognised for:</div>
+  <ul>
+    <li>Detector commissioning at LIGO Livingston and LIGO Hanford.</li>
+    <li>Leading the writing team of the O4a all-sky binary CW paper; member of the writing team of the O4 all-sky isolated neutron star paper.</li>
+    <li>Development and maintenance of the BinarySkyHough and FastTracks CW pipelines.</li>
+    <li>Rapid response and parameter estimation for four candidate events.</li>
+    <li>Science communication: science summaries, translations and a <i>LIGO Magazine</i> article.</li>
+  </ul>
+</div>
+<ul class="dated">
+  <li><span><b>Winner</b>, <a href="https://diari.uib.es/w/el-vi-concurs-de-divulgacio-cientifica-de-la-uib-ja-te-guanyadors">VI UIB Scientific Outreach Contest</a> (general modality), for <i>De Mallorca a LIGO: descifrando el lenguaje del universo</i></span><span class="when">2025</span></li>
+  <li><span><b>Accésit</b>, VIII Premis TalenTIC (UIB and Inetum), for the MSc thesis</span><span class="when">2024</span></li>
+  <li><span><b>Prize for the Best Final Degree Thesis</b>, Faculty of Sciences, Social Council of the UIB</span><span class="when">2022</span></li>
+</ul>
+
+<h2>Research projects</h2>
+<ul class="dated">
+  <li><span><i>New discoveries in GW astronomy with advanced detectors</i> (PID2024-157460NA-I00; PIs: P. Covas, A. Ramos-Buades)</span><span class="when">2025–2028</span></li>
+  <li><span><i>SCALES: Superfluid Condensates in Astrophysics and Laboratory Experiments</i> (<a href="https://www.cost.eu/actions/CA24139/">COST Action CA24139</a>)</span><span class="when">2025–2029</span></li>
+  <li><span><i>New frontiers in GW physics: observations at design sensitivity and beyond</i> (PID2022-138626NB-I00; PIs: A. M. Sintes, S. Husa)</span><span class="when">2023–2027</span></li>
+  <li><span><i>Advanced technologies for the exploration of the Universe and its components</i> (SINCO2022/6719, NextGenerationEU; PI: A. M. Sintes)</span><span class="when">2022–2025</span></li>
+  <li><span><i>Challenges in GW observation with the international ground-detector network in O4</i> (PDR2020/11; PI: A. M. Sintes)</span><span class="when">2021–2024</span></li>
+  <li><span><i>Exploiting the scientific potential of advanced GW detectors at design sensitivity</i> (PID2019-106416GB-I00; PIs: A. M. Sintes, S. Husa)</span><span class="when">2020–2023</span></li>
+  <li><span><i>G2Net: a network for Gravitational Waves, Geophysics and Machine Learning</i> (COST Action CA17137)</span><span class="when">2023</span></li>
+</ul>
+
+<h2>Collaborations and memberships</h2>
+<ul class="dated">
+  <li><span><a href="https://www.et-gw.eu/">Einstein Telescope Collaboration</a>, core member</span><span class="when">2026–present</span></li>
+  <li><span><a href="https://www.lisamission.org/">LISA Consortium</a>, core member; DDPC L2D group</span><span class="when">2025–present</span></li>
+  <li><span><a href="https://www.ligo.org/">LIGO Scientific Collaboration</a>, Continuous Waves and Detector Characterization groups</span><span class="when">2021–present</span></li>
+  <li><span><a href="http://grg.uib.es/">Gravitational Physics group: Theory and Observation (GRAVITY)</a>, IAC3-UIB</span><span class="when">2021–present</span></li>
+  <li><span><a href="http://solar.uib.es/">Solar Physics Group</a>, UIB, collaborating student</span><span class="when">2021–2022</span></li>
+  <li><span><a href="https://www.sea-astronomia.es/">Spanish Astronomical Society (SEA)</a>, junior member</span><span class="when">2024–present</span></li>
+  <li><span><a href="https://eas.unige.ch/">European Astronomical Society (EAS)</a>, member</span><span class="when">2024–present</span></li>
+</ul>
+
+<h2>Schools, workshops and hackathons</h2>
+<ul class="dated">
+  <li><span><a href="https://grg.uib.es/10thAnniversaryGW150914/">The 10th Anniversary of the Discovery of Gravitational Waves</a>, UIB, Palma</span><span class="when">Sep 2025</span></li>
+  <li><span><i>Detecting Continuous Waves in the Continuous Observing Era</i>, LVK CW workshop, University of Glasgow</span><span class="when">Jul 2025</span></li>
+  <li><span><a href="https://agenda.infn.it/event/38520/">SIGRAV International School 2024: Measuring Gravity</a> (25&nbsp;h), Vietri sul Mare, Italy</span><span class="when">Feb 2024</span></li>
+  <li><span><a href="https://indico.in2p3.fr/event/29050/">Second MaNiTou Summer School on Gravitational Waves</a> (27.5&nbsp;h), Nice, France</span><span class="when">Jul 2023</span></li>
+  <li><span><a href="https://www.hpc.cineca.it/news/cineca-gpu-hackathon-2023-registration-open">CINECA GPU Hackathon</a>, with CINECA and NVIDIA (ACWA team)</span><span class="when">Jun 2023</span></li>
+  <li><span><a href="https://indico.physics.auth.gr/event/14/">4th G2Net Training School on Machine Learning for Gravitational Waves</a> (16.5&nbsp;h, remote), Thessaloniki</span><span class="when">2023</span></li>
+  <li><span><a href="https://indico.ific.uv.es/event/6707/timetable/?view=standard">IFIC Summer Student Programme</a> (78&nbsp;h), Valencia: characterisation of dichroic filters for DUNE</span><span class="when">Jul 2022</span></li>
+  <li><span>Introduction to quantum computation and Qiskit (12&nbsp;h), UIB and IFISC</span><span class="when">2022</span></li>
+</ul>
+
+<h2>Skills</h2>
+<ul>
+  <li><b>Gravitational-wave data analysis</b>: continuous-wave searches, EMRI searches for LISA, LIGO-Virgo-KAGRA
+  analysis frameworks, time-frequency analysis, statistical inference.</li>
+  <li><b>Detector characterisation</b>: spectral-line and comb investigations, lock-loss studies,
+  non-linearity and intermodulation, line lists for CW searches, physical and environmental monitoring.</li>
+  <li><b>Programming</b>: Python (NumPy, JAX, LALSuite, PyFstat), C/C++, Julia, Mathematica, Bash.</li>
+  <li><b>GPU and HPC</b>: JAX, HTCondor, Slurm, large-scale parameter-space searches; MareNostrum&nbsp;5,
+  LIGO CIT, OSG, IGWN, ARTEMISA, MARCONI100.</li>
+  <li><b>Machine learning</b>: neural and convolutional networks, GPU-accelerated ML for GW signal analysis.</li>
+  <li><b>Systems</b>: GNU/Linux (15+ years), Git, SVN, LaTeX, Inkscape, GIMP, Blender.</li>
+</ul>
+
+<h2>Languages</h2>
+<ul class="dated">
+  <li><span><b>Catalan</b>, <b>Spanish</b></span><span class="when">native</span></li>
+  <li><span><b>English</b>: Aptis General Test, British Council, 195/200</span><span class="when">C1</span></li>
+  <li><span><b>French</b>: DELF, 92/100; course at the <a href="https://afpalma.es/">Alliance Française de Palma</a></span><span class="when">B2</span></li>
+  <li><span><b>German</b></span><span class="when">basic</span></li>
+</ul>
+</main>
+
+<footer class="wrap foot">
+  <span>© 2026 Joan-René Mérou</span>
+  <span>Last updated November 2026</span>
+</footer>
 </body>
 </html>

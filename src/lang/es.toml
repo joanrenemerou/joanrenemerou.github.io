@@ -1,0 +1,290 @@
+# Texto en castellano de todas las páginas. Las claves son las mismas que en en.toml.
+# Los valores son HTML en cadenas literales TOML ('...' o '''...'''): escriba los apóstrofos como ’.
+
+[ui]
+name = 'Español'
+langs = 'Idioma'
+updated = 'Última actualización: {month} de {year}'
+months = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre',
+          'octubre', 'noviembre', 'diciembre']
+colon = ': '
+and = 'y'
+with = 'con'
+for_lvk = 'en nombre de la Colaboración LVK'
+
+[ui.nav]
+index = 'Inicio'
+research = 'Investigación'
+publications = 'Publicaciones'
+talks = 'Ponencias'
+curriculum = 'CV'
+outreach = 'Divulgación'
+personal = 'Personal'
+
+[ui.words]  # meses y palabras de las fechas escritas en inglés en data.toml
+Jan = 'ene.'
+Feb = 'feb.'
+Mar = 'mar.'
+Apr = 'abr.'
+May = 'may.'
+Jun = 'jun.'
+Jul = 'jul.'
+Aug = 'ago.'
+Sep = 'sept.'
+Oct = 'oct.'
+Nov = 'nov.'
+Dec = 'dic.'
+present = 'actualidad'
+since = 'desde'
+
+[ui.kinds]
+talk = 'Ponencia'
+poster = 'Póster'
+coauthor = 'Coautor'
+coposter = 'Póster (coautor)'
+coeposter = 'Póster electrónico (coautor)'
+
+[ui.links]
+code = 'código'
+repository = 'repositorio UIB'
+
+[index]
+description = 'Joan-René Mérou, doctorando en Física en la Universidad de las Islas Baleares, trabaja en búsquedas de ondas gravitacionales, caracterización de detectores y análisis de datos de LISA.'
+role = 'Doctorando en Física · Análisis de datos de ondas gravitacionales'
+aff = 'Instituto de Aplicaciones Computacionales de Código Comunitario (IAC3), Universidad de las Islas Baleares'
+email = 'Correo'
+bio = '''
+<p>Soy doctorando en el <a href="http://grg.uib.es/">grupo GRAVITY</a> de la Universidad de las Islas
+Baleares, en Palma, bajo la dirección de <a href="https://www.uib.eu/personal/ABTEzMzg0/">Alicia M.
+Sintes</a>. Desarrollo métodos escalables de análisis de datos para señales de ondas gravitacionales de
+larga duración y estudio los efectos instrumentales que limitan su detección en datos reales.</p>
+<p>En la Colaboración LIGO-Virgo-KAGRA dirigí la búsqueda en todo el cielo de ondas continuas de estrellas
+de neutrones desconocidas en sistemas binarios con datos de O4a, y ahora dirijo el equipo FastTracks en la
+búsqueda en todo el cielo de estrellas de neutrones aisladas de O4, con pipelines acelerados por GPU en el
+superordenador MareNostrum&nbsp;5. Como LSC Fellow en LIGO Livingston (2024) y LIGO Hanford (2025)
+identifiqué el origen instrumental de peines espectrales y estudié las pérdidas de bloqueo y la no
+linealidad del detector. Desde una estancia de investigación en 2026 en el Instituto Max Planck de Física
+Gravitacional (Instituto Albert Einstein) de Potsdam, también desarrollo métodos tiempo-frecuencia para
+detectar espirales de razón de masas extrema con LISA.</p>
+<p>Soy miembro de la LIGO Scientific Collaboration y miembro de pleno derecho del Consorcio LISA y de la
+Colaboración Einstein Telescope. Tengo previsto defender la tesis en julio de 2027.</p>'''
+h_interests = 'Intereses de investigación'
+interests = '''
+<p>Búsquedas de ondas gravitacionales continuas y de larga duración · análisis de datos de LISA y espirales
+de razón de masas extrema · caracterización de detectores · detectores de nueva generación y espaciales ·
+computación con GPU y de altas prestaciones · aprendizaje automático para el análisis de datos de ondas
+gravitacionales. <a href="research.html">Más sobre mi investigación&nbsp;→</a></p>'''
+h_news = 'Noticias'
+h_contact = 'Contacto'
+spain = 'España'
+work = 'trabajo'
+personal = 'personal'
+
+[research]
+description = 'Investigación de Joan-René Mérou: búsquedas de ondas continuas, caracterización de los detectores LIGO y búsquedas tiempo-frecuencia de espirales de razón de masas extrema con LISA.'
+h1 = 'Investigación'
+lede = 'Búsquedas escalables de señales de ondas gravitacionales de larga duración, y los efectos instrumentales que las limitan en datos reales.'
+intro = '''
+<p>Las ondas continuas de estrellas de neutrones en rotación, los transitorios de larga duración y las
+espirales de razón de masas extrema que observará LISA tienen algo en común: son débiles, duran de meses a
+años y el espacio de parámetros que hay que explorar es inmenso, de modo que las búsquedas están limitadas
+por el coste computacional más que por la cantidad de datos. Mi trabajo combina métodos de búsqueda
+acelerados por GPU para estas señales con la caracterización directa de los detectores, porque una búsqueda
+solo es tan fiable como su conocimiento del ruido de los datos que analiza.</p>'''
+h_cw = 'Ondas continuas y señales de larga duración'
+cw = '''
+<p>Las ondas continuas de estrellas de neutrones no axisimétricas en rotación rápida se cuentan entre las
+señales de ondas gravitacionales más duraderas: persisten durante todo un periodo de observación, pero son
+mucho más débiles que las fusiones de binarias compactas, y una búsqueda en todo el cielo debe cubrir la
+posición en el cielo, la evolución de la frecuencia y, para estrellas de neutrones en binarias, los
+parámetros orbitales. Mi trabajo de fin de máster desarrolló búsquedas aceleradas por GPU de transitorios
+de larga duración de estrellas de neutrones recién nacidas. A partir de él codesarrollé
+<a href="https://github.com/Rodrigo-Tenorio/fasttracks">FastTracks</a>, un pipeline acelerado por GPU para
+señales de larga duración escrito en JAX, del que diseñé la partición del espacio de parámetros y la
+implementación masivamente paralela.</p>
+<p>Después dirigí la búsqueda oficial en todo el cielo de LIGO-Virgo-KAGRA de ondas continuas de estrellas
+de neutrones desconocidas en sistemas binarios con datos de O4a: diseñé la búsqueda, la ejecuté a gran
+escala en MareNostrum&nbsp;5, hice el seguimiento de los candidatos supervivientes, la llevé hasta el final
+de la revisión interna de la colaboración y dirigí la redacción del artículo. Ahora dirijo el componente
+FastTracks de la búsqueda multipipeline en todo el cielo de estrellas de neutrones aisladas de O4, como
+investigador principal de una asignación de cinco millones de horas de cálculo en MareNostrum&nbsp;5. También
+he codesarrollado un método basado en FastTracks para estrellas de neutrones en órbitas amplias y muy
+excéntricas, motivado por las candidatas a estrella de neutrones de Gaia DR3, y codirijo una tesis doctoral
+sobre la selección óptima de segmentos tiempo-frecuencia para estas búsquedas.</p>'''
+h_detchar = 'Caracterización de detectores en LIGO'
+detchar = '''
+<p>Las búsquedas de señales de larga duración son especialmente vulnerables a los artefactos espectrales
+estrechos: una línea o un peine persistente puede imitar una onda continua o dejar ciega una búsqueda en su
+banda. Como LSC Fellow realicé dos estancias de tres meses en los observatorios, rastreando el origen de
+estos artefactos con los equipos de puesta a punto.</p>
+<h3>LIGO Livingston, otoño de 2024, con Anamaria Effler</h3>
+<ul>
+  <li>Identifiqué la causa del ensanchamiento de los hombros de la línea eléctrica de 60&nbsp;Hz en L1
+  (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=73549">73549</a>).</li>
+  <li>Localicé el origen del peine de 11,1111&nbsp;Hz en el bastidor de vacío de la estación central
+  (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=74419">74419</a>,
+  <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=74530">74530</a>,
+  <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=74556">74556</a>).</li>
+  <li>Automaticé el registro del sistema de potencia de las pérdidas de bloqueo
+  (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=73525">73525</a>) y ayudé a
+  reparar el obturador rápido (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=73595">73595</a>).</li>
+</ul>
+<h3>LIGO Hanford, otoño de 2025, con Sheila Dwyer y Robert Schofield</h3>
+<ul>
+  <li>Dirigí, con A. Calafat, la investigación que localizó el origen de la familia de peines cercanos a
+  30&nbsp;Hz (29,97&nbsp;Hz) en la lectura de ondas gravitacionales, dentro de la banda de las búsquedas de
+  ondas continuas, en cámaras de vídeo del área del láser preestabilizado
+  (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88433">88433</a>,
+  <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88595">88595</a>).</li>
+  <li>Estudié las pérdidas de bloqueo asociadas al obturador rápido
+  (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88241">88241</a>).</li>
+  <li>Estimé las líneas de intermodulación de los modos de violín y el coeficiente de no linealidad del
+  detector (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=87923">87923</a>).</li>
+</ul>
+<p>En ambos observatorios también contribuí a investigaciones de monitorización física y ambiental e hice
+turnos del Rapid Response Team durante O4. Este trabajo ha contribuido a los artículos de caracterización
+de los detectores LIGO de O4 (<a href="https://arxiv.org/abs/2606.05959">arXiv:2606.05959</a>,
+<a href="https://arxiv.org/abs/2608.12193">arXiv:2608.12193</a>), y soy coautor de las listas de líneas y
+peines de O4 que utilizan las búsquedas de ondas continuas
+(<a href="https://dcc.ligo.org/LIGO-T2500212">LIGO-T2500212</a>,
+<a href="https://dcc.ligo.org/LIGO-T2600045">T2600045</a>,
+<a href="https://dcc.ligo.org/LIGO-T2600154">T2600154</a>).</p>'''
+h_emri = 'Espirales de razón de masas extrema y LISA'
+emri = '''
+<p>Las espirales de razón de masas extrema (EMRI), objetos compactos de masa estelar que caen en espiral
+hacia agujeros negros masivos de 10<sup>5</sup>–10<sup>7</sup>&nbsp;M<sub>⊙</sub>, permanecen años en la
+banda de LISA y completan unas 10<sup>5</sup> órbitas. Permitirán cartografiar con gran precisión el
+espaciotiempo del agujero negro central, poner a prueba la relatividad general en campo fuerte y restringir
+las poblaciones de agujeros negros masivos. También son uno de los problemas de análisis de datos más
+difíciles de LISA: señales largas, débiles y ricas en armónicos en un espacio de parámetros de alta
+dimensión hacen inabordables las búsquedas coherentes con plantillas, de modo que las búsquedas realistas
+son jerárquicas, con una primera etapa económica que localiza candidatos para analizarlos después con
+formas de onda precisas e inferencia bayesiana.</p>
+<p>Durante una estancia de tres meses en el Instituto Max Planck de Física Gravitacional (Instituto Albert
+Einstein) de Potsdam en 2026, con Jonathan Gair, empecé a adaptar a las EMRI los métodos tiempo-frecuencia
+de las búsquedas terrestres de larga duración. De ahí ha surgido un artículo, como autor principal, con
+F. Fantoccoli, J. Gair, A. M. Sintes y L. Speri, que compara transformadas de Fourier de tiempo corto,
+ondículas, la transformada Q y chirplets dentro de un mismo marco semicoherente, con los datos Mojito-light
+del Consorcio LISA, en términos de sensibilidad, tamaño del banco de plantillas y coste computacional. Las
+representaciones más nítidas resultan claramente más sensibles pero también más costosas, lo que las
+convierte en etapas de una búsqueda más que en alternativas, y las fuentes excéntricas requieren
+estadísticos que recojan la potencia de varios armónicos. Soy miembro de pleno derecho del Consorcio LISA
+y trabajo en su Centro Distribuido de Procesamiento de Datos (DDPC, grupo L2D).</p>'''
+h_directions = 'Líneas actuales'
+directions = '''
+<ul>
+  <li><b>Estadísticos multiarmónicos</b> que recuperen, con un coste asumible, la potencia que los
+  estadísticos de una sola traza dejan sin recoger en las EMRI excéntricas.</li>
+  <li><b>Una búsqueda de EMRI por etapas y acelerada por GPU</b>: una primera etapa económica con
+  transformadas de Fourier de tiempo corto para la búsqueda a ciegas, etapas más nítidas una vez localizado
+  un candidato y un seguimiento coherente con FastEMRIWaveforms, aprovechando los principios de
+  FastTracks.</li>
+  <li><b>Robustez con datos realistas de LISA</b>: fuentes superpuestas, interrupciones de datos, ruido no
+  estacionario y artefactos instrumentales, con candidatos que puedan alimentar el componente de EMRI del
+  ajuste global de LISA.</li>
+  <li><b>Detectores terrestres de nueva generación</b>: en el Einstein Telescope y el Cosmic Explorer, las
+  señales de binarias compactas durarán de horas a días y se superpondrán, y las búsquedas de ondas
+  continuas cubrirán espacios de parámetros mayores.</li>
+  <li><b>Aprendizaje automático</b> para acelerar la primera etapa de las búsquedas y el seguimiento de
+  candidatos.</li>
+</ul>'''
+h_software = 'Software y computación'
+software = '''
+<ul>
+  <li><a href="https://github.com/Rodrigo-Tenorio/fasttracks">FastTracks</a>: pipeline acelerado por GPU
+  (JAX) para señales de larga duración; codesarrollo y mantenimiento.</li>
+  <li>BinarySkyHough: pipeline de búsqueda en todo el cielo de ondas continuas de estrellas de neutrones en
+  sistemas binarios; desarrollo y mantenimiento.</li>
+  <li>MareNostrum&nbsp;5: investigador principal de una asignación de 5.000.000 de horas de cálculo
+  (2025–2026) y miembro del equipo de dos anteriores (3.650.000 horas, 2024–2025).</li>
+  <li>Clúster de GPU ARTEMISA (IFIC): miembro del equipo en ocho convocatorias de asignación desde 2022.</li>
+</ul>
+<p class="note">También tengo experiencia con el clúster CIT de LIGO, los recursos de OSG e IGWN,
+MARCONI100, HTCondor y Slurm.</p>'''
+h_collabs = 'Colaboraciones'
+
+[publications]
+description = 'Publicaciones de Joan-René Mérou: búsquedas de ondas continuas, caracterización de detectores, búsquedas de EMRI para LISA y artículos de la Colaboración LIGO-Virgo-KAGRA.'
+h1 = 'Publicaciones'
+lede = 'Mi nombre aparece en negrita. El registro completo y actualizado está en <a href="https://inspirehep.net/authors/2776599">INSPIRE-HEP</a>, <a href="https://orcid.org/0000-0002-5776-6643">ORCID</a> y <a href="https://scholar.google.com/scholar?hl=en&amp;q=JR+M%C3%A9rou">Google Scholar</a>.'
+h_peer = 'Artículos revisados por pares'
+h_led = 'Búsquedas de LIGO-Virgo-KAGRA que he dirigido'
+h_submitted = 'Enviados'
+h_prep = 'En preparación'
+h_detchar = 'Caracterización de detectores'
+h_proceedings = 'Actas de congresos'
+h_techdocs = 'Documentos técnicos de LIGO'
+techdocs = 'Grupo de trabajo Lines Investigations: identificación y documentación de líneas espectrales y peines en los datos de O4 de LIGO para las búsquedas de ondas continuas.'
+h_theses = 'Trabajos de fin de estudios'
+h_collab = 'Artículos de la Colaboración LIGO-Virgo-KAGRA'
+collab = 'Coautor, como miembro de pleno derecho, de {{count collab.html}} artículos de la colaboración sobre ondas continuas, caracterización de detectores, catálogos de ondas gravitacionales y física fundamental. Las entradas sin nombre son artículos de las colaboraciones LIGO Scientific, Virgo y KAGRA; se indica el primer autor cuando el artículo lo dirige un grupo más pequeño u otra colaboración.'
+show_all = 'Mostrar los {{count collab.html}} artículos'
+
+[talks]
+description = 'Seminarios invitados, ponencias y pósteres de Joan-René Mérou.'
+h1 = 'Ponencias'
+lede = 'Seminarios, ponencias en congresos y pósteres. Los números LIGO remiten a documentos del <a href="https://dcc.ligo.org/">LIGO Document Control Center</a>.'
+h_invited = 'Seminarios invitados'
+h_conference = 'Ponencias y pósteres en congresos'
+
+[curriculum]
+description = 'Currículum de Joan-René Mérou: formación, estancias de investigación, liderazgo, docencia, becas, premios y afiliaciones.'
+h1 = 'Currículum'
+lede = 'Las publicaciones, las ponencias y la divulgación tienen páginas propias: <a href="publications.html">publicaciones</a>, <a href="talks.html">ponencias</a>, <a href="outreach.html">divulgación</a>.'
+h_education = 'Formación'
+h_stays = 'Estancias de investigación'
+stays_note = 'Detalles y referencias de los aLOG en la <a href="research.html">página de investigación</a>.'
+h_positions = 'Contratos de investigación'
+h_leadership = 'Liderazgo y servicio'
+h_teaching = 'Docencia y tutorización'
+h_grants = 'Becas y asignaciones de cálculo'
+h_awards = 'Premios y reconocimientos'
+h_projects = 'Proyectos de investigación'
+h_memberships = 'Colaboraciones y afiliaciones'
+h_schools = 'Escuelas, talleres y hackatones'
+h_skills = 'Competencias'
+skills = '''
+<ul>
+  <li><b>Análisis de datos de ondas gravitacionales</b>: búsquedas de ondas continuas, búsquedas de EMRI para
+  LISA, entornos de análisis de LIGO-Virgo-KAGRA, análisis tiempo-frecuencia, inferencia estadística.</li>
+  <li><b>Caracterización de detectores</b>: investigación de líneas espectrales y peines, estudios de
+  pérdidas de bloqueo, no linealidad e intermodulación, listas de líneas para búsquedas de ondas continuas,
+  monitorización física y ambiental.</li>
+  <li><b>Programación</b>: Python (NumPy, JAX, LALSuite, PyFstat), C/C++, Julia, Mathematica, Bash.</li>
+  <li><b>GPU y HPC</b>: JAX, HTCondor, Slurm, búsquedas a gran escala en espacios de parámetros;
+  MareNostrum&nbsp;5, LIGO CIT, OSG, IGWN, ARTEMISA, MARCONI100.</li>
+  <li><b>Aprendizaje automático</b>: redes neuronales y convolucionales, aprendizaje automático acelerado por
+  GPU para el análisis de señales de ondas gravitacionales.</li>
+  <li><b>Sistemas</b>: GNU/Linux (más de 15 años), Git, SVN, LaTeX, Inkscape, GIMP, Blender.</li>
+</ul>'''
+h_languages = 'Idiomas'
+
+[outreach]
+description = 'Divulgación científica de Joan-René Mérou: artículos, charlas, actividades, traducciones de resúmenes científicos de LIGO y prensa.'
+h1 = 'Divulgación'
+lede = 'Explicar las ondas gravitacionales en catalán, castellano e inglés, por escrito, en charlas y en ferias de ciencia.'
+h_articles = 'Artículos'
+h_talks = 'Charlas divulgativas'
+h_events = 'Actividades de divulgación'
+h_summaries = 'Resúmenes científicos de LIGO'
+summaries = 'LIGO publica un resumen divulgativo de cada artículo de la colaboración. Como traductor oficial he traducido varios al catalán y al castellano.'
+h_press = 'En la prensa'
+
+[personal]
+description = 'Más allá de la investigación: judo, astronomía, fotografía y escritura.'
+h1 = 'Más allá de la investigación'
+lede = 'Judo, el cielo nocturno, una cámara y algún que otro cuento.'
+h_judo = 'Judo y defensa personal'
+h_astronomy = 'Astronomía'
+astronomy = 'Soy miembro de <a href="https://astromallorca.wordpress.com/">Astromallorca</a>, la Asociación Astronómica de Mallorca, y me gusta salir con la cámara bajo cielos oscuros.'
+h_photography = 'Fotografía'
+alt_scotland = 'Una figura con abrigo oscuro contempla desde una colina una ciudad escocesa gris y lluviosa'
+cap_scotland = 'Escocia, bajo la lluvia'
+alt_sky = 'Campo de estrellas con el trazo de un meteoro'
+cap_sky = 'Un meteoro cruza el cielo nocturno'
+alt_palma = 'Vista aérea de la bahía de Palma al atardecer desde la ventanilla de un avión'
+cap_palma = 'La bahía de Palma al atardecer, desde el aire'
+instagram = 'Más fotografías en <a href="https://www.instagram.com/joanrenemerou/">Instagram</a>.'
+h_writing = 'Escritura'
+h_languages = 'Idiomas'
+languages = 'El catalán y el castellano son mis lenguas maternas; también hablo inglés y francés, y algo de alemán.'

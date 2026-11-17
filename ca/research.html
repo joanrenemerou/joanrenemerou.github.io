@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recerca · Joan-René Mérou</title>
+<meta name="description" content="Recerca de Joan-René Mérou: cerques d’ones contínues, caracterització dels detectors LIGO i cerques temps-freqüència d’espirals de raó de masses extrema amb LISA.">
+<meta property="og:title" content="Recerca · Joan-René Mérou">
+<meta property="og:description" content="Recerca de Joan-René Mérou: cerques d’ones contínues, caracterització dels detectors LIGO i cerques temps-freqüència d’espirals de raó de masses extrema amb LISA.">
+<meta property="og:url" content="https://joanrenemerou.github.io/ca/research.html">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://joanrenemerou.github.io/ca/research.html">
+<link rel="alternate" hreflang="en" href="https://joanrenemerou.github.io/research.html">
+<link rel="alternate" hreflang="ca" href="https://joanrenemerou.github.io/ca/research.html">
+<link rel="alternate" hreflang="es" href="https://joanrenemerou.github.io/es/research.html">
+<link rel="alternate" hreflang="fr" href="https://joanrenemerou.github.io/fr/research.html">
+<link rel="alternate" hreflang="x-default" href="https://joanrenemerou.github.io/research.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="name" href="index.html">Joan-René Mérou</a>
+  <nav class="langs" aria-label="Llengua"><a href="../research.html" hreflang="en" lang="en" title="English">EN</a> <a href="../ca/research.html" hreflang="ca" lang="ca" title="Català" aria-current="page">CA</a> <a href="../es/research.html" hreflang="es" lang="es" title="Español">ES</a> <a href="../fr/research.html" hreflang="fr" lang="fr" title="Français">FR</a></nav>
+  <nav class="menu">
+    <a href="index.html">Inici</a>
+    <a href="research.html" aria-current="page">Recerca</a>
+    <a href="publications.html">Publicacions</a>
+    <a href="talks.html">Ponències</a>
+    <a href="curriculum.html">CV</a>
+    <a href="outreach.html">Divulgació</a>
+    <a href="personal.html">Personal</a>
+  </nav>
+</header>
+
+<main class="wrap">
+<h1>Recerca</h1>
+<p class="lede">Cerques escalables de senyals d’ones gravitacionals de llarga durada, i els efectes instrumentals que les limiten en dades reals.</p>
+<p>Les ones contínues d’estrelles de neutrons en rotació, els transitoris de llarga durada i les espirals de
+raó de masses extrema que observarà LISA tenen una cosa en comú: són febles, duren de mesos a anys i
+l’espai de paràmetres que cal explorar és immens, de manera que les cerques estan limitades pel cost
+computacional més que no per la quantitat de dades. La meva feina combina mètodes de cerca accelerats per
+GPU per a aquests senyals amb la caracterització directa dels detectors, perquè una cerca només és tan
+fiable com el coneixement que té del soroll de les dades que analitza.</p>
+
+<h2>Ones contínues i senyals de llarga durada</h2>
+<p>Les ones contínues d’estrelles de neutrons no axisimètriques en rotació ràpida són dels senyals d’ones
+gravitacionals de més durada: persisteixen durant tot un període d’observació, però són molt més febles
+que les fusions de binàries compactes, i una cerca de tot el cel ha de cobrir la posició al cel,
+l’evolució de la freqüència i, per a estrelles de neutrons en binàries, els paràmetres orbitals. El meu
+treball de fi de màster va desenvolupar cerques accelerades per GPU de transitoris de llarga durada
+d’estrelles de neutrons acabades de néixer. A partir d’aquí vaig codesenvolupar
+<a href="https://github.com/Rodrigo-Tenorio/fasttracks">FastTracks</a>, un pipeline accelerat per GPU per
+a senyals de llarga durada escrit en JAX, del qual vaig dissenyar la partició de l’espai de paràmetres i
+la implementació massivament paral·lela.</p>
+<p>Després vaig dirigir la cerca oficial de tot el cel de LIGO-Virgo-KAGRA d’ones contínues d’estrelles de
+neutrons desconegudes en sistemes binaris amb dades d’O4a: vaig dissenyar la cerca, la vaig executar a
+gran escala a MareNostrum&nbsp;5, vaig fer el seguiment dels candidats supervivents, la vaig dur fins al
+final de la revisió interna de la col·laboració i vaig dirigir la redacció de l’article. Ara dirigesc el
+component FastTracks de la cerca multipipeline de tot el cel d’estrelles de neutrons aïllades d’O4, com a
+investigador principal d’una assignació de cinc milions d’hores de càlcul a MareNostrum&nbsp;5. També he
+codesenvolupat un mètode basat en FastTracks per a estrelles de neutrons en òrbites amples i molt
+excèntriques, motivat per les candidates a estrella de neutrons de Gaia DR3, i codirigesc una tesi
+doctoral sobre la selecció òptima de segments temps-freqüència per a aquestes cerques.</p>
+<ul>
+  <li>R. Tenorio, <span class="me">J.R. Mérou</span>, A. M. Sintes, <i>One-stop strategy to search for long-duration gravitational-wave signals</i>, <i>Phys. Rev. D</i> <b>111</b>, 104002 (2025) · <span class="x"><a href="https://doi.org/10.1103/PhysRevD.111.104002">doi</a> · <a href="https://arxiv.org/abs/2411.18370">arXiv</a> · <a href="https://github.com/Rodrigo-Tenorio/fasttracks">codi</a></span></li>
+  <li>LVK, <i>All-sky search for continuous gravitational waves from unknown neutron stars in binary systems in the first part of the fourth LIGO-Virgo-KAGRA observing run</i>, <i>Phys. Rev. D</i> (en revisió) · <span class="x"><a href="https://arxiv.org/abs/2511.16863">arXiv</a></span></li>
+  <li>M. Ball <i>et al.</i>, <i>Search method for continuous gravitational waves from rotating neutron stars in highly eccentric wide orbits</i>, Enviat a <i>Phys. Rev. D</i> (2026) · <span class="x"><a href="https://arxiv.org/abs/2611.14197">arXiv</a></span></li>
+</ul>
+
+<h2>Caracterització de detectors a LIGO</h2>
+<p>Les cerques de senyals de llarga durada són especialment vulnerables als artefactes espectrals estrets:
+una línia o una pinta persistent pot imitar una ona contínua o deixar cega una cerca en la seva banda. Com
+a LSC Fellow vaig fer dues estades de tres mesos als observatoris, cercant l’origen d’aquests artefactes
+amb els equips de posada a punt.</p>
+<h3>LIGO Livingston, tardor de 2024, amb Anamaria Effler</h3>
+<ul>
+  <li>Vaig identificar la causa de l’eixamplament de les espatlles de la línia elèctrica de 60&nbsp;Hz a L1
+  (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=73549">73549</a>).</li>
+  <li>Vaig localitzar l’origen de la pinta d’11,1111&nbsp;Hz al bastidor de buit de l’estació central
+  (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=74419">74419</a>,
+  <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=74530">74530</a>,
+  <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=74556">74556</a>).</li>
+  <li>Vaig automatitzar el registre del sistema de potència de les pèrdues de bloqueig
+  (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=73525">73525</a>) i vaig ajudar
+  a reparar l’obturador ràpid (aLOG <a href="https://alog.ligo-la.caltech.edu/aLOG/index.php?callRep=73595">73595</a>).</li>
+</ul>
+<h3>LIGO Hanford, tardor de 2025, amb Sheila Dwyer i Robert Schofield</h3>
+<ul>
+  <li>Vaig dirigir, amb A. Calafat, la investigació que va localitzar l’origen de la família de pintes
+  properes a 30&nbsp;Hz (29,97&nbsp;Hz) en la lectura d’ones gravitacionals, dins la banda de les cerques
+  d’ones contínues, en càmeres de vídeo de l’àrea del làser preestabilitzat
+  (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88433">88433</a>,
+  <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88595">88595</a>).</li>
+  <li>Vaig estudiar les pèrdues de bloqueig associades a l’obturador ràpid
+  (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88241">88241</a>).</li>
+  <li>Vaig estimar les línies d’intermodulació dels modes de violí i el coeficient de no linealitat del
+  detector (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=87923">87923</a>).</li>
+</ul>
+<p>A tots dos observatoris també vaig contribuir a investigacions de monitoratge físic i ambiental i vaig fer
+torns del Rapid Response Team durant O4. Aquesta feina ha contribuït als articles de caracterització dels
+detectors LIGO d’O4 (<a href="https://arxiv.org/abs/2606.05959">arXiv:2606.05959</a>,
+<a href="https://arxiv.org/abs/2608.12193">arXiv:2608.12193</a>), i som coautor de les llistes de línies i
+pintes d’O4 que fan servir les cerques d’ones contínues
+(<a href="https://dcc.ligo.org/LIGO-T2500212">LIGO-T2500212</a>,
+<a href="https://dcc.ligo.org/LIGO-T2600045">T2600045</a>,
+<a href="https://dcc.ligo.org/LIGO-T2600154">T2600154</a>).</p>
+
+<h2>Espirals de raó de masses extrema i LISA</h2>
+<p>Les espirals de raó de masses extrema (EMRI), objectes compactes de massa estel·lar que cauen en espiral
+cap a forats negres massius de 10<sup>5</sup>–10<sup>7</sup>&nbsp;M<sub>⊙</sub>, romanen anys a la banda de
+LISA i completen unes 10<sup>5</sup> òrbites. Permetran cartografiar amb gran precisió l’espaitemps del
+forat negre central, posar a prova la relativitat general en camp fort i restringir les poblacions de
+forats negres massius. També són un dels problemes d’anàlisi de dades més difícils de LISA: senyals llargs,
+febles i rics en harmònics en un espai de paràmetres d’alta dimensió fan inabastables les cerques
+coherents amb plantilles, de manera que les cerques realistes són jeràrquiques, amb una primera etapa
+econòmica que localitza candidats per analitzar-los després amb formes d’ona precises i inferència
+bayesiana.</p>
+<p>Durant una estada de tres mesos a l’Institut Max Planck de Física Gravitacional (Institut Albert
+Einstein) de Potsdam el 2026, amb Jonathan Gair, vaig començar a adaptar a les EMRI els mètodes
+temps-freqüència de les cerques terrestres de llarga durada. N’ha sorgit un article, com a autor
+principal, amb F. Fantoccoli, J. Gair, A. M. Sintes i L. Speri, que compara transformades de Fourier de
+temps curt, ondetes, la transformada Q i chirplets dins un mateix marc semicoherent, amb les dades
+Mojito-light del Consorci LISA, en termes de sensibilitat, mida del banc de plantilles i cost
+computacional. Les representacions més nítides resulten clarament més sensibles però també més cares, cosa
+que les converteix en etapes d’una cerca més que no en alternatives, i les fonts excèntriques requereixen
+estadístics que recullin la potència de diversos harmònics. Som membre de ple dret del Consorci LISA i
+treball al seu Centre Distribuït de Processament de Dades (DDPC, grup L2D).</p>
+
+<h2>Línies actuals</h2>
+<ul>
+  <li><b>Estadístics multiharmònics</b> que recuperin, amb un cost assumible, la potència que els
+  estadístics d’una sola traça deixen perduda en les EMRI excèntriques.</li>
+  <li><b>Una cerca d’EMRI per etapes i accelerada per GPU</b>: una primera etapa econòmica amb
+  transformades de Fourier de temps curt per a la cerca a cegues, etapes més nítides un cop localitzat un
+  candidat i un seguiment coherent amb FastEMRIWaveforms, aprofitant els principis de FastTracks.</li>
+  <li><b>Robustesa amb dades realistes de LISA</b>: fonts superposades, interrupcions de dades, soroll no
+  estacionari i artefactes instrumentals, amb candidats que puguin alimentar el component d’EMRI de l’ajust
+  global de LISA.</li>
+  <li><b>Detectors terrestres de nova generació</b>: a l’Einstein Telescope i al Cosmic Explorer, els
+  senyals de binàries compactes duraran d’hores a dies i se superposaran, i les cerques d’ones contínues
+  cobriran espais de paràmetres més grans.</li>
+  <li><b>Aprenentatge automàtic</b> per accelerar la primera etapa de les cerques i el seguiment de
+  candidats.</li>
+</ul>
+
+<h2>Programari i computació</h2>
+<ul>
+  <li><a href="https://github.com/Rodrigo-Tenorio/fasttracks">FastTracks</a>: pipeline accelerat per GPU
+  (JAX) per a senyals de llarga durada; codesenvolupament i manteniment.</li>
+  <li>BinarySkyHough: pipeline de cerca de tot el cel d’ones contínues d’estrelles de neutrons en sistemes
+  binaris; desenvolupament i manteniment.</li>
+  <li>MareNostrum&nbsp;5: investigador principal d’una assignació de 5.000.000 d’hores de càlcul
+  (2025–2026) i membre de l’equip de dues d’anteriors (3.650.000 hores, 2024–2025).</li>
+  <li>Clúster de GPU ARTEMISA (IFIC): membre de l’equip en vuit convocatòries d’assignació des de 2022.</li>
+</ul>
+<p class="note">També tenc experiència amb el clúster CIT de LIGO, els recursos d’OSG i IGWN, MARCONI100,
+HTCondor i Slurm.</p>
+
+<h2>Col·laboracions</h2>
+<ul class="dated">
+  <li><span><a href="https://www.et-gw.eu/">Col·laboració Einstein Telescope</a>, membre de ple dret</span><span class="when">2026–actualitat</span></li>
+  <li><span><a href="https://www.lisamission.org/">Consorci LISA</a>, membre de ple dret; grup L2D del DDPC</span><span class="when">2025–actualitat</span></li>
+  <li><span><a href="https://www.ligo.org/">LIGO Scientific Collaboration</a>, grups d’ones contínues i de caracterització de detectors</span><span class="when">2021–actualitat</span></li>
+  <li><span><a href="http://grg.uib.es/">Grup de Física Gravitacional: Teoria i Observació (GRAVITY)</a>, IAC3-UIB</span><span class="when">2021–actualitat</span></li>
+</ul>
+</main>
+
+<footer class="wrap foot">
+  <span>© 2026 Joan-René Mérou</span>
+  <span>Darrera actualització: novembre de 2026</span>
+</footer>
+</body>
+</html>
