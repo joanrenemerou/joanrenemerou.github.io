@@ -56,7 +56,6 @@ interests = '''
 mass-ratio inspirals · detector characterisation · next-generation and space-based detectors ·
 GPU and high-performance computing · machine learning for gravitational-wave data analysis.
 <a href="research.html">More on my research&nbsp;→</a></p>'''
-h_news = 'News'
 h_contact = 'Contact'
 spain = 'Spain'
 work = 'work'

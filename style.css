@@ -1,12 +1,12 @@
 /* Shared styles for every page. One serif face throughout; colours are tokens so that
    dark mode only has to swap them. Sizes are in rem, so the whole scale follows html. */
 :root {
-  --bg: #fbfaf6; --fg: #1c1b19; --muted: #6b665d; --rule: #dbd6ca; --accent: #7a2131;
+  --bg: #f6f7f9; --fg: #1b1c20; --muted: #5f636c; --rule: #d6d9df; --accent: #000091;
   --serif: "Times New Roman", Times, "Liberation Serif", "Nimbus Roman", serif;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #151412; --fg: #e8e4da; --muted: #a39d91; --rule: #36332e; --accent: #e2a2aa; }
+  :root { --bg: #131418; --fg: #e6e8ec; --muted: #9a9ea8; --rule: #30333a; --accent: #a8b0ff; }
 }
 * { box-sizing: border-box; }
 html { font-size: clamp(17px, 0.9rem + 0.35vw, 19.5px); -webkit-text-size-adjust: 100%; }
@@ -70,11 +70,6 @@ sub, sup { line-height: 0; }
 ul.dated { list-style: none; padding: 0; }
 ul.dated > li { margin: 0 0 .55rem; }
 
-/* Dated news list */
-dl.news { display: grid; grid-template-columns: 6.2rem 1fr; gap: .55rem 1rem; margin: 0; }
-dl.news dt { color: var(--muted); font-variant: small-caps; letter-spacing: .04em; white-space: nowrap; }
-dl.news dd { margin: 0; }
-
 /* Publications: each child of an item sits on its own line */
 ol.pubs { padding-left: 1.7rem; }
 ol.pubs > li { margin: 0 0 1.15rem; padding-left: .25rem; }
@@ -94,10 +89,64 @@ figure img { display: block; width: 100%; height: auto; }
 .gallery figure:not(.wide) img { aspect-ratio: 4 / 3; object-fit: cover; }
 figcaption { font-style: italic; font-size: .88rem; color: var(--muted); margin-top: .35rem; }
 
+/* Home-page animations: inline SVG, styled with the colour tokens so they follow dark mode.
+   Strokes keep their width while groups are scaled; transform origins are in SVG units. */
+.art { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 2.4rem 0 .6rem; }
+.art figure { text-align: center; }
+.art figcaption { font-style: normal; font-size: .9rem; line-height: 1.35; margin-top: .5rem; text-wrap: balance; }
+.anim { display: block; width: 100%; max-width: 10.5rem; margin: 0 auto; overflow: visible; }
+.anim * { vector-effect: non-scaling-stroke; transform-box: view-box; }
+@keyframes spin { to { transform: rotate(1turn); } }
+
+/* Neutron star seen 45° above its equator, spin axis vertical. Each beam leaves a magnetic pole
+   tilted 35° from the axis and sweeps a cone; the keyframes are its exact projection: angle,
+   apparent length, and brightness by how much it points at us (upper in front, lower behind). */
+.ns .star { fill: var(--fg); }
+.ns .axis { fill: none; stroke: var(--muted); stroke-dasharray: 2 4; opacity: .6; }
+.ns .beam { fill: var(--accent); transform-origin: 0 0; animation: beam 1.2s linear infinite, near 1.2s linear infinite; }
+.ns .far { animation-name: beam, far; }
+@keyframes beam{0%{transform:translate(100px,100px) rotate(-45.3deg) scale(63.6,1)}4.167%{transform:translate(100px,100px) rotate(-51.0deg) scale(68.7,1)}8.333%{transform:translate(100px,100px) rotate(-57.6deg) scale(72.3,1)}12.5%{transform:translate(100px,100px) rotate(-64.9deg) scale(74.6,1)}16.67%{transform:translate(100px,100px) rotate(-72.9deg) scale(75.9,1)}20.83%{transform:translate(100px,100px) rotate(-81.3deg) scale(76.6,1)}25%{transform:translate(100px,100px) rotate(-90.0deg) scale(76.8,1)}29.17%{transform:translate(100px,100px) rotate(-98.7deg) scale(76.6,1)}33.33%{transform:translate(100px,100px) rotate(-107.1deg) scale(75.9,1)}37.5%{transform:translate(100px,100px) rotate(-115.1deg) scale(74.6,1)}41.67%{transform:translate(100px,100px) rotate(-122.4deg) scale(72.3,1)}45.83%{transform:translate(100px,100px) rotate(-129.0deg) scale(68.7,1)}50%{transform:translate(100px,100px) rotate(-134.7deg) scale(63.6,1)}54.17%{transform:translate(100px,100px) rotate(-139.4deg) scale(56.9,1)}58.33%{transform:translate(100px,100px) rotate(-142.8deg) scale(48.6,1)}62.5%{transform:translate(100px,100px) rotate(-144.2deg) scale(39.0,1)}66.67%{transform:translate(100px,100px) rotate(-141.5deg) scale(28.6,1)}70.83%{transform:translate(100px,100px) rotate(-128.4deg) scale(18.7,1)}75%{transform:translate(100px,100px) rotate(-90.0deg) scale(13.5,1)}79.17%{transform:translate(100px,100px) rotate(-51.6deg) scale(18.7,1)}83.33%{transform:translate(100px,100px) rotate(-38.5deg) scale(28.6,1)}87.5%{transform:translate(100px,100px) rotate(-35.8deg) scale(39.0,1)}91.67%{transform:translate(100px,100px) rotate(-37.2deg) scale(48.6,1)}95.83%{transform:translate(100px,100px) rotate(-40.6deg) scale(56.9,1)}100%{transform:translate(100px,100px) rotate(-45.3deg) scale(63.6,1)}}
+@keyframes near{0%{opacity:.42}4.167%{opacity:.39}8.333%{opacity:.36}12.5%{opacity:.34}16.67%{opacity:.32}20.83%{opacity:.31}25%{opacity:.30}29.17%{opacity:.31}33.33%{opacity:.32}37.5%{opacity:.34}41.67%{opacity:.36}45.83%{opacity:.39}50%{opacity:.42}54.17%{opacity:.46}58.33%{opacity:.48}62.5%{opacity:.51}66.67%{opacity:.53}70.83%{opacity:.54}75%{opacity:.55}79.17%{opacity:.54}83.33%{opacity:.53}87.5%{opacity:.51}91.67%{opacity:.48}95.83%{opacity:.46}100%{opacity:.42}}
+@keyframes far{0%{opacity:.16}4.167%{opacity:.18}8.333%{opacity:.19}12.5%{opacity:.21}16.67%{opacity:.22}20.83%{opacity:.22}25%{opacity:.22}29.17%{opacity:.22}33.33%{opacity:.22}37.5%{opacity:.21}41.67%{opacity:.19}45.83%{opacity:.18}50%{opacity:.16}54.17%{opacity:.15}58.33%{opacity:.13}62.5%{opacity:.12}66.67%{opacity:.11}70.83%{opacity:.10}75%{opacity:.10}79.17%{opacity:.10}83.33%{opacity:.11}87.5%{opacity:.12}91.67%{opacity:.13}95.83%{opacity:.15}100%{opacity:.16}}
+
+/* Interferometer: a passing wave stretches one arm while squeezing the other, and the
+   output brightens with the arm-length difference, so it flickers at twice the rate */
+.ifo .beam { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+.ifo .mirror { fill: none; stroke: var(--fg); stroke-width: 3; stroke-linecap: round; }
+.ifo .source { fill: var(--fg); }
+.ifo .xarm, .ifo .yarm { transform-origin: 50px 150px; animation: arm-x 1.4s ease-in-out infinite; }
+.ifo .yarm { animation-name: arm-y; }
+.ifo .detector { fill: var(--accent); animation: fringe .7s ease-in-out infinite; }
+@keyframes arm-x { 0%, 50%, 100% { transform: scaleX(1); } 25% { transform: scaleX(1.12); } 75% { transform: scaleX(.88); } }
+@keyframes arm-y { 0%, 50%, 100% { transform: scaleY(1); } 25% { transform: scaleY(.88); } 75% { transform: scaleY(1.12); } }
+@keyframes fringe { 0%, 100% { opacity: .15; } 50% { opacity: 1; } }
+
+/* EMRI: a Keplerian orbit with eccentricity 0.55 that precesses around the massive black hole.
+   The small black hole is a dot-length dash on the orbit path and the trail is eight longer
+   dashes behind it, getting shorter and wider so their overlaps fade into the past. All nine
+   share one dash-offset animation (arc length from Kepler's equation, keyframes every 7.5° of
+   orbit: fast at pericentre, slow at apocentre), so the body and its trail can never drift apart.
+   The path runs against the motion, so each dash starts at the body. */
+:root { --hole: #1b1c20; }
+.emri .hole { fill: var(--hole); stroke: var(--accent); stroke-width: 2; }
+.emri .trail { fill: none; stroke: var(--accent); stroke-linecap: round; opacity: .14;
+  animation: trail 2.4s linear infinite; }
+@keyframes trail{0%{stroke-dashoffset:0.0}0.506%{stroke-dashoffset:10.2}1.019%{stroke-dashoffset:20.5}1.544%{stroke-dashoffset:31.0}2.088%{stroke-dashoffset:41.7}2.66%{stroke-dashoffset:52.8}3.268%{stroke-dashoffset:64.3}3.922%{stroke-dashoffset:76.5}4.634%{stroke-dashoffset:89.3}5.42%{stroke-dashoffset:103.0}6.298%{stroke-dashoffset:117.7}7.289%{stroke-dashoffset:133.6}8.421%{stroke-dashoffset:150.8}9.728%{stroke-dashoffset:169.7}11.253%{stroke-dashoffset:190.4}13.047%{stroke-dashoffset:213.1}15.169%{stroke-dashoffset:238.1}17.688%{stroke-dashoffset:265.3}20.679%{stroke-dashoffset:294.9}24.209%{stroke-dashoffset:326.5}28.331%{stroke-dashoffset:359.9}33.055%{stroke-dashoffset:394.5}38.335%{stroke-dashoffset:429.6}44.048%{stroke-dashoffset:464.9}50%{stroke-dashoffset:500.0}55.952%{stroke-dashoffset:535.1}61.665%{stroke-dashoffset:570.4}66.945%{stroke-dashoffset:605.5}71.669%{stroke-dashoffset:640.1}75.791%{stroke-dashoffset:673.5}79.321%{stroke-dashoffset:705.1}82.312%{stroke-dashoffset:734.7}84.831%{stroke-dashoffset:761.9}86.953%{stroke-dashoffset:786.9}88.747%{stroke-dashoffset:809.6}90.272%{stroke-dashoffset:830.3}91.579%{stroke-dashoffset:849.2}92.711%{stroke-dashoffset:866.4}93.702%{stroke-dashoffset:882.3}94.58%{stroke-dashoffset:897.0}95.366%{stroke-dashoffset:910.7}96.078%{stroke-dashoffset:923.5}96.732%{stroke-dashoffset:935.7}97.34%{stroke-dashoffset:947.2}97.912%{stroke-dashoffset:958.3}98.456%{stroke-dashoffset:969.0}98.981%{stroke-dashoffset:979.5}99.494%{stroke-dashoffset:989.8}100%{stroke-dashoffset:1000.0}}
+.emri .small { fill: none; stroke: var(--fg); stroke-width: 7; stroke-linecap: round;
+  animation: trail 2.4s linear infinite; }
+.emri .precess { transform-origin: 100px 100px; animation: spin 20s linear infinite; }
+@media (prefers-color-scheme: dark) { :root { --hole: #08090c; } }
+@media (prefers-reduced-motion: reduce) {  /* a still frame of each animation */
+  .anim * { animation: none !important; }
+  .emri .trail, .emri .small { stroke-dashoffset: 500; }
+  .ns .beam { transform: translate(100px,100px) rotate(-90deg) scale(76.8,1); opacity: .45; }
+  .ns .far { opacity: .2; }
+}
+
 @media (max-width: 36rem) {
+  .art { gap: .8rem; }
+  .art figcaption { font-size: .78rem; }
   h1, .intro h1 { font-size: 2.2rem; margin-top: 2.2rem; }
-  dl.news { grid-template-columns: 1fr; gap: 0; }
-  dl.news dd { margin-bottom: .75rem; }
   .gallery { grid-template-columns: 1fr; }
 }
 @media print {

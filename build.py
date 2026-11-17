@@ -8,7 +8,7 @@ together with src/. Where things live:
   src/pages/*.html      one template per page: {{key}} inserts text from src/lang/<lang>.toml,
                         {{hook args}} inserts a list rendered from src/data.toml (see HOOKS)
   src/lang/<lang>.toml  all prose and labels of one language
-  src/data.toml         news, publications, talks and CV entries, entered once for all languages
+  src/data.toml         publications, talks, CV and outreach entries, entered once for all languages
   src/collab.html       the LVK collaboration-paper list (same in every language)
 Missing translations fall back to English and are listed when the build finishes.
 """
@@ -98,16 +98,12 @@ def cites(ids, L):
                               f'{tr(p["venue"], L)} · <span class="x">{links(p, L)}</span></li>\n'
                               for p in map(byid.get, ids.split())) + '</ul>'
 
-def news(arg, L):
-    return '<dl class="news">\n' + ''.join(f'  <dt>{when(n["when"], L)}</dt>\n  <dd>{tr(n["text"], L)}</dd>\n'
-                                         for n in DATA['news']) + '</dl>'
-
 def bullets(key, L):
     return '<ul>\n' + ''.join(f'  <li>{it.get("title", "")}{tr(it.get("text", ""), L)}'
                               + ('dcc' in it and ' · ' + ', '.join(map(dcc, it['dcc'])) or '') + '</li>\n'
                               for it in lookup(DATA, key)) + '</ul>'
 
-HOOKS = dict(news=news, pubs=pubs, cites=cites, entries=entries, conferences=conferences, list=bullets,
+HOOKS = dict(pubs=pubs, cites=cites, entries=entries, conferences=conferences, list=bullets,
              include=lambda f, L: (SRC / f).read_text('utf-8').rstrip(),
              count=lambda f, L: str((SRC / f).read_text('utf-8').count('<li>')))
 

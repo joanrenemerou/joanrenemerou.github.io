@@ -75,7 +75,6 @@ interests = '''
 à rapport de masse extrême · caractérisation des détecteurs · détecteurs de nouvelle génération et spatiaux ·
 calcul sur GPU et calcul haute performance · apprentissage automatique pour l’analyse des données d’ondes
 gravitationnelles. <a href="research.html">En savoir plus sur mes recherches&nbsp;→</a></p>'''
-h_news = 'Actualités'
 h_contact = 'Contact'
 spain = 'Espagne'
 work = 'professionnel'
