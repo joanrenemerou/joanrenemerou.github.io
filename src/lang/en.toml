@@ -113,7 +113,7 @@ with the commissioning teams.</p>
   <li>Led the investigation, with A. Calafat, that traced the near-30&nbsp;Hz (29.97&nbsp;Hz) comb family in
   the gravitational-wave readout, inside the CW search band, to video cameras in the pre-stabilised-laser
   area (aLOGs <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88433">88433</a>,
-  <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88595">88595</a>).</li>
+  <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88595">88595</a>). This earned an honourable mention in the <a href="https://www.ligo.caltech.edu/page/award-excellence-detchar-winner-2026">LIGO Laboratory Award for Excellence in Detector Characterization and Calibration</a>.</li>
   <li>Studied lock losses associated with the fast shutter
   (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88241">88241</a>).</li>
   <li>Estimated violin-mode intermodulation lines and the detector’s non-linearity coefficient
@@ -144,7 +144,8 @@ chirplets within one semi-coherent framework on the LISA Consortium’s Mojito-l
 sensitivity, template-bank size and computing cost. Sharper representations prove markedly more sensitive
 but also more expensive, which makes them stages of a search rather than alternatives, and eccentric
 sources call for statistics that collect power from several harmonics. I am a core member of the LISA
-Consortium, working in its Distributed Data Processing Centre (DDPC, L2D group).</p>'''
+Consortium, working in its Distributed Data Processing Centre (DDPC, L2D group).</p>
+<p><a href="{{root}}kerr-emri.html">Explore an EMRI inspiral into a Kerr black hole&nbsp;→</a> An interactive simulation of the orbit, its gravitational-wave strain and its time-frequency map.</p>'''
 h_directions = 'Current directions'
 directions = '''
 <ul>
@@ -167,8 +168,8 @@ software = '''
   pipeline for long-duration signals; co-developer and maintainer.</li>
   <li>BinarySkyHough: all-sky CW pipeline for neutron stars in binary systems; development and
   maintenance.</li>
-  <li>MareNostrum&nbsp;5: PI of a 5,000,000 core-hour allocation (2025–2026) and team member on two
-  earlier ones (3,650,000 core-hours, 2024–2025).</li>
+  <li>MareNostrum&nbsp;5: PI of a 5,000,000 core-hour allocation (2025–2026) and team member on three
+  others (2024–2027), the latest on the GPU partition for the Gaia DR3 search.</li>
   <li>ARTEMISA GPU cluster (IFIC): team member in eight allocation calls since 2022.</li>
 </ul>
 <p class="note">Also experienced with the LIGO CIT cluster, OSG and IGWN resources, MARCONI100, HTCondor

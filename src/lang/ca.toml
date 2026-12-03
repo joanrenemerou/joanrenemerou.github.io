@@ -134,7 +134,7 @@ amb els equips de posada a punt.</p>
   properes a 30&nbsp;Hz (29,97&nbsp;Hz) en la lectura d’ones gravitacionals, dins la banda de les cerques
   d’ones contínues, en càmeres de vídeo de l’àrea del làser preestabilitzat
   (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88433">88433</a>,
-  <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88595">88595</a>).</li>
+  <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88595">88595</a>). Aquesta feina va rebre una menció honorífica del <a href="https://www.ligo.caltech.edu/page/award-excellence-detchar-winner-2026">LIGO Laboratory Award for Excellence in Detector Characterization and Calibration</a>.</li>
   <li>Vaig estudiar les pèrdues de bloqueig associades a l’obturador ràpid
   (aLOG <a href="https://alog.ligo-wa.caltech.edu/aLOG/index.php?callRep=88241">88241</a>).</li>
   <li>Vaig estimar les línies d’intermodulació dels modes de violí i el coeficient de no linealitat del
@@ -168,7 +168,8 @@ Mojito-light del Consorci LISA, en termes de sensibilitat, mida del banc de plan
 computacional. Les representacions més nítides resulten clarament més sensibles però també més cares, cosa
 que les converteix en etapes d’una cerca més que no en alternatives, i les fonts excèntriques requereixen
 estadístics que recullin la potència de diversos harmònics. Som membre de ple dret del Consorci LISA i
-treball al seu Centre Distribuït de Processament de Dades (DDPC, grup L2D).</p>'''
+treball al seu Centre Distribuït de Processament de Dades (DDPC, grup L2D).</p>
+<p><a href="{{root}}kerr-emri.html">Explorau una espiral de raó de masses extrema cap a un forat negre de Kerr&nbsp;→</a> Una simulació interactiva de l’òrbita, de la deformació d’ona gravitacional que emet i del seu mapa temps-freqüència.</p>'''
 h_directions = 'Línies actuals'
 directions = '''
 <ul>
@@ -194,7 +195,7 @@ software = '''
   <li>BinarySkyHough: pipeline de cerca de tot el cel d’ones contínues d’estrelles de neutrons en sistemes
   binaris; desenvolupament i manteniment.</li>
   <li>MareNostrum&nbsp;5: investigador principal d’una assignació de 5.000.000 d’hores de càlcul
-  (2025–2026) i membre de l’equip de dues d’anteriors (3.650.000 hores, 2024–2025).</li>
+  (2025–2026) i membre de l’equip de tres més (2024–2027), la darrera a la partició de GPU per a la cerca de Gaia DR3.</li>
   <li>Clúster de GPU ARTEMISA (IFIC): membre de l’equip en vuit convocatòries d’assignació des de 2022.</li>
 </ul>
 <p class="note">També tenc experiència amb el clúster CIT de LIGO, els recursos d’OSG i IGWN, MARCONI100,

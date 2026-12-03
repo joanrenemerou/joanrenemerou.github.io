@@ -70,7 +70,8 @@ def contribution(c, L):
     u, names = TEXT[L]['ui'], c.get('with', [])
     who = (u['with'] + ' ' + (names[0] if len(names) == 1 else ', '.join(names[:-1]) + f' {u["and"]} ' + names[-1])
            if names else f'{c["by"]} <i>et al.</i>' if 'by' in c else u['for_lvk'] if c.get('lvk') else '')
-    return (f'{u["kinds"][c["kind"]]}{u["colon"]}<i>{c["title"]}</i>' + (who and f', {who}')
+    title = f'<i>{c["title"]}</i>' if 'url' not in c else f'<a href="{c["url"]}"><i>{c["title"]}</i></a>'
+    return (f'{u["kinds"][c["kind"]]}{u["colon"]}{title}' + (who and f', {who}')
             + ('dcc' in c and f' · {dcc(c["dcc"])}' or ''))
 
 def conferences(arg, L):
